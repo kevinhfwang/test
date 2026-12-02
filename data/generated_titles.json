@@ -1,69 +1,47 @@
 [
   {
-    "title": "西班牙教育下降",
-    "original_title": "El Gobierno aprueba una bajada histórica de las ratios de alumnos en Educación Infantil, Bachillerato y FP",
+    "title": "西班牙战争风险新动态",
+    "original_title": "Paralizan un centro de datos de Google en Valonia por conflictos medioambientales",
     "source": {
-      "name": "El País Educación",
-      "url": "https://elpais.com/educacion/2026-11-24/el-gobierno-aprueba-una-bajada-historica-de-las-ratios-de-alumnos-en-educacion-infantil-bachillerato-y-fp.html",
-      "summary": "El ministerio saca adelante el decreto para acabar con los chiringuitos privados de Formación Profesional, y la normativa que permitirá profesores de asturiano o aragonés"
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/video/2026/12/01/paralizan-un-centro-de-datos-de-google-en-valonia-por-conflictos-medioambientales",
+      "summary": "Google ha detenido la construcción de su centro de datos en la zona francófona de Bélgica después de que las autoridades regionales retiraran un permiso de obra por preocupaciones sobre el uso de agua"
     },
-    "category": "教育",
-    "date": "2026-11-30"
+    "category": "战争风险",
+    "date": "2026-12-02"
   },
   {
-    "title": "西班牙政策恢复",
-    "original_title": "Puig, Amadeus, IAG y Ferrovial se disparan e impulsan al Ibex cerca del 4% en noviembre",
-    "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/inversion/2026/11/30/puig-amadeus-e-iag-disparan-e-impulsan-ibex-cerca-4-noviembre.html",
-      "summary": "En un mes agitado por el sector tecnológico en el resto de bolsas, la española es de las mejores y se recupera del castigo del 6,6% sufrido en los dos meses anteriores con ayuda de bancos y eléctricas"
-    },
-    "category": "政策",
-    "date": "2026-11-30"
-  },
-  {
-    "title": "西班牙移民下降",
-    "original_title": "La UE celebra la victoria de Feijóo con recelo sobre la irrupción de Vox",
+    "title": "西班牙政策下降",
+    "original_title": "La baja laboral por menopausia entra hoy en vigor: estos son los casos en los que se puede pedir a partir del 1 de diciembre",
     "source": {
       "name": "Expansión Economía",
-      "url": "https://www.expansion.com/elecciones/elecciones-generales/2026/11/30/ue-celebra-victoria-feijoo-recelo-sobre-irrupcion-vox.html",
-      "summary": "Los líderes se muestran deseosos de trabajar con Feijóo, sobre todo en las áreas de mayor conflicto con Sánchez, como defensa y migración. Sin embargo, entre bambalinas, son varios los que recelan del"
+      "url": "https://www.expansion.com/estilo-vida/salud/2026/12/01/baja-laboral-menopausia-entra-hoy-vigor-son-casos-solicitar-partir-1-diciembre.html",
+      "summary": "Hoy entra en vigor la norma que cubre la baja laboral de ciertas patologías asociadas a menopausia. El Real Decreto-ley 31/2026 permite que las mujeres que tengan trastornos menopaúsicos limitantes di"
     },
-    "category": "移民",
-    "date": "2026-11-30"
+    "category": "政策",
+    "date": "2026-12-02"
   },
   {
-    "title": "西班牙教育取消",
-    "original_title": "El Gobierno exige a la Comunidad de Madrid que retire las instrucciones de “neutralidad ideológica” por señalar al profesorado y poner en riesgo derechos fundamentales",
+    "title": "西班牙税务新动态",
+    "original_title": "EXPLAINED: Everything that changes about life in Spain in December 2026",
     "source": {
-      "name": "El País Educación",
-      "url": "https://elpais.com/educacion/2026-11-24/el-gobierno-requiere-a-la-comunidad-de-madrid-retirar-las-instrucciones-de-la-neutralidad-ideologica-por-generar-desconfianza-hacia-el-profesorado.html",
-      "summary": "El Ministerio de Educación da un mes al Ejecutivo de Ayuso para eliminar la norma que prohíbe carteles sobre los paros en los centros e invita a delatar a docentes"
+      "name": "The Local ES",
+      "url": "https://www.thelocal.es/20261201/explained-everything-that-changes-about-life-in-spain-in-december-2026",
+      "summary": "A new government, December bank holidays, Christmas festivities, tax deadlines, VAT to be applied to tourist rentals and more new laws — here's what will be happening in Spain this month."
     },
-    "category": "教育",
-    "date": "2026-11-30"
+    "category": "税务",
+    "date": "2026-12-02"
   },
   {
-    "title": "西班牙学生变化",
-    "original_title": "Rocío, la madre que estudia la ESO en el mismo instituto que su hijo: “Quiero poder acceder a una entrevista de trabajo”",
+    "title": "西班牙大学新动态",
+    "original_title": "El Gobierno recurre ante el Constitucional la ley de Universidad andaluza",
     "source": {
       "name": "El País Educación",
-      "url": "https://elpais.com/educacion/2026-11-24/rocio-la-madre-que-estudia-la-eso-en-el-mismo-instituto-que-su-hijo-quiero-poder-acceder-a-una-entrevista-de-trabajo.html",
-      "summary": "La secundaria para adultos tiene 90.000 estudiantes. Su perfil ha cambiado mucho en cuatro décadas"
+      "url": "https://elpais.com/educacion/2026-12-01/el-gobierno-recurre-ante-el-constitucional-la-ley-de-universidad-andaluza.html",
+      "summary": "El Ejecutivo en funciones considera que la norma, aprobada en febrero de este año invade competencias en materia de profesorado, autonomía universitaria o controles por parte de la Junta"
     },
     "category": "留学",
-    "date": "2026-11-30"
-  },
-  {
-    "title": "西班牙教育新动态",
-    "original_title": "La neutralidad ideológica de la Comunidad de Madrid",
-    "source": {
-      "name": "El País Educación",
-      "url": "https://elpais.com/educacion/2026-11-23/la-neutralidad-ideologica-de-la-comunidad-de-madrid.html",
-      "summary": "Las instrucciones remitidas por la Consejería de Educación a los centros públicos ―y no a los concertados, que también están sostenidos con fondos públicos― causan escalofríos"
-    },
-    "category": "教育",
-    "date": "2026-11-30"
+    "date": "2026-12-02"
   },
   {
     "title": "西班牙奖学金增加",
@@ -74,94 +52,116 @@
       "summary": "La Confederación Estatal de Asociaciones de Estudiantes (CANAE) ha reclamado al posible nuevo Gobierno de Partido Popular y Vox, que previsiblemente se formará tras el resultado electoral de este domi"
     },
     "category": "留学",
-    "date": "2026-11-30"
+    "date": "2026-12-02"
   },
   {
-    "title": "西班牙居留下降",
-    "original_title": "España registra un saldo migratorio positivo de 612.770 de personas en 2025, el cuarto mayor en 10 años pero a la baja",
+    "title": "西班牙战争风险新动态 (1)",
+    "original_title": "Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años",
     "source": {
-      "name": "Europa Press Sociedad",
-      "url": "https://www.europapress.es/epsocial/migracion/noticia-espana-registra-saldo-migratorio-positivo-612770-personas-2025-cuarto-mayor-10-anos-baja-20261130115430.html",
-      "summary": "El saldo migratorio de España con el exterior (la diferencia entre immigraciones y emigraciones exteriores) fue positivo en 612.770 personas en 2025, el cuarto mayor en una década pero a la baja, segú"
+      "name": "El País",
+      "url": "https://elpais.com/us/economia/2026-12-01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos.html",
+      "summary": "Considerado una leyenda por analistas e inversores, se le atribuye una fortuna acumulada de casi 160.000 millones de dólares"
     },
-    "category": "居留",
-    "date": "2026-11-30"
+    "category": "战争风险",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "西班牙税收新规",
+    "original_title": "El nuevo Gobierno tendrá un margen limitado para reducir impuestos, según los analistas",
+    "source": {
+      "name": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/economia/20261201/11697961/nuevo-gobierno-tendra-margen-limitado-reducir-impuestos-analistas.html",
+      "summary": "El aviso de la Comisión Europea de desvío del control de la deuda y el gasto condiciona las medidas"
+    },
+    "category": "税务",
+    "date": "2026-12-02"
   },
   {
     "title": "西班牙政策新动态",
-    "original_title": "Comprobar Eurodreams: resultados de hoy lunes 30 de noviembre de 2026",
+    "original_title": "Comprobar ONCE: resultados de hoy, martes 1 de diciembre de 2026",
     "source": {
       "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/comprobar-eurodreams-resultados-hoy-lunes-30-noviembre-2026_7067850_0.html",
-      "summary": "Los premios del sorteo Eurodreams son pagos en diferido, siendo el principal un sueldo de 20.000 euros al mes durante 30 años. Consulta los resultados de todos los sorteos."
+      "url": "https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-martes-1-diciembre-2026_7068403_0.html",
+      "summary": "Los resultados de la ONCE del martes 1 de diciembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es."
     },
     "category": "政策",
-    "date": "2026-11-30"
+    "date": "2026-12-02"
   },
   {
     "title": "西班牙政策新动态 (1)",
-    "original_title": "Comprobar ONCE: resultados de hoy, lunes 30 de noviembre de 2026",
+    "original_title": "Comprobar Bonoloto: resultados de hoy, martes 1 de diciembre de 2026",
     "source": {
       "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-lunes-30-noviembre-2026_7067849_0.html",
-      "summary": "Los resultados de la ONCE del lunes 30 de noviembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es."
+      "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-1-diciembre-2026_7068402_0.html",
+      "summary": "Los resultados de la Bonoloto del martes 1 de diciembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es."
     },
     "category": "政策",
-    "date": "2026-11-30"
+    "date": "2026-12-02"
   },
   {
     "title": "西班牙政策新动态 (2)",
-    "original_title": "Comprobar Bonoloto: resultados de hoy, lunes 30 de noviembre de 2026",
+    "original_title": "Comprobar Euromillones: resultados de hoy, martes 1 de diciembre de 2026",
     "source": {
       "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-30-noviembre-2026_7067848_0.html",
-      "summary": "Los resultados de la Bonoloto del lunes 30 de noviembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es."
+      "url": "https://www.20minutos.es/nacional/comprobar-euromillones-resultados-hoy-martes-1-diciembre-2026_7068401_0.html",
+      "summary": "Los resultados del Euromillones del martes 1 de diciembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es."
     },
     "category": "政策",
-    "date": "2026-11-30"
+    "date": "2026-12-02"
   },
   {
     "title": "西班牙政策新动态 (3)",
-    "original_title": "Comprobar Primitiva: resultados de hoy, lunes 30 de noviembre de 2026",
-    "source": {
-      "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-lunes-30-noviembre-2026_7067847_0.html",
-      "summary": "Los resultados de La Primitiva del lunes 30 de noviembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es."
-    },
-    "category": "政策",
-    "date": "2026-11-30"
-  },
-  {
-    "title": "西班牙油价新动态",
-    "original_title": "Ucrania intensifica sus ataques en territorio ruso y eleva la presión sobre Moscú con el desarrollo masivo de drones",
-    "source": {
-      "name": "20 Minutos",
-      "url": "https://www.20minutos.es/internacional/ucrania-intensifica-sus-ataques-territorio-ruso-eleva-presion-sobre-moscu-con-desarrollo-masivo-drones_7067843_0.html",
-      "summary": "Kiev ha atacado tres aeródromos militares rusos en la última semana, mientras Moscú recurre a las importaciones de gasolina para paliar el déficit de combustible provocado por los ataques contra sus r"
-    },
-    "category": "油价",
-    "date": "2026-11-30"
-  },
-  {
-    "title": "西班牙政策新动态 (4)",
-    "original_title": "El tren pierde 38,2 millones de pasajeros en lo que va de año tras el accidente de Adamuz y antes del de Urda",
-    "source": {
-      "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/tren-pierde-38-2-millones-pasajeros-que-va-ano-tras-accidente-adamuz-antes-urda_7067657_0.html",
-      "summary": "En lo que va de año, el tren ha registrado 475,4 millones de pasajeros, frente a los 513,6 del mismo periodo de 2025. Entre ambos, media el accidente de Adamuz pero no aún el de Urda, antes del que el"
-    },
-    "category": "政策",
-    "date": "2026-11-30"
-  },
-  {
-    "title": "西班牙政策推出",
-    "original_title": "Qué plazos hay para la investidura de Feijóo y las negociaciones: estas son las fechas clave",
+    "original_title": "Montero desoye las voces internas que piden su dimisión y descarta pilotar la gestora del PSOE y optar a las primarias",
     "source": {
       "name": "elDiario",
-      "url": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html",
-      "summary": "El rey convocará en Zarzuela a los representantes de los distintos partidos para decidir a quién encarga someterse a la sesión de investidura. Dadas las fechas, podría ser ya en eneroMapa - ¿Qué votar"
+      "url": "https://www.eldiario.es/andalucia/montero-desoye-voces-internas-piden-dimision-descarta-primarias-pilotar-gestora-psoe_1_13709102.html",
+      "summary": "La líder de la federación andaluza, la más numerosa del partido, admite que hay \"diferentes opiniones\" sobre convocar el Congreso extraordinario antes o después de las municipales, pero pide a los suy"
     },
     "category": "政策",
-    "date": "2026-11-30"
+    "date": "2026-12-02"
+  },
+  {
+    "title": "西班牙教育下降",
+    "original_title": "UGT y CCOO optan por la cautela y los sindicatos de vivienda llaman a la movilización tras el 29N",
+    "source": {
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/economia-y-sociedad/ugt-ccoo-optan-cautela-sindicatos-vivienda-llaman-movilizacion-29n_1_2241582.html",
+      "summary": "“Las personas trabajadoras no llegan a fin de mes, tienen muchas dificultades para tener una sanidad de calidad, una educación de calidad o para poder tener un techo. Eso lo han reconocido todas las f"
+    },
+    "category": "教育",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "西班牙战争风险新动态 (2)",
+    "original_title": "Warren Buffett: una leyenda que trasciende el mundo de la inversión",
+    "source": {
+      "name": "Expansión",
+      "url": "https://www.expansion.com/mercados/2026/12/02/warren-buffett-leyenda-trasciende-mundo-inversion.html",
+      "summary": ""
+    },
+    "category": "战争风险",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "西班牙住房新动态",
+    "original_title": "PP y Vox: la simbiosis en sus programas electorales que acerca el acuerdo de Gobierno",
+    "source": {
+      "name": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/02/pp-vox-simbiosis-programas-electorales-acerca-acuerdo-gobierno.html",
+      "summary": "Los programas electorales de los partidos que previsiblemente formarán gobierno tras los comicios generales guardan multitud de posicionamientos comunes en materias como fiscalidad, vivienda, economía"
+    },
+    "category": "租房",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "西班牙工作下降",
+    "original_title": "Un trabajador de baja recibe el alta de la mutua sin estar recuperado: la Seguridad Social explica cómo recurrirla y en qué plazo",
+    "source": {
+      "name": "Expansión Economía",
+      "url": "https://www.expansion.com/economia/2026/12/01/trabajador-baja-recibe-alta-mutua-recuperado-seguridad-social-explica-recurrirla-plazo.html",
+      "summary": "El marco legal establece los plazos determinados en los que un trabajador podrá recurrir un alta laboral si considera que aún no está recuperado. Habrá que hacer distinciones en el caso de accidente l"
+    },
+    "category": "工作",
+    "date": "2026-12-02"
   }
 ]

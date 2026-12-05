@@ -1,27 +1,5 @@
 [
   {
-    "title": "西班牙教育增加",
-    "original_title": "Las huelgas baten récord de apoyo en 2026 con la sanidad, la educación y las mujeres a la cabeza",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/economia-y-sociedad/huelgas-baten-record-apoyo-2026-sanidad-educacion-mujeres-cabeza_1_2241901.html",
-      "summary": "La huelga general del 11 de noviembre no ha sido más que la punta del iceberg de un 2026 marcado por las luchas sociales y laborales, como confirman los datos publicados por el Ministerio de Trabajo. "
-    },
-    "category": "教育",
-    "date": "2026-12-04"
-  },
-  {
-    "title": "西班牙经济新动态",
-    "original_title": "La OCDE eleva al 3,2% su previsión de crecimiento mundial para 2026",
-    "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/04/la-ocde-eleva-al-32-su-prevision-de-crecimiento-mundial-para-2026",
-      "summary": "La economía mundial resiste mejor de lo esperado: la inversión en IA impulsa el crecimiento pese a los altos tipos y la energía cara. La OCDE ha subido su previsión de crecimiento para 2026 del 2,9% a"
-    },
-    "category": "政策",
-    "date": "2026-12-04"
-  },
-  {
     "title": "西班牙大学新动态",
     "original_title": "El 80% de las universidades públicas son transparentes y ninguna es opaca, según un informe de Fundación Haz",
     "source": {
@@ -30,32 +8,32 @@
       "summary": "El 80% (39) de las universidades públicas españolas mantiene la calificación de transparente, diez son translúcidas, frente a dos en 2025, y ninguna es opaca."
     },
     "category": "留学",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
-    "title": "西班牙教育推出",
-    "original_title": "ANPE, que no apoyó las huelgas de profesores, deja de ser el sindicato mayoritario en España",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/economia-y-sociedad/educacion/sindicato-anpe-no-apoyo-huelgas-educacion-deja-organizacion-mayoritaria-espana-elecciones-2026_1_2242062.html",
-      "summary": "La confederación sindical STEs-Intersindical (STEs-I) se ha impuesto en las elecciones del 3 de diciembre, en las que alrededor de 450.000 docentes de enseñanzas no universitarias estaban convocados p"
-    },
-    "category": "税务",
-    "date": "2026-12-04"
-  },
-  {
-    "title": "西班牙通胀上涨",
-    "original_title": "La OCDE mejora las previsiones para España en 2027, pero espera más inflación",
+    "title": "西班牙伊朗局势新动态",
+    "original_title": "Ministro catarí de Energía: \"Quisiera borrar 2026\" por las pérdidas milmillonarias",
     "source": {
       "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/04/la-ocde-mejora-las-previsiones-para-espana-en-2027-pero-ve-mas-inflacion",
-      "summary": "La OCDE mantiene en el 2,6% su previsión de crecimiento para España en 2026, eleva una décima la de 2027, hasta el 1,9%, y sube su estimación de inflación al 3,8% este año y al 3,6% el que viene."
+      "url": "https://es.euronews.com/2026/12/05/ministro-de-energia-de-catar-quiere-borrar-2026-tras-perdidas-de-miles-de-millones",
+      "summary": "El ministro de Energía de Qatar detalló el coste financiero de la crisis de Ormuz y confirmó retrasos en grandes proyectos de GNL. También pidió no tomar la situación actual como normal y mejorar las "
     },
-    "category": "政策",
-    "date": "2026-12-04"
+    "category": "伊朗局势",
+    "date": "2026-12-05"
   },
   {
     "title": "西班牙住房新动态",
+    "original_title": "Urgencias económicas para el futuro Gobierno",
+    "source": {
+      "name": "Expansión Economía",
+      "url": "https://www.expansion.com/opinion/2026/12/04/urgencias-economicas-futuro-gobierno.html",
+      "summary": "La OCDE reclama contener el gasto público, impulsar la productividad y más oferta de viviendas."
+    },
+    "category": "租房",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "西班牙住房新动态 (1)",
     "original_title": "La OCDE pone deberes al futuro Gobierno en vivienda, control del gasto, productividad...",
     "source": {
       "name": "Expansión Economía",
@@ -63,7 +41,18 @@
       "summary": "La Organización mantiene en el 2,6% la previsión de crecimiento de España este año y mejora en una décima la de 2027, al 1,9%, pero alerta de la inflación seguirá elevada y urge al Gobierno a moderar "
     },
     "category": "租房",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
+  },
+  {
+    "title": "西班牙税务新动态",
+    "original_title": "EXPLAINED: Everything that changes about life in Spain in December 2026",
+    "source": {
+      "name": "The Local ES",
+      "url": "https://www.thelocal.es/20261201/explained-everything-that-changes-about-life-in-spain-in-december-2026",
+      "summary": "A new government, December bank holidays, Christmas festivities, tax deadlines, VAT to be applied to tourist rentals and more new laws — here's what will be happening in Spain this month."
+    },
+    "category": "税务",
+    "date": "2026-12-05"
   },
   {
     "title": "西班牙大学新动态 (1)",
@@ -74,51 +63,73 @@
       "summary": "El Ejecutivo en funciones considera que la norma, aprobada en febrero de este año invade competencias en materia de profesorado, autonomía universitaria o controles por parte de la Junta"
     },
     "category": "留学",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
-    "title": "西班牙战争风险新动态",
-    "original_title": "🎙 PODCAST | La UCO y Pedro Sánchez: el informe, las cloacas y el conflicto de intereses",
+    "title": "西班牙医疗新动态",
+    "original_title": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
     "source": {
-      "name": "elDiario",
-      "url": "https://www.eldiario.es/un-tema-al-dia/podcast-uco-pedro-sanchez-informe-cloacas-conflicto-intereses_132_13715247.html",
-      "summary": "La noticia que nos demuestra que 'el que pueda hacer que haga' no terminó con las elecciones, que las conjeturas que no valen para la derecha sí valen para la izquierda. Que todo lo que parece claro, "
+      "name": "El País",
+      "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+      "summary": "El bloque de la derecha propone reducir los desembolsos del sector público, pero los expertos ven imposible una reducción ambiciosa sin tocar pensiones o sanidad"
     },
-    "category": "战争风险",
-    "date": "2026-12-04"
+    "category": "医疗",
+    "date": "2026-12-05"
   },
   {
-    "title": "西班牙外国人新规",
-    "original_title": "El plan de 'remigración' que Vox quiere aplicar en el Gobierno contempla la deportación de españoles nacionalizados",
+    "title": "西班牙住房新动态 (2)",
+    "original_title": "'The Economist' cree que Feijóo tiene \"una gran oportunidad\" si cumple sus promesas y mantiene a Vox \"bajo control\"",
     "source": {
-      "name": "elDiario",
-      "url": "https://www.eldiario.es/desalambre/plan-remigracion-vox-quiere-aplicar-gobierno-contempla-deportacion-espanoles-nacionalizados_1_13714278.html",
-      "summary": "El Institute for Remigration ha elaborado una detallada hoja de ruta supremacista para el nuevo Gobierno, que incluye un ministerio específico, facilitar la revocación de permisos y la expulsión de pe"
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/nacional/the-economist-cree-que-feijoo-tiene-una-gran-oportunidad-si-cumple-sus-promesas-mantiene-vox-bajo-control_7070199_0.html",
+      "summary": "La revista británica señala la reducción de la polarización, la inmigración y el acceso a la vivienda como los principales retos del próximo Gobierno."
     },
     "category": "移民",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
-    "title": "西班牙政策排名",
-    "original_title": "Los 28 hoteles europeos que están entre los mejores del mundo en 2026",
+    "title": "西班牙教育新动态",
+    "original_title": "El voto mayoritario a los sindicatos educativos en huelga acorrala a Zarzalejo y su estrategia de desgaste",
     "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/04/telegraph-elige-los-75-mejores-hoteles-de-2026-italia-lidera-y-europa-suma-28",
-      "summary": "Desde un exclusivo hotel en Portofino hasta un histórico refugio a orillas del lago Windermere, estos son los alojamientos europeos que figuran entre los mejores del mundo en 2026, según 'The Telegrap"
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/economia-y-sociedad/educacion/voto-mayoritario-sindicatos-educativos-huelga-acorrala-zarzalejo-estrategia-desgaste_1_2242049.html",
+      "summary": "Dos meses llevan los profesores de la Comunidad de Madrid en huelga. Dos meses en los que la Consejería de Educación, liderada por Mercedes Zarzalejo, ha ignorado sus reivindicaciones. Entre descalifi"
+    },
+    "category": "教育",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "西班牙居留新动态",
+    "original_title": "Cómo la crisis de vivienda expulsa a los vecinos de los barrios, precariza y rompe las redes de cuidado",
+    "source": {
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/economia-y-sociedad/crisis-vivienda-expulsa-vecinos-barrios-precariza-rompe-redes-cuidado_1_2241309.html",
+      "summary": "A la hora de elegir dónde vivir, la mayoría de las personas prefiere mantener la cercanía con sus familiares y amigos y permanecer en entornos urbanos que conoce. Más del 80% de los madrileños señala "
+    },
+    "category": "居留",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "西班牙政策新动态",
+    "original_title": "Lo que debe contar un registro de medios para que los ciudadanos sepan quién está detrás de lo que leen",
+    "source": {
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/medios/registro-medios-debe-contar-ciudadanos-sepan-detras-leen_1_2241993.html",
+      "summary": "Cualquier medio de comunicación de la Unión Europea está obligado a contar a sus lectores quién es su dueño real. También los españoles. Lo establece el Reglamento Europeo de Libertad de los Medios (E"
     },
     "category": "政策",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
-    "title": "西班牙税收新动态",
-    "original_title": "Escocia promete el impuesto a los jets privados más alto del mundo",
+    "title": "西班牙就业下降",
+    "original_title": "El mercado laboral de EEUU sorprende a la baja con la pérdida de 6.000 empleos",
     "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/economia/financial-times/2026/12/04/escocia-promete-impuesto-jets-privados-alto-mundo.html",
-      "summary": "El gravamen alcanzará casi 6.000 libras esterlinas por pasajero en vuelos realizados en las aeronaves de mayor tamaño."
+      "name": "Expansión Economía",
+      "url": "https://www.expansion.com/economia/2026/12/04/mercado-laboral-eeuu-sorprende-baja-perdida-6-000-empleos.html",
+      "summary": "La pérdida de puestos de trabajo contrasta con la previsión del mercado de creación de 90.000 nuevos empleos en el mes de noviembre, a solo unos días de que la Reserve Federal discuta una nueva subida"
     },
-    "category": "税务",
-    "date": "2026-12-04"
+    "category": "工作",
+    "date": "2026-12-05"
   },
   {
     "title": "西班牙就业新规",
@@ -129,10 +140,21 @@
       "summary": "El refuerzo se concentrará en la hostelería, que acapara el 42% de nuevos puestos de trabajo, además del transporte y la logística y el comercio. Los expertos advierten: las duración será de solo unos"
     },
     "category": "工作",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
-    "title": "西班牙教育推出 (1)",
+    "title": "西班牙政策新动态 (1)",
+    "original_title": "Where is it a public holiday in Spain on December 7th and 8th 2026?",
+    "source": {
+      "name": "The Local ES",
+      "url": "https://www.thelocal.es/20261203/where-is-it-a-holiday-in-spain-on-december-7th-and-8th-2026",
+      "summary": "Many people in Spain get to enjoy a long December bank holiday a few weeks before Christmas, which is called the 'puente de diciembre'. Find out which regions have a four-day-long weekend this year."
+    },
+    "category": "政策",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "西班牙教育推出",
     "original_title": "ANPE obtiene 457 representantes en la mesa con el Ministerio de Educación, STEs-i 420, CSIF 356, CC.OO. 347 y UGT 160",
     "source": {
       "name": "Europa Press Educación",
@@ -140,28 +162,6 @@
       "summary": "ANPE se ha situado como la primera fuerza sindical del profesorado de la enseñanza pública tras las elecciones celebradas este jueves, tras obtener 457 representantes en la mesa de negociación con el "
     },
     "category": "教育",
-    "date": "2026-12-04"
-  },
-  {
-    "title": "西班牙大学新动态 (2)",
-    "original_title": "Los rectores avisan de que las personas con discapacidad \"conviven todavía con barreras\" en las universidades",
-    "source": {
-      "name": "Europa Press Educación",
-      "url": "https://www.europapress.es/cantabria/educafp-01324/noticia-rectores-avisan-personas-discapacidad-conviven-todavia-barreras-universidades-20261202193950.html",
-      "summary": "La Conferencia de Rectores y Rectoras de las Universidades Españolas (CRUE) y la Red de Servicios de Apoyo a Personas con Discapacidad en la Universidad (Red SAPDU) han advertido de que las personas c"
-    },
-    "category": "签证",
-    "date": "2026-12-04"
-  },
-  {
-    "title": "西班牙政策新动态",
-    "original_title": "Las titulaciones de Formación Dual Universitaria crecen un 46% en 2 años en España: De 123 en 2024 a 180 en 2026",
-    "source": {
-      "name": "Europa Press Educación",
-      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-titulaciones-formacion-dual-universitaria-crecen-46-anos-espana-123-2024-180-2026-20261202120047.html",
-      "summary": "El número de titulaciones de Formación Dual Universitaria (FDU) ha pasado de 123 en 2024 a 156 en 2025 y 180 en 2026, lo que supone un crecimiento acumulado del 46%."
-    },
-    "category": "政策",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   }
 ]

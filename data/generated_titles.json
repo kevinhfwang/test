@@ -1,6 +1,17 @@
 [
   {
     "title": "西班牙大学新动态",
+    "original_title": "El 82% de titulados de FP superior tiene contrato indefinido 4 años después de acabar, frente al 74% de universitarios",
+    "source": {
+      "name": "Europa Press Educación",
+      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-82-titulados-fp-superior-tiene-contrato-indefinido-anos-despues-acabar-frente-74-universitarios-20261209112630.html",
+      "summary": "Un informe de la Cátedra Universidad CEU San Pablo y The Adecco Group destaca que la FP alcanzó los 1.211.062 estudiantes en 2025-2026"
+    },
+    "category": "留学",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "西班牙大学新动态 (1)",
     "original_title": "El 80% de las universidades públicas son transparentes y ninguna es opaca, según un informe de Fundación Haz",
     "source": {
       "name": "Europa Press Educación",
@@ -8,62 +19,18 @@
       "summary": "El 80% (39) de las universidades públicas españolas mantiene la calificación de transparente, diez son translúcidas, frente a dos en 2025, y ninguna es opaca."
     },
     "category": "留学",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   {
-    "title": "西班牙教育下降",
-    "original_title": "Rebajas de impuestos y tijera al gasto social: la motosierra de PP y Vox que amenaza el Estado de Bienestar",
+    "title": "西班牙签证新动态",
+    "original_title": "El PP apuesta por abrir una reflexión sobre desvincular nacionalidad española y derecho a voto",
     "source": {
-      "name": "elDiario",
-      "url": "https://www.eldiario.es/economia/rebajas-impuestos-tijera-gasto-social-motosierra-pp-vox-amenaza-bienestar_1_13716163.html",
-      "summary": "Feijóo ha prometido cuantiosas rebajas fiscales que no sabe si podrá cumplir –o eso dice– mientras que Vox ya puso cifra al tijeretazo: 112.000 millones, todo lo que España destina al año en Sanidad y"
-    },
-    "category": "税务",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "西班牙住房下降",
-    "original_title": "La motosierra al ralentí",
-    "source": {
-      "name": "elDiario",
-      "url": "https://www.eldiario.es/opinion/motosierra-ralenti_129_13721362.html",
-      "summary": "El programa fiscal del bipartito PP-Vox resulta difícil de creer. La reducción general de impuestos, las exenciones por inversiones o por hijos, la deflactación del IRPF, la bajada selectiva del IVA, "
-    },
-    "category": "税务",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "西班牙政策新动态",
-    "original_title": "Burocracia, desinterés político y grandes eléctricas: las trabas para democratizar la energía",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/medioambiente/burocracia-desinteres-politico-grandes-electricas-trabas-democratizar-energia_1_2240542.html",
-      "summary": "En 2019, la Unión Europea reconoció el derecho de la ciudadanía a producir y compartir electricidad a través de comunidades energéticas, una alternativa al modelo tradicional dominado por unas pocas g"
-    },
-    "category": "政策",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "西班牙经济下降",
-    "original_title": "Financial Times: El próximo presidente del Gobierno de España heredará una economía en desaceleración y una montaña de deuda",
-    "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/economia/financial-times/2026/12/08/financial-times-proximo-presidente-gobierno-espana-heredara-economia-desaceleracion-montana-deuda.html",
-      "summary": "Alberto Núñez Feijóo tendrá dificultades para conciliar algunas de las promesas en materia de inmigración, rebajas de impuestos y pensiones que tanto él como Vox hicieron en campaña."
-    },
-    "category": "移民",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "西班牙签证新规",
-    "original_title": "La construcción se estanca en el primer semestre, con 40.000 nuevas viviendas",
-    "source": {
-      "name": "Expansión Economía",
-      "url": "https://www.expansion.com/inmobiliario/2026/12/08/construccion-estanca-primer-semestre-40-000-nuevas-viviendas.html",
-      "summary": "El frenazo de las viviendas terminadas contrasta con el fuerte avance de los visados de obra nueva, del 12,4%, lo que sugiere un progresivo alargamiento de los plazos de edificación que, a su vez, imp"
+      "name": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261209/11704071/pp-apuesta-abrir-reflexion-sobre-desvincular-nacionalidad-espanola-derecho-voto.html",
+      "summary": "Vox aboga por revisar una a una las concesiones del DNI español en los últimos años para investigar si ha habido fraude de ley"
     },
     "category": "签证",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   {
     "title": "西班牙学校新动态",
@@ -74,73 +41,117 @@
       "summary": "Un centro público de una favela gana un premio internacional por su método para cuidar la salud emocional del alumnado en un ambiente tan hostil"
     },
     "category": "医疗",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   {
-    "title": "西班牙住房下降 (1)",
-    "original_title": "Gerardo Roger, urbanista: “No hay que hacer viviendas a cualquier precio\"",
+    "title": "西班牙政策增加",
+    "original_title": "Las prestaciones del IMV aumentan un 11,9% en noviembre respecto a 2025 y alcanzan casi a 880.000 hogares",
     "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/economia-y-sociedad/vivienda/gerardo-roger-urbanista-no-hay-viviendas-precio_1_2241397.html",
-      "summary": "Gerardo Roger (Oviedo, 1948) es arquitecto urbanista y profesor, pero ha pasado medio siglo en los laberintos administrativos de ayuntamientos y comunidades autónomas trabajando con la materia prima d"
+      "name": "Europa Press Sociedad",
+      "url": "https://www.europapress.es/sociedad/noticia-prestaciones-imv-aumentan-119-noviembre-respecto-2025-alcanzan-casi-880000-hogares-20261209110432.html",
+      "summary": "El número de prestaciones del Ingreso Mínimo Vital ha crecido en un 11,9% en noviembre respecto al mismo mes del año anterior, lo que suponen 93.492 prestaciones activas más. En total, el número de ho"
     },
-    "category": "租房",
-    "date": "2026-12-08"
+    "category": "政策",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "西班牙政策新动态",
+    "original_title": "‘Off Campus’ y ‘Más que rivales’: las 10 series más buscadas del año y dónde verlas",
+    "source": {
+      "name": "El País",
+      "url": "https://elpais.com/television/series/2026-12-09/off-campus-y-mas-que-rivales-las-10-series-mas-buscadas-del-ano-y-donde-verlas.html",
+      "summary": "Google ha publicado este miércoles la lista con las ficciones más consultadas del 2026 en todo el mundo"
+    },
+    "category": "政策",
+    "date": "2026-12-09"
   },
   {
     "title": "西班牙政策新动态 (1)",
-    "original_title": "Últimas noticias | 08 diciembre 2026 - Tarde",
+    "original_title": "Comprobar ONCE: resultados de hoy, miércoles 9 de diciembre de 2026",
     "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/video/2026/12/08/ultimas-noticias-08-diciembre-2026-tarde",
-      "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 08 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes."
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-miercoles-9-diciembre-2026_7071422_0.html",
+      "summary": "Los resultados de la ONCE del miércoles 9 de diciembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es."
     },
     "category": "政策",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   {
     "title": "西班牙政策新动态 (2)",
-    "original_title": "Los coches eléctricos superarán las 150.000 ventas en España en 2026",
+    "original_title": "Comprobar Bonoloto: resultados de hoy, miércoles 9 de diciembre de 2026",
+    "source": {
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-9-diciembre-2026_7071421_0.html",
+      "summary": "Los resultados de la Bonoloto del miércoles 9 de diciembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es."
+    },
+    "category": "政策",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "西班牙税收下降",
+    "original_title": "La Fundación Disenso, financiada por Vox, pide que el partido de Abascal entre en el Gobierno",
+    "source": {
+      "name": "elDiario",
+      "url": "https://www.eldiario.es/politica/fundacion-disenso-financiada-vox-pide-partido-abascal-gobierno_1_13724848.html",
+      "summary": "El think-tank pide al PP no \"anteponer el egoísmo de partido al interés nacional\" y reiteran que gracias al aumento de la representación de Vox \"existe la mayoría que faltó hace tres años\"Especial - R"
+    },
+    "category": "税务",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "西班牙政策新动态 (3)",
+    "original_title": "Igualdad confirma el asesinato machista de Cristina en Barcelona y ya son 52 en 2026",
+    "source": {
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/igualdad/igualdad-confirma-asesinato-machista-cristina-barcelona-son-52-2026_1_2242224.html",
+      "summary": "El Ministerio de Igualdad ha confirmado este miércoles el asesinato machista de Cristina, una mujer de 40 años, en L'Hospitalet de Llobregat (Barcelona), presuntamente a manos de su pareja el pasado 5"
+    },
+    "category": "政策",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "西班牙政策新动态 (4)",
+    "original_title": "Incendio devasta centro acuático Camille Muffat en las afueras de París",
+    "source": {
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/video/2026/12/09/incendio-devasta-centro-acuatico-camille-muffat-en-las-afueras-de-paris",
+      "summary": "Un gran incendio afectó el Centro Acuático Camille-Muffat en Rosny-sous-Bois, al este de París, el 9/12/2026, hundiendo parte del techo. Acudieron unos 130 bomberos y no hubo heridos."
+    },
+    "category": "政策",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "西班牙通胀上涨",
+    "original_title": "La Fed planta cara a Trump: sube tipos al 4,25% y proyecta dos nuevas alzas en 2027",
     "source": {
       "name": "Expansión",
-      "url": "https://www.expansion.com/empresas/motor/2026/12/08/coches-electricos-superaran-150-000-ventas-espana-2026.html",
-      "summary": ""
+      "url": "https://www.expansion.com/mercados/2026/12/09/fed-planta-cara-presiones-trump-vuelve-elevar-tipos-4-25.html",
+      "summary": "La Reserva Federal aprueba un incremento moderado del precio del dinero para contener la inflación, en 25 puntos básicos, hasta la horquilla del 4% al 4,25%, pese a las presiones del presidente estado"
     },
     "category": "政策",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   {
-    "title": "西班牙政策推出",
-    "original_title": "El Supremo decidirá si quienes pagaron la tasa de basuras en Madrid y no recurrieron, pueden pedir la devolución",
+    "title": "西班牙政策上涨",
+    "original_title": "El coste por hora trabajada sube un 2,8% en el tercer trimestre, su menor alza en un año",
     "source": {
       "name": "Expansión Economía",
-      "url": "https://www.expansion.com/economia/2026/12/08/supremo-decidira-quienes-pagaron-tasa-basuras-madrid-recurrieron-pedir-devolucion.html",
-      "summary": "El órgano judicial será quien determinará si la tasa de basuras del año 2025 se devuelve finalmente a las personas que hayan recurrido y lo que ocurrirá con aquellas que no lo hicieron o que lo presen"
+      "url": "https://www.expansion.com/economia/2026/12/09/coste-hora-trabajada-sube-2-8-tercer-trimestre-menor-alza-ano.html",
+      "summary": "El coste por hora trabajada subió un 2,8% en el tercer trimestre respecto al mismo periodo de 2025, tasa 2,1 puntos inferior a la del trimestre previo, según los datos provisionales del Índice de Cost"
     },
     "category": "政策",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   {
-    "title": "西班牙买房新动态",
-    "original_title": "Trump advierte a Maria Corina Machado de que \"no ponga en riesgo\" los acuerdos petroleros de EEUU en Venezuela",
-    "source": {
-      "name": "Expansión Economía",
-      "url": "https://www.expansion.com/economia/2026/12/07/trump-advierte-maria-corina-machado-ponga-riesgo-acuerdos-petroleros-eeuu-venezuela.html",
-      "summary": "La Casa Blanca ha advertido a la líder opositora María Corina Machado de que no interfiera en los contratos de hidrocarburos negociados por Estados Unidos en Venezuela y cierra filas en torno al acuer"
-    },
-    "category": "政策",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "西班牙签证新动态",
-    "original_title": "LISTED: All the major changes in Spain to expect in 2027",
+    "title": "西班牙居留新动态",
+    "original_title": "The Local invests in Belong Europe to help foreigners navigate immigration bureaucracy",
     "source": {
       "name": "The Local ES",
-      "url": "https://www.thelocal.es/20261208/listed-all-the-major-changes-in-spain-in-2027-you-need-to-know",
-      "summary": "A new government, an increase in minimum wage, more tourist taxes and changes to the Digital Nomad Visa, here's what's changing in Spain in 2027."
+      "url": "https://www.thelocal.es/20261208/the-local-invests-in-belong-europe-to-help-foreigners-navigate-immigration-bureaucracy",
+      "summary": "The Local has invested in the tech company Belong Europe, whose apps help people who have moved abroad track their path to permanent residency and citizenship."
     },
-    "category": "签证",
-    "date": "2026-12-08"
+    "category": "居留",
+    "date": "2026-12-09"
   },
   {
     "title": "西班牙大学改革",
@@ -151,17 +162,6 @@
       "summary": "El republicano ha coaccionado a las universidades y colegios universitarios para que apoyen sus “prioridades” educativas a cambio de financiamiento, según el reporte de PEN America"
     },
     "category": "留学",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "西班牙教育推出",
-    "original_title": "ANPE obtiene 457 representantes en la mesa con el Ministerio de Educación, STEs-i 420, CSIF 356, CC.OO. 347 y UGT 160",
-    "source": {
-      "name": "Europa Press Educación",
-      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-anpe-obtiene-457-representantes-mesa-ministerio-educacion-stes-420-csif-356-ccoo-347-ugt-160-20261204131648.html",
-      "summary": "ANPE se ha situado como la primera fuerza sindical del profesorado de la enseñanza pública tras las elecciones celebradas este jueves, tras obtener 457 representantes en la mesa de negociación con el "
-    },
-    "category": "教育",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   }
 ]

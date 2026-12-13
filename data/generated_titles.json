@@ -1,27 +1,5 @@
 [
   {
-    "title": "西班牙战争风险排名",
-    "original_title": "Los 50 mejores libros de 2026",
-    "source": {
-      "name": "El País",
-      "url": "https://elpais.com/babelia/2026-12-12/los-50-mejores-libros-de-2026.html",
-      "summary": "La historia familiar de Emmanuel Carrère, a través de la que se cuentan los grandes conflictos del siglo XX hasta la guerra de Ucrania, se impone en una votación en la que han participado 90 expertos."
-    },
-    "category": "战争风险",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "西班牙住房新动态",
-    "original_title": "La pobreza energética se enquista tras dos crisis y el 28% de los hogares gasta la mitad de lo necesario",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/economia-y-sociedad/pobreza-energetica-enquista-crisis-seguidas-28-hogares-gasta-mitad-necesario_1_2242309.html",
-      "summary": "La cantidad de familias que no puede mantener su casa caliente en invierno y fresca en verano cayó ligeramente en 2025, pero la cifra sigue siendo demasiado alta. El 28,1% de la población gastó la mit"
-    },
-    "category": "租房",
-    "date": "2026-12-12"
-  },
-  {
     "title": "西班牙留学新规",
     "original_title": "El CEU supera los 50.000 alumnos y amplía su oferta académica con nuevos centros y estudios",
     "source": {
@@ -30,7 +8,7 @@
       "summary": "El CEU ha superado los 50.000 alumnos en el curso 2026-2027, de los que 32.739 estudian en sus centros universitarios, 27.171 en titulaciones de grado, y 11.373 en sus diez colegios, mientras que el r"
     },
     "category": "留学",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "title": "西班牙大学新动态",
@@ -41,18 +19,29 @@
       "summary": "El 80% (39) de las universidades públicas españolas mantiene la calificación de transparente, diez son translúcidas, frente a dos en 2025, y ninguna es opaca."
     },
     "category": "留学",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
-    "title": "西班牙住房增加",
-    "original_title": "Feijóo hereda de Sánchez una economía que crece y crea empleo, pero con retos en vivienda y salarios",
+    "title": "西班牙教育新动态",
+    "original_title": "Una marea verde llena Madrid en defensa de la educación pública tras dos meses de huelga indefinida",
     "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/economia-y-sociedad/feijoo-hereda-sanchez-economia-crece-crea-empleo-retos-vivienda-salarios_1_2242349.html",
-      "summary": "El panorama macroeconómico ha sido, generalmente, un terreno cómodo para el Gobierno saliente. Los indicadores de crecimiento han ofrecido datos positivos, el empleo ha aumentado, el consumo es fuerte"
+      "name": "elDiario",
+      "url": "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html",
+      "summary": "Las medidas aprobadas por la Consejería de Educación, entre ellas un aumento de los servicios mínimos que dinamitan el efecto de los paros, ha hecho que decenas de miles de personas tomen el centro de"
     },
-    "category": "租房",
-    "date": "2026-12-12"
+    "category": "教育",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "西班牙教育新动态 (1)",
+    "original_title": "Recortes, segregación y concertada: las pistas del PP para la Educación que viene",
+    "source": {
+      "name": "elDiario",
+      "url": "https://www.eldiario.es/sociedad/recortes-segregacion-concertada-pistas-pp-educacion-viene_1_13714028.html",
+      "summary": "El partido apuesta por una Selectividad común que no puede hacer y por blindar la escuela concertada, lo que elevará la discriminación del alumnado, mientras hace ruido con el \"adoctrinamiento\" o el u"
+    },
+    "category": "教育",
+    "date": "2026-12-13"
   },
   {
     "title": "西班牙学校新动态",
@@ -63,10 +52,10 @@
       "summary": "Un centro público de una favela gana un premio internacional por su método para cuidar la salud emocional del alumnado en un ambiente tan hostil"
     },
     "category": "医疗",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
-    "title": "西班牙教育新动态",
+    "title": "西班牙教育新动态 (2)",
     "original_title": "El Consejo Escolar insiste en debatir sobre extender la obligatoriedad de la educación hasta los 18 años",
     "source": {
       "name": "Europa Press Educación",
@@ -74,7 +63,18 @@
       "summary": "El Pleno del Consejo Escolar del Estado ha aprobado este jueves su 'Informe 2026 sobre el estado del sistema educativo', que incluye casi un centenar de propuestas de mejora, entre las que destaca la "
     },
     "category": "教育",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
+  },
+  {
+    "title": "西班牙经济推出",
+    "original_title": "La economía solidaria cuenta con un 66% de mujeres en puestos de responsabilidad y logra 976 millones en ingresos",
+    "source": {
+      "name": "Europa Press Sociedad",
+      "url": "https://www.europapress.es/epsocial/responsables/noticia-economia-solidaria-cuenta-66-mujeres-puestos-responsabilidad-logra-976-millones-ingresos-20261213120253.html",
+      "summary": "&nbsp;&nbsp;&nbsp;Las mujeres ocupan el 66% de los puestos de responsabilidad en la economía solidaria, que suma 976 millones de euros en ingresos según los datos del ejercicio 2025 recogidos en 'La E"
+    },
+    "category": "政策",
+    "date": "2026-12-13"
   },
   {
     "title": "西班牙大学新动态 (1)",
@@ -85,83 +85,83 @@
       "summary": "Desarrollada por la Cátedra Ceuta-IATEB, ‘Operación Verdad’ propone una misión contrarreloj de 20 minutos en la que estudiantes de Secundaria a Universidad y Personas Adultas filtran bulos reales para"
     },
     "category": "留学",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "西班牙移民增加",
-    "original_title": "Estados Unidos pide al futuro Gobierno de España aumentar el gasto militar y frenar la inmigración irregular",
-    "source": {
-      "name": "20 Minutos",
-      "url": "https://www.20minutos.es/internacional/estados-unidos-pide-futuro-gobierno-espana-aumentar-gasto-militar-frenar-inmigracion-irregular_7072550_0.html",
-      "summary": "Estados Unidos ha expresado su disposición a reanudar la cooperación con España tras el resultado de las elecciones el pasado 29 de noviembre."
-    },
-    "category": "移民",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "title": "西班牙政策新动态",
-    "original_title": "Comprobar Primitiva: resultados de hoy, sábado 12 de diciembre de 2026",
+    "original_title": "Un acertante de la Bonoloto gana el bote de 2 millones de euros",
     "source": {
       "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-sabado-12-diciembre-2026_7072679_0.html",
-      "summary": "Comprueba los resultados de la Primitiva del sábado 12 de diciembre de 2026."
+      "url": "https://www.20minutos.es/nacional/acertante-bonoloto-gana-bote-millones-euros_7072914_0.html",
+      "summary": "El sorteo de la Bonoloto de este domingo 13 de diciembre de 2026 ha dejado un acertante de primera categoría (seis aciertos), que se lleva el bote acumulado de 2.089.722,45 euros."
     },
     "category": "政策",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "title": "西班牙政策新动态 (1)",
-    "original_title": "Comprobar Sueldazo ONCE: resultados de hoy, sábado 12 de diciembre de 2026",
+    "original_title": "Comprobar El Gordo: resultados de hoy, domingo 13 de diciembre de 2026",
     "source": {
       "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/comprobar-sueldazo-once-resultados-hoy-sabado-12-diciembre-2026_7072680_0.html",
-      "summary": "Comprueba los resultados del Sueldazo de la ONCE del sábado 12 de diciembre de 2026."
+      "url": "https://www.20minutos.es/nacional/comprobar-gordo-resultados-hoy-domingo-13-diciembre-2026_7072894_0.html",
+      "summary": "La combinación ganadora del sorteo del Gordo de la Primitiva del domingo 13 de diciembre de 2026 es la formada por los números 4, 23, 40, 41, 46. Clave 5. Puedes consultar todos los resultados en la w"
     },
     "category": "政策",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "title": "西班牙政策新动态 (2)",
-    "original_title": "Comprobar Bonoloto: resultados de hoy, sábado 12 de diciembre de 2026",
+    "original_title": "Comprobar Sueldazo ONCE: resultados de hoy, domingo 13 de diciembre de 2026",
     "source": {
       "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-12-diciembre-2026_7072678_0.html",
-      "summary": "Comprueba los resultados de la Bonoloto del sábado 12 de diciembre de 2026."
+      "url": "https://www.20minutos.es/nacional/comprobar-sueldazo-once-resultados-hoy-domingo-13-diciembre-2026_7072893_0.html",
+      "summary": "El número premiado en el sorteo del Sueldazo de la ONCE del domingo 13 de diciembre de 2026 es el 59305 de la serie 032. Puedes consultar todos los resultados en la web de 20minutos.es."
     },
     "category": "政策",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "西班牙政策改革",
-    "original_title": "Santiago Abascal en Atreju 2026: \"Nos votaron para que existiese un cambio de rumbo profundo\"",
-    "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/12/santiago-abascal-en-atreju-2026-nos-votaron-para-que-existiese-un-cambio-de-rumbo-profundo",
-      "summary": "El líder de Vox, Santiago Abascal, ha participado en Atreju, el festival de las juventudes del partido de Giorgia Meloni en Roma, después de las intervenciones de la primera ministra italiana y de Mar"
-    },
-    "category": "政策",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "title": "西班牙政策新动态 (3)",
-    "original_title": "Últimas noticias | 12 diciembre 2026 - Tarde",
+    "original_title": "Comprobar Bonoloto: resultados de hoy, domingo 13 de diciembre de 2026",
     "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/video/2026/12/12/ultimas-noticias-12-diciembre-2026-tarde",
-      "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 12 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes."
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-13-diciembre-2026_7072892_0.html",
+      "summary": "La combinación ganadora del sorteo de la Bonoloto del domingo 13 de diciembre de 2026 es la formada por los números 3, 19, 25, 32, 35, 39. Complementario 22, reintegro 3. Puedes consultar todos los re"
     },
     "category": "政策",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "title": "西班牙政策新动态 (4)",
-    "original_title": "Puigdemont recibe ovación en el parlamento catalán tras volver a Barcelona",
+    "original_title": "Ataque ruso con dron contra hospital en Zaporizhzhia deja 6 heridos y obliga a evacuar pacientes",
     "source": {
       "name": "Euronews ES",
-      "url": "https://es.euronews.com/video/2026/12/12/puigdemont-recibe-ovacion-en-el-parlamento-catalan-tras-volver-a-barcelona",
-      "summary": "El líder independentista catalán Carles Puigdemont regresó a Barcelona el sábado 12 de diciembre de 2026, nueve años después de huir del país tras el fallido intento de independencia de Cataluña. El e"
+      "url": "https://es.euronews.com/video/2026/12/13/ataque-ruso-con-dron-contra-hospital-en-zaporizhzhia-deja-6-heridos-y-obliga-a-evacuar-pac",
+      "summary": "Al menos seis personas heridas y 29 pacientes trasladados tras un ataque ruso contra un hospital de Zaporiyia el 13/12/2026. Otro ataque causó un gran incendio industrial en el norte de Ucrania."
     },
     "category": "政策",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
+  },
+  {
+    "title": "西班牙失业下降",
+    "original_title": "¿Viaja a Portugal esta Navidad? Las huelgas de easyJet y Ryanair amenazan con complicar las fiestas",
+    "source": {
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/2026/12/13/huelgas-easyjet-ryanair-portugal-navidad-fechas-aeropuertos-afectados",
+      "summary": "Los trabajadores de easyJet y Ryanair han convocado huelgas en Portugal entre Navidad y Año Nuevo para reclamar mejoras salariales y laborales. Los paros podrían complicar los desplazamientos aéreos d"
+    },
+    "category": "政策",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "西班牙政策新动态 (5)",
+    "original_title": "Últimas noticias | 13 diciembre 2026 - Tarde",
+    "source": {
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/video/2026/12/13/ultimas-noticias-13-diciembre-2026-tarde",
+      "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 13 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes."
+    },
+    "category": "政策",
+    "date": "2026-12-13"
   }
 ]

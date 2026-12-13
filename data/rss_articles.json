@@ -1,21 +1,5 @@
 [
   {
-    "title": "Los 50 mejores libros de 2026",
-    "link": "https://elpais.com/babelia/2026-12-12/los-50-mejores-libros-de-2026.html",
-    "summary": "La historia familiar de Emmanuel Carrère, a través de la que se cuentan los grandes conflictos del siglo XX hasta la guerra de Ucrania, se impone en una votación en la que han participado 90 expertos. La no ficción literaria y grandes novelas firmadas por escritoras protagonizan una lista con 50 tít",
-    "published": "Sat, 12 Dec 2026 04:30:00 GMT",
-    "source": "El País",
-    "score": 5
-  },
-  {
-    "title": "La pobreza energética se enquista tras dos crisis y el 28% de los hogares gasta la mitad de lo necesario",
-    "link": "https://www.infolibre.es/economia-y-sociedad/pobreza-energetica-enquista-crisis-seguidas-28-hogares-gasta-mitad-necesario_1_2242309.html",
-    "summary": "La cantidad de familias que no puede mantener su casa caliente en invierno y fresca en verano cayó ligeramente en 2025, pero la cifra sigue siendo demasiado alta. El 28,1% de la población gastó la mitad de lo que necesitaría para mantener la vivienda aclimatada, lo que equivale a 5,6 millones de hog",
-    "published": "Sat, 12 Dec 2026 05:01:40 +0000",
-    "source": "InfoLibre",
-    "score": 4
-  },
-  {
     "title": "El CEU supera los 50.000 alumnos y amplía su oferta académica con nuevos centros y estudios",
     "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-ceu-supera-50000-alumnos-amplia-oferta-academica-nuevos-centros-estudios-20261210133141.html",
     "summary": "El CEU ha superado los 50.000 alumnos en el curso 2026-2027, de los que 32.739 estudian en sus centros universitarios, 27.171 en titulaciones de grado, y 11.373 en sus diez colegios, mientras que el resto de sus alumnos corresponden a Formación Profesional y otros estudios.",
@@ -32,11 +16,19 @@
     "score": 4
   },
   {
-    "title": "Feijóo hereda de Sánchez una economía que crece y crea empleo, pero con retos en vivienda y salarios",
-    "link": "https://www.infolibre.es/economia-y-sociedad/feijoo-hereda-sanchez-economia-crece-crea-empleo-retos-vivienda-salarios_1_2242349.html",
-    "summary": "El panorama macroeconómico ha sido, generalmente, un terreno cómodo para el Gobierno saliente. Los indicadores de crecimiento han ofrecido datos positivos, el empleo ha aumentado, el consumo es fuerte y cuestiones como el avance del Salario Mínimo Interprofesional (SMI) han servido de bandera al Eje",
-    "published": "Fri, 11 Dec 2026 18:08:34 +0000",
-    "source": "InfoLibre",
+    "title": "Una marea verde llena Madrid en defensa de la educación pública tras dos meses de huelga indefinida",
+    "link": "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html",
+    "summary": "Las medidas aprobadas por la Consejería de Educación, entre ellas un aumento de los servicios mínimos que dinamitan el efecto de los paros, ha hecho que decenas de miles de personas tomen el centro de la capital en apoyo al profesorado en huelga indefinida desde el 14 de octubre Recortes, segregació",
+    "published": "Sun, 13 Dec 2026 13:37:22 +0000",
+    "source": "elDiario",
+    "score": 3
+  },
+  {
+    "title": "Recortes, segregación y concertada: las pistas del PP para la Educación que viene",
+    "link": "https://www.eldiario.es/sociedad/recortes-segregacion-concertada-pistas-pp-educacion-viene_1_13714028.html",
+    "summary": "El partido apuesta por una Selectividad común que no puede hacer y por blindar la escuela concertada, lo que elevará la discriminación del alumnado, mientras hace ruido con el \"adoctrinamiento\" o el uso del español como lengua vehicular para tapar unos probables recortesLos 14 años de gobiernos del ",
+    "published": "Sun, 06 Dec 2026 21:35:28 +0000",
+    "source": "elDiario",
     "score": 3
   },
   {
@@ -56,6 +48,14 @@
     "score": 3
   },
   {
+    "title": "La economía solidaria cuenta con un 66% de mujeres en puestos de responsabilidad y logra 976 millones en ingresos",
+    "link": "https://www.europapress.es/epsocial/responsables/noticia-economia-solidaria-cuenta-66-mujeres-puestos-responsabilidad-logra-976-millones-ingresos-20261213120253.html",
+    "summary": "&nbsp;&nbsp;&nbsp;Las mujeres ocupan el 66% de los puestos de responsabilidad en la economía solidaria, que suma 976 millones de euros en ingresos según los datos del ejercicio 2025 recogidos en 'La Economía Social y Solidaria enseña el corazón. Informe de Auditoría/Balance Social 2026', presentado ",
+    "published": "Sun, 13 Dec 2026 11:02:53 GMT",
+    "source": "Europa Press Sociedad",
+    "score": 3
+  },
+  {
     "title": "¡No te pierdas este escape room gratuito para combatir los bulos!",
     "link": "https://www.educaciontrespuntocero.com/recursos/escape-room-bulos-operacion-verdad/",
     "summary": "Desarrollada por la Cátedra Ceuta-IATEB, ‘Operación Verdad’ propone una misión contrarreloj de 20 minutos en la que estudiantes de Secundaria a Universidad y Personas Adultas filtran bulos reales para salvar a un extraterrestre.",
@@ -64,59 +64,83 @@
     "score": 3
   },
   {
-    "title": "Estados Unidos pide al futuro Gobierno de España aumentar el gasto militar y frenar la inmigración irregular",
-    "link": "https://www.20minutos.es/internacional/estados-unidos-pide-futuro-gobierno-espana-aumentar-gasto-militar-frenar-inmigracion-irregular_7072550_0.html",
-    "summary": "Estados Unidos ha expresado su disposición a reanudar la cooperación con España tras el resultado de las elecciones el pasado 29 de noviembre.",
-    "published": "Sat, 12 Dec 2026 22:51:43 +0100",
+    "title": "Un acertante de la Bonoloto gana el bote de 2 millones de euros",
+    "link": "https://www.20minutos.es/nacional/acertante-bonoloto-gana-bote-millones-euros_7072914_0.html",
+    "summary": "El sorteo de la Bonoloto de este domingo 13 de diciembre de 2026 ha dejado un acertante de primera categoría (seis aciertos), que se lleva el bote acumulado de 2.089.722,45 euros.",
+    "published": "Sun, 13 Dec 2026 22:09:48 +0100",
     "source": "20 Minutos",
     "score": 2
   },
   {
-    "title": "Comprobar Primitiva: resultados de hoy, sábado 12 de diciembre de 2026",
-    "link": "https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-sabado-12-diciembre-2026_7072679_0.html",
-    "summary": "Comprueba los resultados de la Primitiva del sábado 12 de diciembre de 2026.",
-    "published": "Sat, 12 Dec 2026 20:00:04 +0100",
+    "title": "Comprobar El Gordo: resultados de hoy, domingo 13 de diciembre de 2026",
+    "link": "https://www.20minutos.es/nacional/comprobar-gordo-resultados-hoy-domingo-13-diciembre-2026_7072894_0.html",
+    "summary": "La combinación ganadora del sorteo del Gordo de la Primitiva del domingo 13 de diciembre de 2026 es la formada por los números 4, 23, 40, 41, 46. Clave 5. Puedes consultar todos los resultados en la web de 20minutos.es.",
+    "published": "Sun, 13 Dec 2026 20:00:04 +0100",
     "source": "20 Minutos",
     "score": 2
   },
   {
-    "title": "Comprobar Sueldazo ONCE: resultados de hoy, sábado 12 de diciembre de 2026",
-    "link": "https://www.20minutos.es/nacional/comprobar-sueldazo-once-resultados-hoy-sabado-12-diciembre-2026_7072680_0.html",
-    "summary": "Comprueba los resultados del Sueldazo de la ONCE del sábado 12 de diciembre de 2026.",
-    "published": "Sat, 12 Dec 2026 20:00:05 +0100",
+    "title": "Comprobar Sueldazo ONCE: resultados de hoy, domingo 13 de diciembre de 2026",
+    "link": "https://www.20minutos.es/nacional/comprobar-sueldazo-once-resultados-hoy-domingo-13-diciembre-2026_7072893_0.html",
+    "summary": "El número premiado en el sorteo del Sueldazo de la ONCE del domingo 13 de diciembre de 2026 es el 59305 de la serie 032. Puedes consultar todos los resultados en la web de 20minutos.es.",
+    "published": "Sun, 13 Dec 2026 20:00:03 +0100",
     "source": "20 Minutos",
     "score": 2
   },
   {
-    "title": "Comprobar Bonoloto: resultados de hoy, sábado 12 de diciembre de 2026",
-    "link": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-12-diciembre-2026_7072678_0.html",
-    "summary": "Comprueba los resultados de la Bonoloto del sábado 12 de diciembre de 2026.",
-    "published": "Sat, 12 Dec 2026 20:00:03 +0100",
+    "title": "Comprobar Bonoloto: resultados de hoy, domingo 13 de diciembre de 2026",
+    "link": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-domingo-13-diciembre-2026_7072892_0.html",
+    "summary": "La combinación ganadora del sorteo de la Bonoloto del domingo 13 de diciembre de 2026 es la formada por los números 3, 19, 25, 32, 35, 39. Complementario 22, reintegro 3. Puedes consultar todos los resultados en la web de 20minutos.es.",
+    "published": "Sun, 13 Dec 2026 20:00:03 +0100",
     "source": "20 Minutos",
     "score": 2
   },
   {
-    "title": "Santiago Abascal en Atreju 2026: \"Nos votaron para que existiese un cambio de rumbo profundo\"",
-    "link": "https://es.euronews.com/2026/12/12/santiago-abascal-en-atreju-2026-nos-votaron-para-que-existiese-un-cambio-de-rumbo-profundo",
-    "summary": "El líder de Vox, Santiago Abascal, ha participado en Atreju, el festival de las juventudes del partido de Giorgia Meloni en Roma, después de las intervenciones de la primera ministra italiana y de Marine Le Pen en esta misma edición.",
-    "published": "Sat, 12 Dec 2026 19:11:18 +0100",
+    "title": "Ataque ruso con dron contra hospital en Zaporizhzhia deja 6 heridos y obliga a evacuar pacientes",
+    "link": "https://es.euronews.com/video/2026/12/13/ataque-ruso-con-dron-contra-hospital-en-zaporizhzhia-deja-6-heridos-y-obliga-a-evacuar-pac",
+    "summary": "Al menos seis personas heridas y 29 pacientes trasladados tras un ataque ruso contra un hospital de Zaporiyia el 13/12/2026. Otro ataque causó un gran incendio industrial en el norte de Ucrania.",
+    "published": "Sun, 13 Dec 2026 22:25:43 +0100",
     "source": "Euronews ES",
     "score": 2
   },
   {
-    "title": "Últimas noticias | 12 diciembre 2026 - Tarde",
-    "link": "https://es.euronews.com/video/2026/12/12/ultimas-noticias-12-diciembre-2026-tarde",
-    "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 12 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes.",
-    "published": "Sat, 12 Dec 2026 18:00:34 +0100",
+    "title": "¿Viaja a Portugal esta Navidad? Las huelgas de easyJet y Ryanair amenazan con complicar las fiestas",
+    "link": "https://es.euronews.com/2026/12/13/huelgas-easyjet-ryanair-portugal-navidad-fechas-aeropuertos-afectados",
+    "summary": "Los trabajadores de easyJet y Ryanair han convocado huelgas en Portugal entre Navidad y Año Nuevo para reclamar mejoras salariales y laborales. Los paros podrían complicar los desplazamientos aéreos durante uno de los periodos de mayor demanda del año.",
+    "published": "Sun, 13 Dec 2026 19:29:52 +0100",
     "source": "Euronews ES",
     "score": 2
   },
   {
-    "title": "Puigdemont recibe ovación en el parlamento catalán tras volver a Barcelona",
-    "link": "https://es.euronews.com/video/2026/12/12/puigdemont-recibe-ovacion-en-el-parlamento-catalan-tras-volver-a-barcelona",
-    "summary": "El líder independentista catalán Carles Puigdemont regresó a Barcelona el sábado 12 de diciembre de 2026, nueve años después de huir del país tras el fallido intento de independencia de Cataluña. El expresidente renovó su llamamiento a la independencia ante el parlamento regional.",
-    "published": "Sat, 12 Dec 2026 15:59:03 +0100",
+    "title": "Últimas noticias | 13 diciembre 2026 - Tarde",
+    "link": "https://es.euronews.com/video/2026/12/13/ultimas-noticias-13-diciembre-2026-tarde",
+    "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 13 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes.",
+    "published": "Sun, 13 Dec 2026 18:00:34 +0100",
     "source": "Euronews ES",
+    "score": 2
+  },
+  {
+    "title": "El Banco de España alerta del riesgo de concentración en titulizaciones al caer a 29 los bancos emisores en 2025",
+    "link": "https://www.expansion.com/empresas/banca/2026/12/13/banco-espana-alerta-riesgo-concentracion-titulizaciones-caer-29-bancos-emisores-2025.html",
+    "summary": "El Banco de España ha advertido del riesgo que supone para la estabilidad financiera del país la creciente concentración en la emisión de titulizaciones de las entidades financieras tras reducirse a 29 el número de bancos activos en 2025, frente a los 38 de 2020.",
+    "published": "Sun, 13 Dec 2026 15:48:15 +0100",
+    "source": "Expansión",
+    "score": 2
+  },
+  {
+    "title": "Le Pen avisa: cuestionará el marco presupuestario de la UE si Macron lo suscribe ahora",
+    "link": "https://www.expansion.com/economia/2026/12/13/le-pen-avisa-cuestionara-marco-presupuestario-ue-macron-suscribe.html",
+    "summary": "La candidata al Elíseo de la extrema derecha francesa y favorita de las encuestas, Marine Le Pen, ha exigido al todavía presidente, Emmanuel Macron, que no firme ahora ningún acuerdo sobre el marco presupuestario de la Unión Europea (UE) y ha avisado de que, si lo hace, lo cuestionará si llega al po",
+    "published": "Sun, 13 Dec 2026 15:28:45 +0100",
+    "source": "Expansión",
+    "score": 2
+  },
+  {
+    "title": "Siete de cada diez empresarios apuestan por incentivar que se trabaje más allá de la edad legal de jubilación",
+    "link": "https://www.expansion.com/economia/2026/12/13/siete-diez-empresarios-apuestan-incentivar-trabaje-alla-edad-legal-jubilacion.html",
+    "summary": "El informe sitúa esta propuesta como la segunda más respaldada por las compañías entre las medidas planteadas para reforzar el sistema, por detrás del fomento de los planes de pensiones privados complementarios al sistema público, que cuenta con el apoyo del 69,5% de los encuestados.",
+    "published": "Sun, 13 Dec 2026 13:56:19 +0100",
+    "source": "Expansión",
     "score": 2
   },
   {
@@ -124,15 +148,7 @@
     "link": "https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html",
     "summary": "Las rentas de las nuevas viviendas anunciadas aumentan a doble dígito en ciudades como Palencia, Huesca, Zamora o Cuenca mientras que se estabilizan en Barcelona y en Madrid se alzan ya por debajo del 5%.",
     "published": "Sat, 12 Dec 2026 19:15:00 +0100",
-    "source": "Expansión",
-    "score": 2
-  },
-  {
-    "title": "Los mejores móviles del año en la gama 'ultra alta'",
-    "link": "https://www.expansion.com/tecnologia/2026/12/12/mejores-moviles-ano-gama-ultra-alta.html",
-    "summary": "Una selección de los lanzamientos más punteros en telefonía móvil de gama alta durante el 2026.",
-    "published": "Sat, 12 Dec 2026 19:05:00 +0100",
-    "source": "Expansión",
+    "source": "Expansión Economía",
     "score": 2
   },
   {
@@ -149,6 +165,22 @@
     "summary": "Todas las claves sobre la fiscalidad que en 2027 afectará a trabajadores, autónomos, profesionales y empresas.",
     "published": "Sat, 12 Dec 2026 00:06:00 +0100",
     "source": "Expansión Economía",
+    "score": 2
+  },
+  {
+    "title": "The best Christmas markets in Spain in 2026",
+    "link": "https://www.thelocal.es/20241127/christmas-markets-in-spain",
+    "summary": "They may not have the prestige of their Central European counterparts, but Christmas markets are becoming more and more popular across Spain from smaller craft markets to the vast collection of stalls in Madrid’s Plaza Mayor.",
+    "published": "Wed, 27 Nov 2024 11:41:47 +0100",
+    "source": "The Local ES",
+    "score": 2
+  },
+  {
+    "title": "LISTED: All the major changes to expect in Spain in 2027",
+    "link": "https://www.thelocal.es/20261208/listed-all-the-major-changes-in-spain-in-2027-you-need-to-know",
+    "summary": "A new government, an increase in the minimum wage, more tourist taxes, changes to the Digital Nomad Visa and plenty more - here's what's changing in Spain in 2027.",
+    "published": "Tue, 08 Dec 2026 12:54:58 +0100",
+    "source": "The Local ES",
     "score": 2
   },
   {
@@ -192,11 +224,19 @@
     "score": 2
   },
   {
-    "title": "Llegan a Madrid 72 refugiados procedentes de Egipto, que se suman a los 215 llegados este jueves por reasentamiento",
-    "link": "https://www.europapress.es/epsocial/migracion/noticia-llegan-madrid-72-refugiados-procedentes-egipto-suman-215-llegados-jueves-reasentamiento-20261211150051.html",
-    "summary": "Un total de 72 personas refugiadas han llegado este viernes al Aeropuerto Adolfo Suárez Madrid-Barajas procedentes de Egipto, un grupo que se suma a las 215 acogidas este jueves dentro del Programa Nacional de Reasentamiento 2026 y completa un operativo de 287 llegadas.",
-    "published": "Fri, 11 Dec 2026 14:00:51 GMT",
+    "title": "Talento y retorno: las ventajas de contratar a jóvenes en situación de vulnerabilidad",
+    "link": "https://www.europapress.es/epsocial/infancia/noticia-talento-retorno-ventajas-contratar-jovenes-situacion-vulnerabilidad-20261213110251.html",
+    "summary": "&nbsp;&nbsp;&nbsp;Los jóvenes en situación de vulnerabilidad siguen afrontando importantes barreras para acceder a un empleo digno y construir un proyecto de vida autónomo, a pesar de representar \"talento y retorno\" para las empresas españolas al cubrir las necesidades del mercado laboral.",
+    "published": "Sun, 13 Dec 2026 10:02:51 GMT",
     "source": "Europa Press Sociedad",
+    "score": 2
+  },
+  {
+    "title": "Trabajadores y pobres: “Estamos pendientes de cada céntimo”",
+    "link": "https://elpais.com/sociedad/2026-12-13/trabajadores-y-pobres-estamos-pendientes-de-cada-centimo.html",
+    "summary": "España, una de las economías europeas que más crece, no encuentra la fórmula para combatir la pobreza. Las historias de Carlos Andrés, Carmen, Katherine y Ainhoa demuestran que un empleo ya no garantiza tener lo básico cubierto",
+    "published": "Sun, 13 Dec 2026 04:30:01 GMT",
+    "source": "El País Sociedad",
     "score": 2
   },
   {
@@ -216,83 +256,91 @@
     "score": 2
   },
   {
-    "title": "El regreso de Carles Puigdemont a Catalunya, en imágenes",
-    "link": "https://www.lavanguardia.com/politica/20261212/11706744/regreso-carles-puigdemont-catalunya-imagenes.html",
-    "summary": "El expresident de la Generalitat vuelve tras nueve años de exilio después de que el Tribunal Supremo le haya aplicado la ley de amnistía",
-    "published": "12 Dec 2026 10:41:22 +0100",
-    "source": "La Vanguardia",
-    "score": 1
-  },
-  {
-    "title": "El PP y Vox cargan contra el regreso de Puigdemont y la Ley de Amnistía",
-    "link": "https://www.lavanguardia.com/politica/20261212/11706857/pp-vox-cargan-regreso-puigdemont-ley-amnistia.html",
-    "summary": "Los populares ven en la vuelta del expresidente catalán el “último ejemplo de la degradación” del Gobierno de Sánchez, mientras Garriga denuncia la “impunidad a cambio de investiduras”",
-    "published": "12 Dec 2026 15:21:30 +0100",
-    "source": "La Vanguardia",
-    "score": 1
-  },
-  {
-    "title": "Puigdemont regresa a Catalunya nueve años después: \"El referéndum y la proclamación de independencia fueron actos legítimos\"",
-    "link": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html",
-    "summary": "El retorno del expresident combina la institucionalidad en el Parlament con un acto popular que Junts pretende que suponga un revulsivo al declive que le pronostican todas las encuestasLa Catalunya a la que vuelve Puigdemont: más población, menos delincuencia y con la vivienda y Rodalies al límite\n\n",
-    "published": "Sat, 12 Dec 2026 07:08:26 +0000",
+    "title": "Dos profesores madrileños intentan que Ayuso dedique su libro a la educación pública y acaban detenidos",
+    "link": "https://www.eldiario.es/madrid/profesores-madrilenos-ayuso-dedique-libro-educacion-publica-acaba-detenido_1_13733320.html",
+    "summary": "Los docentes, que han sido puestos en libertad con cargos, se han presentado en el Corte Inglés de la calle Goya donde la presidenta madrileña firmaba su libro para intentar lograr que se siente a negociar con el comité de huelga. La huelga indefinida de los profesores de la educación pública de la ",
+    "published": "Sun, 13 Dec 2026 15:16:59 +0000",
     "source": "elDiario",
     "score": 1
   },
   {
-    "title": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco",
-    "link": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html",
-    "summary": "El tribunal considera que si no paraliza este trámite, el proceso que se sigue ante la jurisdicción civil para cerrar esa fundación podría acabar con ella antes de que se pronuncieVíctimas del franquismo acusan a Ester Muñoz de “blanquear la dictadura” al querer derogar la ley de memoria\n        La ",
-    "published": "Fri, 11 Dec 2026 16:32:26 +0000",
-    "source": "elDiario",
-    "score": 1
-  },
-  {
-    "title": "Jesús Villegas, el juez tertuliano que ocupó el juzgado de Marlaska y ahora hace campaña para vetar su regreso a la judicatura",
-    "link": "https://www.eldiario.es/politica/jesus-villegas-juez-tertuliano-ocupo-juzgado-marlaska-ahora-campana-vetar-regreso-judicatura_1_13731250.html",
-    "summary": "El Poder Judicial ha abierto de oficio una investigación al magistrado, que compatibiliza su labor en un juzgado de violencia de género de Valencia con una febril actividad en televisiones y redes socialesEl Poder Judicial abre una investigación al juez que recoge firmas contra Marlaska\n\n        En ",
-    "published": "Fri, 11 Dec 2026 20:23:49 +0000",
-    "source": "elDiario",
-    "score": 1
-  },
-  {
-    "title": "Uno de los jueces que revisa el censo cuestiona en X si hubo \"irregularidades\" en la victoria del PSOE en Melilla",
-    "link": "https://www.infolibre.es/justicia/jueces-revisa-censo-cuestiona-x-si-hubo-irregularidades-victoria-psoe-melilla_1_2241918.html",
-    "summary": "La victoria del PSOE en Melilla el 29N, donde ha obtenido el único diputado y los dos senadores en juego, es algo \"llamativo, estadísticamente hablando\", según el juez número 2 de la Sección de lo Contencioso-Administrativo del Tribunal de Melilla. El juez es Fernando Portillo, cuyo perfil en X, @Ju",
-    "published": "Sat, 12 Dec 2026 05:01:39 +0000",
+    "title": "Archivos inéditos del Elíseo desvelan que Felipe González estaba al tanto de la actividad de los GAL",
+    "link": "https://www.infolibre.es/mediapart/archivos-ineditos-eliseo-desvelan-felipe-gonzalez-actividad-gal_1_2242441.html",
+    "summary": "Cuatro décadas más tarde, los archivos de la presidencia de François Mitterrand comienzan a hablar, desvelando uno de los escándalos diplomáticos más opacos de principios de los años 80.Según documentos inéditos consultados por Mediapart, el jefe de Estado francés fue informado personalmente, ya en ",
+    "published": "Sun, 13 Dec 2026 08:35:49 +0000",
     "source": "InfoLibre",
     "score": 1
   },
   {
-    "title": "De Lisboa a Roma, las protestas por la vivienda y el coste de vida vuelven a las calles",
-    "link": "https://es.euronews.com/2026/12/12/de-lisboa-a-roma-las-protestas-por-la-vivienda-y-el-coste-de-vida-vuelven-a-las-calles",
-    "summary": "En Portugal, la plataforma Casa para Viver retomó la lucha contra el coste de la vida y la falta de vivienda con una manifestación que llevó a miles de personas a las calles de Oporto, Coímbra y Lisboa. En Italia, la capital Roma fue escenario de protestas similares.",
-    "published": "Sat, 12 Dec 2026 18:25:35 +0100",
+    "title": "Los obstáculos que frenan a AfD para llegar al poder y que Vox nunca encontró",
+    "link": "https://www.infolibre.es/internacional/obstaculos-frenan-afd-llegar-vox-encontro_1_2242402.html",
+    "summary": "Alternativa para Alemania (AfD) gobierna desde este martes la región de Sajonia-Anhalt. Es la primera vez que la ultraderecha alemana preside un Land desde la Segunda Guerra Mundial. Ulrich Siegmund fue investido en segunda votación con cinco votos de fuera de su partido, como contó infoLibre, y ha ",
+    "published": "Sun, 13 Dec 2026 05:01:25 +0000",
+    "source": "InfoLibre",
+    "score": 1
+  },
+  {
+    "title": "PP y Vox eliminan impuestos ambientales en Andalucía y abren la veda para otras comunidades",
+    "link": "https://www.infolibre.es/medioambiente/pp-vox-eliminan-impuestos-ambientales-andalucia-abren-veda-comunidades_1_2242250.html",
+    "summary": "Tras meses de presión, Vox ha conseguido en Andalucía eliminar tres impuestos autonómicos verdes que llevaban entre 15 y 20 años vigentes con el falso argumento de que \"las familias andaluzas\" se ahorrarán a partir de ahora tres millones de euros al año. Especialistas en medioambiente advierten que ",
+    "published": "Sun, 13 Dec 2026 05:01:27 +0000",
+    "source": "InfoLibre",
+    "score": 1
+  },
+  {
+    "title": "David Lisnard irrumpe en la carrera presidencial francesa con un gran mitin en Lyon",
+    "link": "https://es.euronews.com/2026/12/13/david-lisnard-elecciones-presidenciales-francia-primer-mitin-lyon",
+    "summary": "El alcalde de Cannes y candidato a las elecciones presidenciales francesas de 2027, David Lisnard, reivindicó \"el viento de la libertad\" y \"el espíritu de independencia\" en su primer gran mitin de campaña.",
+    "published": "Sun, 13 Dec 2026 21:57:16 +0100",
     "source": "Euronews ES",
     "score": 1
   },
   {
-    "title": "Protestas en más de 40 ciudades alemanas piden al Tribunal Constitucional revisar a la AfD",
-    "link": "https://es.euronews.com/2026/12/12/protestas-en-mas-de-40-ciudades-alemanas-piden-al-tribunal-constitucional-revisar-a-la-afd",
-    "summary": "Tras la elección del primer ministro regional de la AfD en Alemania surge resistencia nacional. El sábado habrá protestas en más de 40 ciudades contra el extremismo de derechas y en defensa de la democracia.",
-    "published": "Sat, 12 Dec 2026 17:39:00 +0100",
+    "title": "¿Quién decide cuándo atacar? La IA y las armas autónomas redefinen las reglas de la guerra en Ucrania",
+    "link": "https://es.euronews.com/2026/12/13/ucrania-dilema-armas-autonomas-inteligencia-artificial-guerra",
+    "summary": "La IA permite desarrollar armas más rápidas y precisas, pero también entraña nuevos riesgos. Un representante de la empresa responsable del BARS, un misil-dron ucraniano desarrollado en un lugar secreto de Alemania, explica por qué las armas totalmente autónomas siguen siendo una realidad lejana.",
+    "published": "Sun, 13 Dec 2026 21:31:41 +0100",
     "source": "Euronews ES",
     "score": 1
   },
   {
-    "title": "Protestas masivas en Roma y Berlín contra Meloni y AfD",
-    "link": "https://es.euronews.com/video/2026/12/12/protestas-masivas-en-roma-y-berlin-contra-el-gobierno-italiano-y-la-ultraderecha-alemana",
-    "summary": "Miles marcharon en Roma y Berlín contra el Gobierno de Giorgia Meloni en Italia y la elección del primer líder regional ultraderechista alemán desde la Segunda Guerra Mundial.",
-    "published": "Sat, 12 Dec 2026 17:10:46 +0100",
+    "title": "Elecciones en Francia: Los Verdes respaldan a Mélenchon en una decisión que divide a la izquierda",
+    "link": "https://es.euronews.com/2026/12/13/verdes-franceses-respaldan-melenchon-elecciones-presidenciales-francia-2027",
+    "summary": "A poco más de cuatro meses de las elecciones presidenciales francesas, la candidata de extrema derecha Marine Le Pen lidera los sondeos para suceder al centrista Emmanuel Macron, seguida de cerca por Jean-Luc Mélenchon, que acaba de sumar el respaldo de los Verdes.",
+    "published": "Sun, 13 Dec 2026 19:37:40 +0100",
     "source": "Euronews ES",
     "score": 1
   },
   {
-    "title": "Tregua del petróleo antes de Navidad",
-    "link": "https://www.expansion.com/opinion/2026/12/12/tregua-petroleo-navidad.html",
-    "summary": "Después de haber tensionado los precios en todo el mundo desde la pasada primavera hasta el punto de haber forzado a los grandes bancos centrales a subir nuevamente sus tipos de interés, el petróleo parece conceder una tregua antes de Navidad.",
-    "published": "Sat, 12 Dec 2026 10:22:56 +0100",
+    "title": "¿Sabotaje o accidente? Serbia busca respuestas tras las devastadoras explosiones en una fábrica",
+    "link": "https://es.euronews.com/2026/12/13/serbia-investiga-causas-explosiones-fabrica-baric-posible-sabotaje",
+    "summary": "Las autoridades serbias investigan todas las posibles causas de las explosiones en una fábrica de Barič, sin descartar la hipótesis del sabotaje. La catástrofe ha dejado al menos 13 muertos, ha obligado a evacuar a más de 6.000 personas y ha provocado cuantiosos daños en las viviendas.",
+    "published": "Sun, 13 Dec 2026 19:08:26 +0100",
+    "source": "Euronews ES",
+    "score": 1
+  },
+  {
+    "title": "Los convenios colectivos firmados este año recogen una subida salarial media del 3,6%, por debajo del IPC",
+    "link": "https://www.expansion.com/economia/2026/12/13/convenios-colectivos-firmados-ano-recogen-subida-salarial-media-3-6-debajo-ipc.html",
+    "summary": "Los convenios colectivos firmados este año contemplan una subida salarial media del 3,60% hasta noviembre, porcentaje cinco décimas inferior al dato adelantado de inflación de ese mes, cuya tasa interanual se situó en el 4,1% a falta de que el Instituto Nacional de Estadística (INE) confirme el próx",
+    "published": "Sun, 13 Dec 2026 13:42:43 +0100",
     "source": "Expansión",
+    "score": 1
+  },
+  {
+    "title": "Casi 5.000 empleos suprimidos con el nuevo ajuste en los presupuestos franceses",
+    "link": "https://www.expansion.com/economia/2026/12/13/5-000-empleos-suprimidos-nuevo-ajuste-presupuestos-franceses.html",
+    "summary": "El nuevo ajuste que el Gobierno francés va a aplicar a su proyecto de presupuestos para 2027, que se está tramitando en el Parlamento y que debería ser adoptado la próxima semana si no le tumba una moción de censura, supondrá en total la supresión de cerca de 5.000 empleos.",
+    "published": "Sun, 13 Dec 2026 13:04:13 +0100",
+    "source": "Expansión Economía",
+    "score": 1
+  },
+  {
+    "title": "La Seguridad Social lo confirma: los años trabajados en otro país de la Unión Europea cuentan para la pensión de jubilación en España",
+    "link": "https://www.expansion.com/economia/2026/12/13/seguridad-social-confirma-anos-trabajados-pais-union-europea-cuentan-pension-jubilacion-espana.html",
+    "summary": "Quienes hayan trabajado en otro país durante parte de su vida laboral, tanto de la UE como de más países del mundo, pueden computar esos años cotizados en el extranjero para su pensión.",
+    "published": "Sun, 13 Dec 2026 09:04:00 +0100",
+    "source": "Expansión Economía",
     "score": 1
   },
   {
@@ -312,11 +360,11 @@
     "score": 1
   },
   {
-    "title": "Tecnología para unas redes eléctricas tensionadas",
-    "link": "https://www.expansion.com/economia/2026/12/11/tecnologia-redes-electricas-tensionadas.html",
-    "summary": "Los operadores utilizan sensores y software sofisticado para extraer más capacidad de las redes ya instaladas.",
-    "published": "Fri, 11 Dec 2026 12:39:32 +0100",
-    "source": "Expansión Economía",
+    "title": "CONFIRMED: How much you'll need to earn to get Spain's Digital Nomad Visa in 2027",
+    "link": "https://www.thelocal.es/20261103/how-much-will-i-need-to-earn-to-apply-for-spains-digital-nomad-visa-in-2027",
+    "summary": "If you're thinking of moving to Spain on the Digital Nomad Visa next year, it's important to know that the financial requirements to qualify will increase. Here's what you will need to earn.",
+    "published": "Tue, 03 Nov 2026 14:31:16 +0100",
+    "source": "The Local ES",
     "score": 1
   },
   {
@@ -333,6 +381,14 @@
     "summary": "Spain's likely new right-wing government has pledged to toughen citizenship rules, from increasing the number of years of residency required, to revoking the Spanish nationality of some naturalised citizens.",
     "published": "Wed, 09 Dec 2026 12:46:30 +0100",
     "source": "The Local ES",
+    "score": 1
+  },
+  {
+    "title": "30.000 personas salen a las calles de Madrid en defensa de la educación pública después de dos meses de huelga",
+    "link": "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
+    "summary": "Los docentes persisten en sus reivindicaciones y mantienen el pulso a la Consejería de Educación, a quien piden que se siente a negociar con el comité de huelga. Más de 40 organizaciones han respaldado la protesta",
+    "published": "Sun, 13 Dec 2026 15:12:29 GMT",
+    "source": "El País Educación",
     "score": 1
   },
   {
@@ -378,17 +434,17 @@
   {
     "title": "¿Pueden los mayores vivir de forma independiente en España? Un informe revela los desafíos en vivienda",
     "link": "https://www.europapress.es/epsocial/igualdad/noticia-pueden-mayores-vivir-forma-independiente-espana-informe-revela-desafios-vivienda-20261212113249.html",
-    "summary": "HelpAge International España ha advertido de las barreras y dificultades para que las personas mayores puedan mantener una vida independiente en la comunidad.",
+    "summary": "&nbsp;&nbsp;&nbsp;HelpAge International España ha advertido de las barreras y dificultades para que las personas mayores puedan mantener una vida independiente en la comunidad. Así se desprende del informe 'El derecho a la vivienda digna y adecuada de las personas mayores' que analiza la situación d",
     "published": "Sat, 12 Dec 2026 10:32:49 GMT",
     "source": "Europa Press Sociedad",
     "score": 1
   },
   {
-    "title": "La Defensora del Pueblo reivindica la defensa de los Derechos Humanos: \"Sigue tan viva como siempre\"",
-    "link": "https://www.europapress.es/epsocial/derechos-humanos/noticia-defensora-pueblo-reivindica-defensa-derechos-humanos-sigue-tan-viva-siempre-20261211134923.html",
-    "summary": "MADRID, 11 (EUROPA PRESS)\n   La Defensora del Pueblo, Teresa Jiménez-Becerril, aseguró este jueves que \"la defensa de los Derechos Humanos sigue tan viva como siempre\" y ha reivindicado el trabajo del Defensor del Pueblo como institución de defensa de los derechos humanos.",
-    "published": "Fri, 11 Dec 2026 12:49:23 GMT",
-    "source": "Europa Press Sociedad",
+    "title": "Delightex Edu: en qué consiste y seis formas de utilizarla para que tu alumnado cree sus propias experiencias interactivas",
+    "link": "https://www.educaciontrespuntocero.com/tecnologia/delightex-edu-aplicaciones/",
+    "summary": "Esta plataforma permite a docentes y estudiantes diseñar mundos y escenarios en 3D, programar videojuegos o dar vida a personajes mediante realidad virtual, realidad aumentada e inteligencia artificial.",
+    "published": "Sun, 13 Dec 2026 11:00:00 +0000",
+    "source": "Educación 3.0",
     "score": 1
   },
   {
@@ -432,14 +488,6 @@
     "score": 1
   },
   {
-    "title": "El Supremo establece que la venta de ‘gas de la risa’ con fines recreativos es un delito contra la salud pública",
-    "link": "https://elpais.com/sociedad/2026-12-11/el-supremo-establece-que-la-venta-de-gas-de-la-risa-con-fines-recreativos-es-un-delito-contra-la-salud-publica.html",
-    "summary": "El alto tribunal confirma dos condenas por traficar con óxido nitroso y avala que se persiga penalmente a quien comercie con esta sustancia",
-    "published": "Fri, 11 Dec 2026 06:30:00 GMT",
-    "source": "El País Sociedad",
-    "score": 1
-  },
-  {
     "title": "Así es la Catalunya a la que llega Puigdemont: gobierno socialista de Illa, independentismo dividido y la vivienda, primera preocupación",
     "link": "https://www.20minutos.es/cataluna/asi-es-catalunya-que-llega-puigdemont-gobierno-socialista-illa-independentismo-dividido-vivienda-primera-preocupacion_7071326_0.html",
     "summary": "El líder de Junts también deberá diseñar cómo recuperar el apoyo electoral perdido de su partida en los últimos comicios antes de que lleguen las elecciones municipales de mayo y, en 2028, las autonómicas.",
@@ -448,226 +496,258 @@
     "score": 1
   },
   {
-    "title": "Carles Puigdemont regresa a Barcelona y culmina la aplicación de la amnistía tras nueve años en Bélgica",
-    "link": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html",
-    "summary": "El expresidente catalán ha aterrizado en el aeropuerto de El Prat en un vuelo chárter procedente de Bruselas y se ha dirigido al Parlament",
-    "published": "Sat, 12 Dec 2026 14:07:05 GMT",
+    "title": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
+    "link": "https://elpais.com/espana/catalunya/2026-12-13/fallece-pasqual-maragall-el-politico-olimpico-que-quiso-cambiar-espana.html",
+    "summary": "‘President’ de la Generalitat entre 2003 y 2006, pasará a la historia como un exitoso alcalde de Barcelona y el impulsor del Estatuto de Autonomía que trató de ensanchar la idea de España",
+    "published": "Sun, 13 Dec 2026 21:41:46 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Puigdemont, en otra Cataluña",
-    "link": "https://elpais.com/opinion/2026-12-13/puigdemont-en-otra-cataluna.html",
-    "summary": "El ‘expresident’ regresa tras nueve años con un discurso anclado en el pasado a un país que ha superado el ‘procés’",
-    "published": "Sat, 12 Dec 2026 19:30:37 GMT",
+    "title": "El alcalde que puso Barcelona en el mapa del mundo",
+    "link": "https://elpais.com/espana/catalunya/2026-12-13/el-alcalde-que-puso-barcelona-en-el-mapa-del-mundo.html",
+    "summary": "Visionario, intuitivo, valiente y persistente, Maragall transformó la capital catalana y la proyectó dando el mismo valor a la periferia que al centro",
+    "published": "Sun, 13 Dec 2026 21:47:30 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Carles Puigdemont: regreso de un héroe por accidente",
-    "link": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regreso-de-un-heroe-por-accidente.html",
-    "summary": "El expresidente catalán busca mantenerse como referente del independentismo duro pese a los claroscuros de su gestión del ‘procés’ y al frente de Junts",
-    "published": "Sat, 12 Dec 2026 12:31:03 GMT",
+    "title": "“Pierdo la memoria, pero no los sentimientos”",
+    "link": "https://elpais.com/espana/catalunya/2026-12-13/pierdo-la-memoria-pero-no-los-sentimientos.html",
+    "summary": "Maragall quería lanzar un mensaje a los amigos, para que tuviesen en cuenta que, aunque él ya no los conociese, sentiría su presencia",
+    "published": "Sun, 13 Dec 2026 21:49:42 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Abascal reivindica junto a Meloni una alianza ultra global: “Está Roma, Madrid y París si los franceses lo deciden en primavera”",
-    "link": "https://elpais.com/espana/2026-12-12/abascal-reivindica-junto-a-meloni-una-alianza-ultra-global-esta-roma-madrid-y-paris-si-los-franceses-lo-deciden-en-primavera.html",
-    "summary": "El líder de Vox participa en la fiesta del partido de la primera ministra italiana y advierte sobre el Gobierno en España: “No nos votaron para ocupar un sitio, sino para un cambio de rumbo profundo, pero tranquilo”",
-    "published": "Sat, 12 Dec 2026 19:15:49 GMT",
+    "title": "Pasqual Maragall, una manera de entender la convivencia, un ejemplo a seguir",
+    "link": "https://elpais.com/opinion/2026-12-13/pasqual-maragall-una-manera-de-entender-la-convivencia-un-ejemplo-a-seguir.html",
+    "summary": "El líder socialista catalán soñó con un país libre, abierto, europeo, y lo construyó barrio a barrio y calle a calle",
+    "published": "Sun, 13 Dec 2026 22:19:44 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Álvarez de Toledo insiste en Venezuela en exigir un cronograma electoral y en no levantar las sanciones a Delcy Rodríguez",
-    "link": "https://elpais.com/espana/2026-12-12/alvarez-de-toledo-insiste-en-venezuela-en-exigir-un-cronograma-electoral-y-en-no-levantar-las-sanciones-a-delcy-rodriguez.html",
-    "summary": "La dirigente popular es recibida personalmente por María Corina Machado en Caracas",
-    "published": "Sat, 12 Dec 2026 19:00:29 GMT",
+    "title": "Mi amigo Pasqual, un verso suelto",
+    "link": "https://elpais.com/opinion/2026-12-13/mi-amigo-pasqual-un-verso-suelto.html",
+    "summary": "Maragall demostró que la izquierda, para serlo de verdad, no puede ser ni moderada ni extremista",
+    "published": "Sun, 13 Dec 2026 22:19:51 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "El expresidente de la Generalitat Pasqual Maragall, en estado grave",
-    "link": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html",
-    "summary": "Su familia comunica que se encuentra en su casa, “tranquilo y acompañado” y pide respeto a su intimidad",
-    "published": "Sat, 12 Dec 2026 13:19:02 GMT",
+    "title": "Pasqual Maragall, el mejor alcalde de Barcelona",
+    "link": "https://elpais.com/espana/catalunya/2026-12-13/pasqual-maragall-el-mejor-alcalde-de-barcelona.html",
+    "summary": "Como suele pasar con la gente feliz, el que fue también presidente de la Generalitat generaba mucha envidia",
+    "published": "Sun, 13 Dec 2026 22:02:01 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "¿Cuál es el mejor libro del año para los lectores de EL PAÍS?",
-    "link": "https://elpais.com/babelia/2026-12-12/cual-es-el-mejor-libro-del-ano-para-los-lectores-de-el-pais.html",
-    "summary": "Los suscriptores de EL PAÍS también pueden votan para decidir cuál ha sido el mejor libro que han leído este año",
-    "published": "Sat, 12 Dec 2026 04:30:01 GMT",
+    "title": "Álex Grijelmo ingresa en la RAE: “Los antiguos eran más exigentes con sus oradores que nosotros con los nuestros”",
+    "link": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ingresa-en-la-rae-los-antiguos-eran-mas-exigentes-con-sus-oradores-que-nosotros-con-los-nuestros.html",
+    "summary": "El periodista entra en la Academia con un discurso lleno de humor en el que pasó examen a la prensa actual y defendió la importancia del estilo",
+    "published": "Sun, 13 Dec 2026 19:16:06 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Más de 1.600 heridos y al menos 11 muertos por varias explosiones en una fábrica de munición en Serbia",
-    "link": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
-    "summary": "El Gobierno no descarta que haya sido un sabotaje a la instalación militar",
-    "published": "Sat, 12 Dec 2026 20:33:40 GMT",
+    "title": "El ascenso increíble de Louzán: de arreglar una carretera a levantar la Copa del Mundo",
+    "link": "https://elpais.com/deportes/2026-12-13/el-ascenso-increible-de-louzan-de-arreglar-una-carretera-a-levantar-la-copa-del-mundo.html",
+    "summary": "El presidente de la Federación, que cobró un sobresueldo dos años sin informar a nadie, tiene una biografía cosida por la tragedia y una proyección política imparable",
+    "published": "Sun, 13 Dec 2026 04:30:01 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Cuando mueren los últimos",
-    "link": "https://elpais.com/opinion/2026-12-12/cuando-mueren-los-ultimos.html",
-    "summary": "El fascismo vuelve a Europa cuando no quedan testigos que puedan denunciarlo",
-    "published": "Sat, 12 Dec 2026 04:30:01 GMT",
+    "title": "Puig, cuestión de olfato",
+    "link": "https://elpais.com/eps/2026-12-13/puig-cuestion-de-olfato.html",
+    "summary": "Nos adentramos en fábricas, estudios, desfiles y oficinas de la empresa de belleza prémium que más ha crecido en el mundo en los últimos cinco años. De Nueva York a París a Barcelona, así se piensan y diseñan los productos de esta compañía española de perfumes, moda, maquillaje y dermocosmética",
+    "published": "Sun, 13 Dec 2026 04:30:00 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Pasqual Maragall, en estado grave",
-    "link": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html",
-    "summary": "El expresident de la Generalitat y exalcalde de Barcelona está en casa acompañado de su familia, que pide “respeto a su intimidad en este delicado momento”",
-    "published": "12 Dec 2026 14:03:43 +0100",
+    "title": "Hallado muerto en el interior de su coche José Hernández, cantante de Los Calis",
+    "link": "https://elpais.com/cultura/2026-12-13/hallado-muerto-a-los-64-anos-jose-hernandez-cantante-de-los-calis-en-el-interior-de-su-coche.html",
+    "summary": "El compositor del conocido grupo de rumba vallecana, autor de éxitos como ‘Heroína’, fue encontrado en la Cañada Real de Madrid. Tenía 64 años",
+    "published": "Sun, 13 Dec 2026 19:46:28 GMT",
+    "source": "El País",
+    "score": 0
+  },
+  {
+    "title": "Muere Pasqual Maragall, adiós a un rebelde",
+    "link": "https://www.lavanguardia.com/politica/20261213/11544272/muere-pasqual-maragall-adios-rebelde.html",
+    "summary": "La desaparición de Pasqual Maragall deja a Barcelona y Catalunya –y también a España– huérfanas de un político sobresaliente, heterodoxo e incomprendido",
+    "published": "13 Dec 2026 22:44:53 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Puigdemont reivindica el 1-O y recupera la retórica del ‘procés’ en su retorno",
-    "link": "https://www.lavanguardia.com/politica/20261212/11707017/puigdemont-reivindica-1-recupera-retorica-proces-retorno.html",
-    "summary": "El también líder de Junts apela a la unidad para relanzar el independentismo",
-    "published": "12 Dec 2026 22:14:03 +0100",
-    "source": "La Vanguardia",
-    "score": 0
-  },
-  {
-    "title": "¿Y ahora qué? Los deberes de Puigdemont",
-    "link": "https://www.lavanguardia.com/politica/20261212/11706413/que-deberes-expresident-puigdemont.html",
+    "title": "El alcalde que puso unos Juegos al servicio de Barcelona",
+    "link": "https://www.lavanguardia.com/politica/20261213/11706954/alcalde-puso-juegos-servicio-barcelona.html",
     "summary": "",
-    "published": "12 Dec 2026 00:05:00 +0100",
+    "published": "13 Dec 2026 22:47:29 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Puigdemont vuelve a España, el regreso a Catalunya en directo | Puigdemont se da un baño de masas en Amer, su pueblo natal",
-    "link": "https://www.lavanguardia.com/politica/20261212/11706432/llegada-carles-puigdemont-barcelona-catalunya-amnistia-actos-reacciones-ultima-hora-hoy-en-directo.html",
-    "summary": "Sigue la última hora de la llegada de Carles Puigdemont a Catalunya",
-    "published": "12 Dec 2026 14:23:39 +0100",
-    "source": "La Vanguardia",
-    "score": 0
-  },
-  {
-    "title": "Puigdemont cierra su día de regreso a Catalunya con el retorno “más personal” a su localidad natal, Amer",
-    "link": "https://www.lavanguardia.com/politica/20261212/11706951/puigdemont-cierra-dia-regreso-catalunya-retorno-mas-personal-localidad-natal-amer.html",
-    "summary": "En su primera parada tras la parte más institucional de su regreso, Puigdemont ha agradecido a sus vecinos el apoyo durante estos nueve años: “He aguantado porque estábais vosotros”",
-    "published": "12 Dec 2026 20:49:25 +0100",
-    "source": "La Vanguardia",
-    "score": 0
-  },
-  {
-    "title": "La inesperada parada de Puigdemont en Sant Just Desvern de camino al Parlament",
-    "link": "https://www.lavanguardia.com/politica/20261212/11707022/inesperada-parada-puigdemont-sant-just-desvern-aeropuerto-parlament.html",
-    "summary": "El expresident ha querido rendir homenaje a Daniel Cardona, líder independentista en las décadas de 1920 y 1930",
-    "published": "12 Dec 2026 23:27:36 +0100",
-    "source": "La Vanguardia",
-    "score": 0
-  },
-  {
-    "title": "Entre los tilos y la retama primaveral",
-    "link": "https://www.lavanguardia.com/politica/20261212/11706936/tilos-retama-primaveral.html",
+    "title": "Una transformación irrepetible",
+    "link": "https://www.lavanguardia.com/politica/20261213/11552816/transformacion-irrepetible.html",
     "summary": "",
-    "published": "12 Dec 2026 19:43:11 +0100",
+    "published": "13 Dec 2026 22:49:37 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Ideas para la cultura que viene",
-    "link": "https://www.lavanguardia.com/cultura/culturas/20261212/11704995/ideas-cultura-viene.html",
+    "title": "El 'Virolai' como final",
+    "link": "https://www.lavanguardia.com/politica/20261213/11707308/virolai-final.html",
     "summary": "",
-    "published": "12 Dec 2026 06:00:00 +0100",
+    "published": "13 Dec 2026 22:51:51 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Antonio Maíllo sigue al frente de IU tras una tensa reunión con voces pidiendo su dimisión",
-    "link": "https://www.20minutos.es/nacional/antonio-maillo-sigue-frente-iu-tras-tensa-reunion-voces-pidiendo-dimision_7072705_0.html",
-    "summary": "La Coordinadora Federal ha aprobado el informe político presentado Maíllo, tras un convulso debate que se ha prolongado durante más de siete horas.",
-    "published": "Sat, 12 Dec 2026 22:59:22 +0100",
+    "title": "Pasqual Maragall, más allá de la política",
+    "link": "https://www.lavanguardia.com/fotos/20261213/11706870/pasqual-maragall-mas-politica.html",
+    "summary": "Pasqual Maragall, una vida dedicada a Barcelona y Catalunya",
+    "published": "13 Dec 2026 22:50:34 +0100",
+    "source": "La Vanguardia",
+    "score": 0
+  },
+  {
+    "title": "Maragall president, el político que no fue feliz",
+    "link": "https://www.lavanguardia.com/politica/20261213/11706962/maragall-president-politico-feliz.html",
+    "summary": "La etapa al frente del gobierno de la Generalitat fue dura y, en muchos aspectos, frustrante para el exalcalde de Barcelona",
+    "published": "13 Dec 2026 22:52:17 +0100",
+    "source": "La Vanguardia",
+    "score": 0
+  },
+  {
+    "title": "El milagro de las ‘maragalladas’",
+    "link": "https://www.lavanguardia.com/politica/20261213/11707317/milagro-maragalladas.html",
+    "summary": "El alcalde olímpico supo trufar el acto más grande del mundo con el urbanismo quirúrgico en barrios periféricos",
+    "published": "13 Dec 2026 22:53:09 +0100",
+    "source": "La Vanguardia",
+    "score": 0
+  },
+  {
+    "title": "Un legado valiente y valioso",
+    "link": "https://www.lavanguardia.com/politica/20261213/11706956/legado-valiente-valioso.html",
+    "summary": "",
+    "published": "13 Dec 2026 22:49:05 +0100",
+    "source": "La Vanguardia",
+    "score": 0
+  },
+  {
+    "title": "La fauna salvaje irrumpe en el tramo más urbano del Besòs",
+    "link": "https://www.lavanguardia.com/natural/20261213/11705745/fauna-salvaje-irrumpe-tramo-mas-urbano-besos.html",
+    "summary": "Cámaras de vídeo trampeo detectan la presencia de corzo, nutria, gineta, tejón y zorro en el cauce del río en Santa Coloma de Gramenet",
+    "published": "13 Dec 2026 06:00:00 +0100",
+    "source": "La Vanguardia",
+    "score": 0
+  },
+  {
+    "title": "Caso Andic, dos años bajo el foco",
+    "link": "https://www.lavanguardia.com/local/barcelona/20261213/11706952/caso-andic-dos-anos-foco.html",
+    "summary": "La jueza de Martorell reanuda mañana, coincidiendo con el aniversario de la muerte del empresario, la toma de declaraciones en una instrucción que tiene pendiente una reconstrucción de la caída y una pieza sobre la terapeuta",
+    "published": "13 Dec 2026 06:00:00 +0100",
+    "source": "La Vanguardia",
+    "score": 0
+  },
+  {
+    "title": "Donald Trump se reunirá con Gadi Eisenkot, el nuevo primer ministro de Israel, la semana próxima en Estados Unidos",
+    "link": "https://www.20minutos.es/internacional/donald-trump-reunira-gadi-eisenkot-nuevo-primer-ministro-israel-semana-proxima-estados-unidos_7072913_0.html",
+    "summary": "El mandatario estadounidense ha sostenido que debía haber un nuevo Ejecutivo en Israel antes de retomar operaciones de combate a gran escala contra Teherán.",
+    "published": "Sun, 13 Dec 2026 22:01:45 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Trump responde a la invitación de Zelenski a Ucrania: \"En cuanto haya paz, iré\"",
-    "link": "https://www.20minutos.es/internacional/trump-responde-invitacion-zelenski-ucrania-cuanto-paz-ire_7072704_0.html",
-    "summary": "El presidente de Ucrania quiere que su homólogo estadounidense \"pueda ver y escuchar por sí mismo lo que los ucranianos piensan realmente\".",
-    "published": "Sat, 12 Dec 2026 22:48:09 +0100",
+    "title": "Cuba anuncia el cierre de varios consulados, incluidos los de Sevilla y Santiago de Compostela",
+    "link": "https://www.20minutos.es/internacional/cuba-anuncia-cierre-varios-consulados-incluidos-sevilla-santiago-compostela_7072907_0.html",
+    "summary": "Dejarán de atender a los ciudadanos cubanos a partir del 1 de enero de 2027.",
+    "published": "Sun, 13 Dec 2026 21:24:33 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Feijóo revela que formará un Gobierno de \"centroderecha reformista\" que defenderá una política europea de refuerzo fronterizo",
-    "link": "https://www.20minutos.es/nacional/feijoo-revela-formara-gobierno-centroderecha-reformista-defendera-politica-europea-refuerzo-fronterizo_7072700_0.html",
-    "summary": "El ganador de las últimas elecciones generales en España ha intervenido en un acto del partido Forza Italia, socios de Meloni en el gobierno italiano.",
-    "published": "Sat, 12 Dec 2026 22:34:10 +0100",
+    "title": "Investigan un intento de perturbar el tráfico ferroviario entre Alemania y Países Bajos",
+    "link": "https://www.20minutos.es/internacional/investigan-intento-perturbar-trafico-ferroviario-entre-alemania-paises-bajos_7072906_0.html",
+    "summary": "Los actos de sabotaje contra trenes son relativamente frecuentes en Alemania y han sido reivindicados en ocasiones por supuestos grupúsculos de extrema izquierda.",
+    "published": "Sun, 13 Dec 2026 21:14:02 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Dos acertantes de la Primitiva ganan más de 600.000 euros y el bote sube a 16,3 millones",
-    "link": "https://www.20minutos.es/nacional/dos-acertantes-primitiva-ganan-mas-600-000-euros-bote-sube-16-3-millones_7072701_0.html",
-    "summary": "En la segunda categoría, otro acertante de la Primitiva ha ganado un premio de más de 200.000 euros.",
-    "published": "Sat, 12 Dec 2026 22:31:06 +0100",
+    "title": "Trump califica de \"honor\" la llegada de Xi Jinping a Florida para la cumbre del G20",
+    "link": "https://www.20minutos.es/internacional/trump-califica-honor-llegada-xi-jinping-florida-cumbre-g20_7072904_0.html",
+    "summary": "La cita se celebrará entre este lunes y el martes en las afueras de Miami.",
+    "published": "Sun, 13 Dec 2026 21:05:27 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Álvarez de Toledo, junto a Corina Machado: \"Vamos a derribar la dictadura de Delcy como derribamos el muro de Sánchez\"",
-    "link": "https://www.20minutos.es/nacional/alvarez-toledo-junto-corina-machado-vamos-derribar-dictadura-delcy-derribamos-muro-sanchez_7072699_0.html",
-    "summary": "La diputada del PP defiende que las sanciones a la presidenta de Venezuela se deben mantener \"mientras no haya avances democráticos\"",
-    "published": "Sat, 12 Dec 2026 22:18:02 +0100",
+    "title": "\"Como si hubiera caído una bomba atómica\": qué se sabe de la explosión con 14 muertos y cerca de 1.800 heridos en Serbia",
+    "link": "https://www.20minutos.es/internacional/como-si-hubiera-caido-una-bomba-atomica-que-se-sabe-explosion-con-11-muertos-cerca-1-800-heridos-serbia_7072708_0.html",
+    "summary": "Las autoridades no descartan ninguna hipótesis, incluida la del sabotaje, en las potentes explosiones que incluso han provocado pequeños terremotos.",
+    "published": "Sun, 13 Dec 2026 08:04:22 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Cinco detenidos en los disturbios producidos en una manifestación contra el nuevo Gobierno de Gadi Eisenkot en Tel Aviv",
-    "link": "https://www.20minutos.es/internacional/detenidos-disturbios-producidos-manifestacion-conta-nuevo-gobierno-gadi-eisenkot-tel-aviv_7072694_0.html",
-    "summary": "Esta protesta se ha producido al mismo tiempo que otra en sentido contrario, a favor del nuevo gobierno que ha desalojado a Netanyahu del poder.",
-    "published": "Sat, 12 Dec 2026 21:59:27 +0100",
+    "title": "El periodista y escritor Álex Grijelmo ingresa en la RAE para ocupar la silla 'o'",
+    "link": "https://www.20minutos.es/nacional/periodista-escritor-alex-grijelmo-ingresa-rae-para-ocupar-silla_7072831_0.html",
+    "summary": "El burgalés ha pronunciado su discurso de ingreso, titulado 'El libro de estilo de Aristóteles', y ha sido contestado por Juan Luis Cebrián.",
+    "published": "Sun, 13 Dec 2026 20:46:06 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "La Junta Electoral Central rechaza todos los recursos de Vox sobre el voto CERA",
-    "link": "https://www.eldiario.es/politica/junta-electoral-central-rechaza-recursos-vox-voto-cera_1_13732187.html",
-    "summary": "El partido de Santiago Abascal puso más de treinta recursos denunciando un supuesto fraude electoral en el voto exterior que ahora se zanjan por no haber \"indicios suficientes\"La Junta Electoral Provincial de La Rioja desestima la reclamación de Vox sobre el voto CERA: “Fuera de plazo y sin fundamen",
-    "published": "Sat, 12 Dec 2026 13:52:24 +0000",
+    "title": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona",
+    "link": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
+    "summary": "Uno de los políticos con más carisma y más populares de la etapa democrática en España fallece tras 19 años enfermo de alzheimerObituario | Maragall, el gran alcalde y president que fue más que un político; por Neus Tomàs\n        El expresident de la Generalitat y exalcalde de Barcelona Pasqual Mara",
+    "published": "Sun, 13 Dec 2026 21:47:32 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "El pueblo de Puigdemont acoge su regreso con un baño de masas: \"Hemos resistido porque vosotros estabais ahí\"",
-    "link": "https://www.eldiario.es/catalunya/pueblo-puigdemont-acoge-regreso-bano-masas-hemos-resistido-estabais_1_13732542.html",
-    "summary": "Cientos de personas se han congregado en la plaza de la Vila del municipio gerundense para recibir al expresident nueve años despuésLos incondicionales que esperan a Puigdemont: “Queremos volver a tener esperanza y a la lucha”\n        Amer (Girona), el pueblo natal del expresidente de la Generalitat",
-    "published": "Sat, 12 Dec 2026 19:32:25 +0000",
+    "title": "Pasqual Maragall, el gran alcalde y president que fue más que un político",
+    "link": "https://www.eldiario.es/catalunya/pasqual-maragall-gran-alcalde-president-politico_1_13733712.html",
+    "summary": "Maragall fue un europeísta convencido que proyectó internacionalmente Barcelona gracias a las Olimpiadas, que rompió la hegemonía convergente en la Generalitat y que demostró su carácter al impulsar una fundación para investigar el Alzheimer, la enfermedad que padecía desde hacía dos décadas Muere P",
+    "published": "Sun, 13 Dec 2026 22:08:13 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "El expresident de la Generalitat Pasqual Maragall, en estado grave",
-    "link": "https://www.eldiario.es/catalunya/expresident-generalitat-pasqual-maragall-grave_1_13732066.html",
-    "summary": "La familia informa de que está en \"casa, tranquilo y acompañado\" y pide respeto por su intimidadPerfil - Pasqual Maragall, el alcalde que se quedaba a dormir en casa de los vecinos de Barcelona\n        El expresident de la Generalitat Pasqual Maragall se encuentra en estado grave, seg&uacute;n ha in",
-    "published": "Sat, 12 Dec 2026 13:06:00 +0000",
+    "title": "Pasqual Maragall: Europa, el sol del futuro",
+    "link": "https://www.eldiario.es/catalunya/pasqual-maragall-europa-sol-futuro_129_13733715.html",
+    "summary": "Que nadie lo dude, Pasqual Maragall pasará a la historia como un triunfador, como uno de nuestros héroes, de los cuales, desgraciadamente, en la política catalana no vamos sobradosMuere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona\n\n        Pasqual Mara",
+    "published": "Sun, 13 Dec 2026 22:08:08 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "Las reacciones al regreso de Puigdemont: de críticas al \"golpismo\" a agradecer la vuelta a la \"normalidad política\"",
-    "link": "https://www.eldiario.es/catalunya/reacciones-vuelta-puigdemont-criticas-golpismo-agradecer-vuelta-normalidad-politica_1_13732257.html",
-    "summary": "El expresident se ha dado un baño de masas en el auditorio del Parlament de Catalunya y en sus exteriores, pero fuera de allí su retorno se ha recibido de diferentes formasPuigdemont regresa a Catalunya nueve años después: “El referéndum y la proclamación de independencia fueron actos legítimos”\n\n  ",
-    "published": "Sat, 12 Dec 2026 16:16:47 +0000",
+    "title": "Los archivos de Mitterrand revelan que Felipe González conocía las acciones de los GAL",
+    "link": "https://www.eldiario.es/politica/archivos-mitterrand-revelan-felipe-gonzalez-conocia-acciones-gal_1_13727345.html",
+    "summary": "Una investigación de Mediapart en colaboración con elDiario.es permite acceder a los archivos del expresidente francés. Su jefe de gabinete le transmitió que González confirmó “implícitamente que la policía española dispone de los medios para controlar las actividades de los GAL”Los documentos sobre",
+    "published": "Sat, 12 Dec 2026 20:53:21 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "Los incondicionales que esperan a Puigdemont: \"Queremos volver a tener esperanza y a la lucha\"",
-    "link": "https://www.eldiario.es/catalunya/incondicionales-esperan-puigdemont-queremos-volver-esperanza-lucha_1_13731827.html",
-    "summary": "Miles de independentistas aguardan con emoción en el parque de la Ciutadella que el expresident se dirija a ellosPuigdemont regresa a Catalunya nueve años después: “Espero no tener que volver nunca más del exilio”\n\n        Cuando faltan todav&iacute;a dos horas para que el expresident de la Generali",
-    "published": "Sat, 12 Dec 2026 10:47:12 +0000",
+    "title": "Los documentos sobre la X de los GAL: de los archivos de Guerrero Lucas a los papeles del Elíseo",
+    "link": "https://www.eldiario.es/politica/documentos-x-gal-archivos-guerrero-lucas-papeles-eliseo_1_13728686.html",
+    "summary": "Felipe González declaró en 1995 que era imposible que se pudiera demostrar su vinculación y la de su Gobierno con los GAL, pero los archivos del dirigente francés François Miterrand y de un espía, que cobraba de Interior, lo evidencianLos archivos de Mitterrand revelan que Felipe González conocía la",
+    "published": "Sat, 12 Dec 2026 20:53:22 +0000",
+    "source": "elDiario",
+    "score": 0
+  },
+  {
+    "title": "EH Bildu exige a los Gobiernos español y francés la desclasificación de documentos sobre los GAL",
+    "link": "https://www.eldiario.es/euskadi/eh-bildu-exige-gobiernos-espanol-frances-desclasificacion-documentos-gal_1_13733372.html",
+    "summary": "La coalición abertzale asegura que la investigación de elDiario.es y Mediapart \"confirma\" que Felipe González \"tenía conocimiento de la actividad de los GAL\" y reclaman que se haga pública \"toda la información sobre lo sucedido\"Los archivos de Mitterrand revelan que Felipe González conocía las accio",
+    "published": "Sun, 13 Dec 2026 16:01:38 +0000",
     "source": "elDiario",
     "score": 0
   },
@@ -680,154 +760,130 @@
     "score": 0
   },
   {
-    "title": "El Gobierno de Bélgica cae tras la dimisión del primer ministro Bart De Wever",
-    "link": "https://www.eldiario.es/internacional/gobierno-belgica-cae-dimision-primer-ministro-bart-wever_1_13732282.html",
-    "summary": "La incapacidad del Gobierno de coalición por conseguir un acuerdo presupuestario al que se querían aplicar 10.000 millones en recortes ha provocado el cese del primer ministro belga \n        El Gobierno de B&eacute;lgica ha ca&iacute;do este s&aacute;bado despu&eacute;s de que el rey Felipe aceptara",
-    "published": "Sat, 12 Dec 2026 14:58:17 +0000",
-    "source": "elDiario",
-    "score": 0
-  },
-  {
-    "title": "Disenso y los altavoces mediáticos de la derecha empujan a Abascal a entrar en el Gobierno de Feijóo",
-    "link": "https://www.infolibre.es/politica/disenso-altavoces-mediaticos-derecha-empujan-abascal-entrar-gobierno-feijoo_1_2242412.html",
-    "summary": "Los 52 diputados que Vox obtuvo en las elecciones generales del pasado 29 de noviembre han situado a Santiago Abascal ante la decisión más trascendente de su vida política. La derecha y la extrema derecha suman 186 escaños —junto con UPN— , diez por encima de la mayoría absoluta del Congreso, y más ",
-    "published": "Fri, 11 Dec 2026 18:08:43 +0000",
+    "title": "El mapa del poder territorial que el PSOE se juega en mayo de 2027",
+    "link": "https://www.infolibre.es/politica/mapa-territorial-psoe-juega-mayo-2027_1_2242319.html",
+    "summary": "Tras la derrota del 29N, el PSOE tiene menos de seis meses para afrontar otro examen electoral en el que se juega buena parte del poder institucional que conserva. Tres de las cuatro comunidades que presiden los socialistas, más de 2.200 alcaldías y su representación en las diputaciones provinciales",
+    "published": "Sat, 12 Dec 2026 18:20:34 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "La UDEF admite que la joyería libanesa de las gemas de Zapatero tiene sede en Arabia Saudí",
-    "link": "https://www.infolibre.es/justicia/udef-admite-joyeria-libanesa-gemas-zapatero-sede-arabia-saudi_1_2242379.html",
-    "summary": "El último informe policial sobre la procedencia de las joyas intervenidas a José Luis Rodríguez Zapatero en el marco del caso Plus Ultra, durante el registro de su oficina el pasado mayo, ha revelado que el fabricante de determinadas piezas marcadas, previsiblemente las de mayor valor, es una empres",
-    "published": "Fri, 11 Dec 2026 18:08:38 +0000",
+    "title": "Cuatro de cada cinco coaliciones con un socio de extrema derecha acaban rotas en Europa",
+    "link": "https://www.infolibre.es/politica/cuatro-cinco-coaliciones-socio-extrema-derecha-acaban-rotas-europa_1_2242376.html",
+    "summary": "De las 27 coaliciones de gobierno europeas que desde 2006 han tenido a un partido de extrema derecha como socio menor y que ya han terminado, 22 se rompieron antes de acabar la legislatura, según un recuento llevado a cabo por infoLibre. Es el 81%.La cifra anticipa lo que puede ocurrir en España, qu",
+    "published": "Sat, 12 Dec 2026 18:20:35 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "Puente pide la indemnización de exministro: qué opciones tienen los altos cargos que salen del Gobierno",
-    "link": "https://www.infolibre.es/politica/puente-pide-indemnizacion-exministro-opciones-altos-cargos-salen-gobierno_1_2242415.html",
-    "summary": "El exministro de Transportes y Movilidad Sostenible, Óscar Puente, dimitió de su cargo el 3 de noviembre tras una intervención ante la Diputación Permanente del Congreso de los Diputados para rendir cuentas tras los accidentes ferroviarios de Adamuz y Urda. Una semana después, el día 10, solicitó co",
-    "published": "Sat, 12 Dec 2026 05:01:40 +0000",
+    "title": "Eisenkot abre una nueva etapa en Israel con un Gobierno frágil y Netanyahu al acecho",
+    "link": "https://www.infolibre.es/internacional/eisenkot-abre-nueva-etapa-israel-gobierno-fragil-netanyahu-acecho_1_2242408.html",
+    "summary": "Israel ha conseguido desalojar del poder a Benjamin Netanyahu, pero no necesariamente pone fin a su influencia sobre la política del país. El exjefe del Estado Mayor del Ejército israelí Gadi Eisenkot fue investido este jueves como nuevo primer ministro con 58 votos a favor, 50 en contra y 11 absten",
+    "published": "Sun, 13 Dec 2026 05:01:24 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
-    "link": "https://www.infolibre.es/politica/audiencia-nacional-suspende-cautelarmente-extincion-fundacion-francisco-franco_1_2242410.html",
-    "summary": "La Audiencia Nacional ha decidido suspender de forma cautelar el proceso de extinción de la Fundación Francisco Franco solicitado formalmente por el Gobierno el pasado mes de abril ante la Justicia tras concluir que esta entidad hace \"apología\" del franquismo y \"humilla\" a las víctimas de la dictadu",
-    "published": "Fri, 11 Dec 2026 16:44:05 +0000",
+    "title": "Víctor Guillot: “52 diputados y Abascal en el Gobierno acelerarán el proceso de reemplazo del PP por Vox”",
+    "link": "https://www.infolibre.es/como-lo-ve/victor-guillot-52-diputados-abascal-gobierno-aceleraran-proceso-reemplazo-pp-vox_1_2242392.html",
+    "summary": "Víctor Guillot (Gijón, 1979) es analista político, periodista y programador cultural. Dirigió durante doce años el Centro de Interpretación del Cine en Asturias y es autor, entre otros, del ensayo Ceniza a las cenizas, David Bowie y la revolución visual de la cultura pop. Ha escrito en La Nueva Espa",
+    "published": "Sat, 12 Dec 2026 18:20:35 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "La doble condena de las mujeres en un sistema penitenciario pensado para hombres",
-    "link": "https://www.infolibre.es/igualdad/doble-condena-mujeres-sistema-penitenciario-pensado-hombres_1_2242320.html",
-    "summary": "“Cuando alguna de las mujeres que están internas en la cárcel se tiene que trasladar dentro del centro penitenciario y ha de pasar por un módulo de hombres, siempre la llevan custodiada para evitar que la agredan. En vez de vigilarlos a ellos, que son los que se muestran peligrosos, lo que hacen es ",
-    "published": "Sat, 12 Dec 2026 05:01:40 +0000",
+    "title": "La absolución de Dani Alves vuelve a agitar la desconfianza de las víctimas en la justicia",
+    "link": "https://www.infolibre.es/igualdad/absolucion-dani-alves-vuelve-agitar-desconfianza-victimas-justicia_1_2242378.html",
+    "summary": "El Tribunal Supremo considera que el futbolista Dani Alves no cometió ningún delito de violencia sexual contra la joven que denunció haber sido agredida en una discoteca de Barcelona el 31 de diciembre de 2022. La sentencia, dictada este miércoles, ha caído como una losa sobre las espaldas de la pro",
+    "published": "Sat, 12 Dec 2026 18:20:35 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "El hombre patético",
-    "link": "https://www.infolibre.es/tintalibre/hombre-patetico_1_2242014.html",
-    "summary": "Una mirada atenta a los estantes del supermercado acierta en advertir que, en los últimos años, muchos productos se han teñido de negro. Da igual dónde compres. La gama cromática de multitud de envases ha virado hacia tonos oscuros asociados a lo ultraproteico, lo maximizador, lo colosal. Veo esos e",
-    "published": "Sat, 12 Dec 2026 05:01:41 +0000",
+    "title": "Cuando Aragón se convirtió en una comuna anarquista: 90 años de una utopía libertaria",
+    "link": "https://www.infolibre.es/politica/aragon-convirtio-comuna-anarquista-90-anos-utopia-libertaria_1_2242420.html",
+    "summary": "El 9 de diciembre de 1933, el militante anarquista Macario Royo y una cincuentena de temporeros y campesinos descontentos tomaron las armas del cuartel de la Guardia Civil de Mas de las Matas (Teruel), detuvieron a concejales y terratenientes y proclamaron el comunismo libertario sin disparar un sol",
+    "published": "Sun, 13 Dec 2026 05:01:27 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "Qué cruz",
-    "link": "https://www.infolibre.es/opinion/columnas/aspavientos/cruz_129_2242419.html",
-    "summary": "La gente lo estaba pidiendo: ¡Queremos un crucifijo gigante delante del Bernabéu! De blanco refulgente, recorridita de leds y veintipico metros, el clásico buen gusto capitalino. La han presupuestado en setecientos mil machacantes, pero conociendo las licitaciones del excelentísimo, veremos en cuánt",
-    "published": "Sat, 12 Dec 2026 05:01:42 +0000",
+    "title": "Nuestros jóvenes fascistas",
+    "link": "https://www.infolibre.es/tintalibre/jovenes-fascistas_1_2242024.html",
+    "summary": "Cuando lean este artículo, toda la sociedad española y los partidos políticos estarán enfrascados en elucubraciones sobre pactos y coaliciones para conformar el próximo Gobierno. Este rompecabezas lo cederemos a politólogos, periodistas y analistas en política nacional. En cualquier caso, hablemos d",
+    "published": "Sun, 13 Dec 2026 05:01:26 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "Las enfermedades cardiovasculares son la principal causa de ingresos hospitalarios en Grecia",
-    "link": "https://es.euronews.com/2026/12/12/grecia-supera-los-3-millones-de-hospitalizaciones-en-2024",
-    "summary": "La mayor duración media de estancia en el hospital fue debido a patologías de salud mental, con 34,7 días. La media de la Unión Europea es de 26,56 días.",
-    "published": "Sat, 12 Dec 2026 23:50:24 +0100",
+    "title": "Italia derrota a España y conquista su primer Mundial de fútbol sub-17",
+    "link": "https://es.euronews.com/2026/12/13/italia-derrota-a-espana-y-conquista-su-primer-mundial-de-futbol-sub-17",
+    "summary": "Italia ha conquistado su primer Mundial sub-17 tras derrotar a España, que suma su quinta derrota en una final del torneo. El italiano Federico Croci ha sido elegido mejor jugador de una edición que ha reunido a 48 selecciones en Qatar y ha batido el récord de goles en la fase de grupos.",
+    "published": "Sun, 13 Dec 2026 21:11:54 +0100",
     "source": "Euronews ES",
     "score": 0
   },
   {
-    "title": "Forza Italia refuerza su papel en el PPE y se aleja de Marine Le Pen",
-    "link": "https://es.euronews.com/2026/12/12/forza-italia-refuerza-su-papel-en-el-ppe-y-se-aleja-de-marine-le-pen",
-    "summary": "En Roma afloran las estrategias europeas de la mayoría de Meloni: Tajani lanza símbolo del PPE y se aleja de Le Pen, mientras Abascal y Feijóo estrechan lazos con los populares italianos.",
-    "published": "Sat, 12 Dec 2026 19:31:13 +0100",
+    "title": "Atreju muestra a una derecha europea unida, pero la alianza sigue lejana",
+    "link": "https://es.euronews.com/2026/12/13/atreju-muestra-a-una-derecha-europea-che-busca-eje-pero-alianza-sigue-lejana",
+    "summary": "La fiesta de Hermanos de Italia reunió en Roma a la derecha nacionalista europea, pero persisten diferencias sobre Ucrania, Bruselas y futuras mayorías; 2027 podría cambiarlo todo.",
+    "published": "Sun, 13 Dec 2026 19:06:23 +0100",
     "source": "Euronews ES",
     "score": 0
   },
   {
-    "title": "Bart De Wever dimite y el rey Felipe de Bélgica encarga un Gobierno en funciones",
-    "link": "https://es.euronews.com/2026/12/12/bart-de-wever-dimite-y-el-rey-felipe-de-belgica-encarga-un-gobierno-en-funciones",
-    "summary": "De Wever ofreció dimitir tras fracasar en pactar un presupuesto con sus socios, pero el rey Felipe lo rechazó y se dio hasta final de año para lograr un acuerdo.",
-    "published": "Sat, 12 Dec 2026 16:05:40 +0100",
+    "title": "Científicos españoles logran revertir la resistencia a la quimioterapia en el cáncer óseo infantil",
+    "link": "https://es.euronews.com/2026/12/13/farmaco-leucemia-cancer-oseo-infantil-resistencia-quimioterapia",
+    "summary": "Un equipo de investigadores españoles ha logrado revertir en ratones la resistencia a la quimioterapia en el osteosarcoma, el cáncer óseo primario más frecuente entre niños y adolescentes.",
+    "published": "Sun, 13 Dec 2026 17:47:36 +0100",
     "source": "Euronews ES",
     "score": 0
   },
   {
-    "title": "La UE respalda la iniciativa de alto el fuego navideño entre Ucrania y Rusia",
-    "link": "https://es.euronews.com/2026/12/12/la-ue-respalda-la-iniciativa-de-alto-el-fuego-navideno-entre-ucrania-y-rusia",
-    "summary": "El presidente del Consejo Europeo, António Costa, afirmó que una tregua en Navidad y Año Nuevo podría abrir la vía a una paz duradera y espera a Volodímir Zelenski en Bruselas el jueves para debatir próximos pasos de apoyo a Ucrania.",
-    "published": "Sat, 12 Dec 2026 15:39:43 +0100",
-    "source": "Euronews ES",
-    "score": 0
-  },
-  {
-    "title": "La Junta Electoral Central rechaza los recursos de Vox sobre el voto exterior",
-    "link": "https://www.expansion.com/elecciones/elecciones-generales/2026/12/12/junta-electoral-central-rechaza-recursos-vox-sobre-voto-exterior.html",
-    "summary": "La Junta Electoral Central (JEC) ha rechazado este sábado 35 recursos de Vox relativos al voto de los españoles residentes en el exterior en las elecciones del 29 de noviembre y ordena que se proceda a la proclamación de los diputados electos.",
-    "published": "Sat, 12 Dec 2026 19:53:45 +0100",
-    "source": "Expansión",
-    "score": 0
-  },
-  {
-    "title": "Cómo afectan unos tipos de interés más altos al inversor minorista",
-    "link": "https://www.expansion.com/mercados/2026/12/12/afectan-tipos-interes-altos-inversor-minorista.html",
-    "summary": "Un escenario de tipos de interés más elevados por un tiempo más prolongado brinda una oportunidad de inversión en renta fija, con rentabilidades atractivas.",
-    "published": "Sat, 12 Dec 2026 19:16:00 +0100",
-    "source": "Expansión",
-    "score": 0
-  },
-  {
-    "title": "HM Hospitales alerta del robo de datos de sus pacientes",
-    "link": "https://www.expansion.com/empresas/2026/12/12/hm-hospitales-alerta-robo-datos-pacientes.html",
-    "summary": "HM Hospitales ha alertado de la publicación no autorizada en internet, por parte de terceros, de información personal relativa a pacientes, a quienes piden \"extremar las precauciones\" ante la posible recepción de correos electrónicos, llamadas o mensajes que soliciten datos o acceder a enlaces \"aunq",
-    "published": "Sat, 12 Dec 2026 15:52:35 +0100",
-    "source": "Expansión",
-    "score": 0
-  },
-  {
-    "title": "Al menos once muertos y casi 1.800 heridos tras una enorme explosión en una fábrica de explosivos en Serbia: no se descarta un sabotaje",
-    "link": "https://www.expansion.com/sociedad/2026/12/12/700-heridos-muerto-fuertes-detonaciones-fabrica-explosivos-serbia.html",
-    "summary": "Al menos 700 personas, 60 de ellas menores, han resultado heridas en Serbia debido a una serie de potentes deflagraciones en una fábrica de explosivos en la localidad de Baric, a unos 30 kilómetros al suroeste de Belgrado, que ha sido totalmente evacuada, informan los medios locales.",
-    "published": "Sat, 12 Dec 2026 12:58:03 +0100",
-    "source": "Expansión",
-    "score": 0
-  },
-  {
-    "title": "Puigdemont reivindica la \"legalidad\" del 1-O y pide reactivar la vía independentista",
-    "link": "https://www.expansion.com/economia/politica/2026/12/12/puigdemont-regresa-espana-nueve-anos-despues-volvemos-convicciones-intactas-ganas-continuar.html",
+    "title": "Muere el exalcalde de Barcelona y expresidente catalán Pasqual Maragall",
+    "link": "https://www.expansion.com/catalunya/2026/12/13/muere-exalcalde-barcelona-expresidente-catalan-pasqual-maragall.html",
     "summary": "",
-    "published": "Sat, 12 Dec 2026 11:08:38 +0100",
+    "published": "Sun, 13 Dec 2026 23:26:25 +0100",
     "source": "Expansión",
     "score": 0
   },
   {
-    "title": "FlixBus desafía el ‘statu quo’ del autobús",
-    "link": "https://www.expansion.com/opinion/2026/12/12/flixbus-desafia-statu-quo-autobus.html",
-    "summary": "En 2016, cuando el gigante alemán FlixBus irrumpió en España con su primera conexión internacional, se abrió una cruzada por el modelo de operación del transporte de larga distancia.",
-    "published": "Sat, 12 Dec 2026 10:10:51 +0100",
+    "title": "Dos años de la muerte de Isak Andic: la investigación a su hijo entra en una fase decisiva",
+    "link": "https://www.expansion.com/catalunya/2026/12/13/dos-anos-muerte-isak-andic-investigacion-hijo-entra-fase-decisiva.html",
+    "summary": "Dos años después de la muerte del fundador de Mango, Isak Andic, la investigación se encuentra en plena fase decisiva con decenas de testificales con las que la jueza pretende apuntalar sus sospechas por homicidio sobre su primogénito, Jonathan, mientras la Audiencia de Barcelona no descarta una caí",
+    "published": "Sun, 13 Dec 2026 18:56:50 +0100",
     "source": "Expansión",
     "score": 0
   },
   {
-    "title": "Secuoya rastrea Europa para invertir en productoras",
-    "link": "https://www.expansion.com/empresas/2026/12/12/secuoya-rastrea-europa-invertir-productoras.html",
-    "summary": "Aurora Media, el vehículo de inversión creado con la Sepi Digital y Société Générale, busca situar a España a la cabeza del sector en Europa.",
-    "published": "Sat, 12 Dec 2026 09:57:51 +0100",
+    "title": "La Carrera de las Empresas congrega a 30.000 corredores en Madrid",
+    "link": "https://www.expansion.com/deporte-negocio/2026/12/13/carrera-empresas-congrega-30-000-corredores-madrid.html",
+    "summary": "La prueba organizada por EXPANSIÓN congregó el domingo a 1.702 compañías y 10.738 equipos en su vigesimoctava edición, que agotó los dorsales con semanas de antelación.",
+    "published": "Sun, 13 Dec 2026 18:43:05 +0100",
+    "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "Vox asegura que las negociaciones con el PP avanzan \"de forma positiva\" y espera alcanzar el acuerdo \"lo antes posible\"",
+    "link": "https://www.expansion.com/economia/politica/2026/12/13/vox-asegura-negociaciones-pp-avanzan-forma-positiva-espera-alcanzar-acuerdo-posible.html",
+    "summary": "La portavoz de Vox en las negociaciones con el Partido Popular, Ainhoa García, ha asegurado que las conversaciones entre ambas formaciones para alcanzar un acuerdo de Gobierno avanzan \"de manera adecuada y positiva\" y ha expresado su deseo de que el pacto programático pueda cerrarse \"lo antes posibl",
+    "published": "Sun, 13 Dec 2026 15:51:43 +0100",
+    "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "Santander y los sindicatos seguirán negociando el ERE el martes",
+    "link": "https://www.expansion.com/empresas/banca/2026/12/13/santander-sindicatos-seguiran-negociando-ere-martes.html",
+    "summary": "La mesa negociadora del ERE o despido colectivo en la filial tecnológica Santander Global Technology &amp; Operations (SGTO) volverá a reunirse el próximo martes tras el encuentro de final de la semana pasada para ampliar información sobre los motivos, según fuentes de UGT.",
+    "published": "Sun, 13 Dec 2026 14:42:24 +0100",
+    "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "Israel anuncia el regreso de su embajadora a España",
+    "link": "https://www.expansion.com/economia/politica/2026/12/13/israel-anuncia-regreso-embajadora-espana.html",
+    "summary": "El nuevo ministro de Asuntos Exteriores israelí, Yair Lapid, ha anunciado este domingo el regreso de la representación diplomática a España y a Irlanda y el final de \"la política del boicot\".",
+    "published": "Sun, 13 Dec 2026 14:06:51 +0100",
     "source": "Expansión",
     "score": 0
   },
@@ -836,30 +892,6 @@
     "link": "https://www.expansion.com/catalunya/2026/12/11/pere-navarro-prepara-salida-consorci-zona-franca.html",
     "summary": "El actual presidente ejecutivo y delegado especial del Estado en el CZF muestra su \"orgullo\" por la gestión realizada durante los últimos ocho años al frente de la entidad pública.",
     "published": "Fri, 11 Dec 2026 20:06:39 +0100",
-    "source": "Expansión Economía",
-    "score": 0
-  },
-  {
-    "title": "Cómo los demócratas aún podrían tirar por la borda sus opciones en 2028",
-    "link": "https://www.expansion.com/economia/financial-times/2026/12/11/democratas-aun-podrian-tirar-borda-opciones-2028.html",
-    "summary": "Será difícil que pierdan las próximas elecciones, pero al partido le encantan los retos.",
-    "published": "Fri, 11 Dec 2026 19:39:23 +0100",
-    "source": "Expansión Economía",
-    "score": 0
-  },
-  {
-    "title": "La próxima prueba para Gadi Eisenkot: ‘recomponer’ Israel",
-    "link": "https://www.expansion.com/economia/financial-times/2026/12/11/proxima-prueba-gadi-eisenkot-recomponer-israel.html",
-    "summary": "El nuevo primer ministro y su compleja coalición deben intentar ahora unir a un país dividido y restablecer las relaciones con el resto del mundo.",
-    "published": "Fri, 11 Dec 2026 15:32:01 +0100",
-    "source": "Expansión Economía",
-    "score": 0
-  },
-  {
-    "title": "Así funciona el euro digital al que la UE ha dado luz verde y que podría estar disponible en 2029",
-    "link": "https://www.expansion.com/economia/2026/12/11/asi-funciona-euro-digital-ue-dado-luz-verde-podria-disponible-2029.html",
-    "summary": "El euro digital será una realidad en el día a día de los ciudadanos europeos. Se trata de un nuevo medio de pago adicional que se sumará a las opciones que ya ofrecen las tarjetas de crédito o débito, Bizum, los billetes y las monedas o el pago con el móvil o incluso con el reloj, entre otras.",
-    "published": "Fri, 11 Dec 2026 14:25:06 +0100",
     "source": "Expansión Economía",
     "score": 0
   },
@@ -896,30 +928,6 @@
     "score": 0
   },
   {
-    "title": "Spain's likely new PM vows 'new chapter' with Israel under Eisenkot",
-    "link": "https://www.thelocal.es/20261211/spains-likely-new-pm-vows-new-chapter-with-israel-under-eisenkot",
-    "summary": "Spain's likely new conservative leader vowed to improve the country's degraded ties with Israel on Friday, after Gadi Eisenkot ousted Benjamin Netanyahu as Israeli prime minister.",
-    "published": "Fri, 11 Dec 2026 11:09:49 +0100",
-    "source": "The Local ES",
-    "score": 0
-  },
-  {
-    "title": "Spain seeks 28 years for man accused of letting stranger rape his unconscious partner",
-    "link": "https://www.thelocal.es/20261211/spain-seeks-28-years-for-man-accused-of-letting-stranger-rape-his-unconscious-partner",
-    "summary": "Spanish prosecutors are seeking 28 years in jail for a man who allegedly allowed a stranger to rape his mentally vulnerable partner while she was unconscious, in a case reminiscent of that of Gisèle Pelicot in France.",
-    "published": "Fri, 11 Dec 2026 09:37:04 +0100",
-    "source": "The Local ES",
-    "score": 0
-  },
-  {
-    "title": "EU postpones budget talks to January due to Spain election",
-    "link": "https://www.thelocal.es/20261211/eu-postpones-budget-talks-to-january-due-to-spain-election",
-    "summary": "EU chief António Costa on Thursday postponed talks on the bloc's long-term budget, scheduled for next week, to January after Spain said it could not back any deal until a new prime minister was in office.",
-    "published": "Fri, 11 Dec 2026 09:23:13 +0100",
-    "source": "The Local ES",
-    "score": 0
-  },
-  {
     "title": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
     "link": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html",
     "summary": "Una carta abierta, apoyada por más de 2.600 investigadores, pide al futuro presidente que no suprima el departamento, como quiere Vox",
@@ -952,14 +960,6 @@
     "score": 0
   },
   {
-    "title": "Los adolescentes pasan hasta 11 horas diarias frente a las pantallas: “Una partida más y ya está”",
-    "link": "https://elpais.com/educacion/2026-12-04/los-adolescentes-pasan-hasta-11-horas-diarias-frente-a-las-pantallas-una-partida-mas-y-ya-esta.html",
-    "summary": "Las recomendaciones personalizadas y el ‘scroll’ infinito dificultan que los menores desconecten digitalmente, según el último informe de Educo",
-    "published": "Fri, 04 Dec 2026 00:00:00 GMT",
-    "source": "El País Educación",
-    "score": 0
-  },
-  {
     "title": "España integra bien al alumnado de origen inmigrante pero cuenta con pocos de alto rendimiento, según un estudio",
     "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-espana-integra-bien-alumnado-origen-inmigrante-cuenta-pocos-alto-rendimiento-estudio-20261209114125.html",
     "summary": "El sistema educativo español integra con eficacia al alumnado de origen inmigrante, pero encuentra una barrera a la hora de impulsar la excelencia, tanto entre este alumnado como entre el nativo.",
@@ -976,6 +976,30 @@
     "score": 0
   },
   {
+    "title": "El Papa asegura sus oraciones por los muertos y heridos en la explosión de Serbia",
+    "link": "https://www.europapress.es/sociedad/noticia-papa-asegura-oraciones-muertos-heridos-explosion-serbia-20261213125446.html",
+    "summary": "El Papa León XIV ha asegurado este domingo, tras el rezo del Ángelus, sus oraciones \"por las personas muertas y por los numerosos heridos a causa de la explosión que ocurrió en Belgrado\" y ha pedido que \"el Señor conforte a las familias y a toda la nación\".",
+    "published": "Sun, 13 Dec 2026 11:54:46 GMT",
+    "source": "Europa Press Sociedad",
+    "score": 0
+  },
+  {
+    "title": "El Papa León XIV crea los primeros siete cardenales de su pontificado",
+    "link": "https://www.europapress.es/sociedad/noticia-papa-leon-xiv-crea-primeros-siete-cardenales-pontificado-20261213143245.html",
+    "summary": "El Papa León XIV creará los siete primeros cardenales de su pontificado durante el consistorio previsto para el próximo 22 de febrero, como ha anunciado el Pontífice este domingo. Entre los designados figuran prelados de Europa, África y América, que ya desempeñan responsabilidades pastorales y ecle",
+    "published": "Sun, 13 Dec 2026 13:32:45 GMT",
+    "source": "Europa Press Sociedad",
+    "score": 0
+  },
+  {
+    "title": "La estabilidad predominará este lunes con nieblas en Castilla y León, Galicia y Extremadura y lluvias en La Palma",
+    "link": "https://www.europapress.es/sociedad/noticia-estabilidad-predominara-lunes-nieblas-castilla-leon-galicia-extremadura-lluvias-palma-20261213163054.html",
+    "summary": "La Agencia Estatal de Meteorología (AEMET) prevé para este lunes una jornada de estabilidad en la Península y Baleares, aunque con nieblas que podrán ser densas y extensas en la meseta Norte, interiores de Galicia y depresiones de Extremadura y del nordeste peninsular.",
+    "published": "Sun, 13 Dec 2026 15:30:54 GMT",
+    "source": "Europa Press Sociedad",
+    "score": 0
+  },
+  {
     "title": "Derribar barreras para que las personas con discapacidad hagan voluntariado",
     "link": "https://www.europapress.es/epsocial/igualdad/noticia-derribar-barreras-personas-discapacidad-hagan-voluntariado-20261212123250.html",
     "summary": "&nbsp;&nbsp;&nbsp;El Comité Español de Representantes de Personas con Discapacidad (CERMI) y la Fundación CERMI Mujeres han reivindicado la importancia del voluntariado inclusivo para que las personas con discapacidad pasen de ser vistas como receptoras de apoyos a convertirse en protagonistas activ",
@@ -986,7 +1010,7 @@
   {
     "title": "Detenido por tentativa de homicidio tras agredir a su exmujer en la calle Veinte Metros de Valladolid",
     "link": "https://www.europapress.es/castilla-y-leon/noticia-detenido-tentativa-homicidio-agredir-exmujer-calle-veinte-metros-valladolid-20261212185830.html",
-    "summary": "&nbsp;&nbsp;&nbsp;La Policía Nacional ha detenido en Valladolid a un hombre por tentativa de homicidio tras agredir a su exmujer en la calle Veinte Metros. La mujer sufrió un corte en la cara que le provocó un sangrado abundante y motivó su traslado al Hospital Universitario Río Hortega.",
+    "summary": "La Policía Nacional ha detenido en Valladolid a un hombre por tentativa de homicidio tras agredir a su exmujer en la calle Veinte Metros. La mujer sufrió un corte en la cara que le provocó un sangrado abundante y motivó su traslado al Hospital Universitario Río Hortega.",
     "published": "Sat, 12 Dec 2026 17:58:30 GMT",
     "source": "Europa Press Sociedad",
     "score": 0
@@ -1008,27 +1032,11 @@
     "score": 0
   },
   {
-    "title": "Letizia, acompañada de Sofía, preside el acto de celebración del 40 aniversario de FAD Juventud",
-    "link": "https://www.europapress.es/epsocial/infancia/noticia-letizia-acompanada-sofia-preside-acto-celebracion-40-aniversario-fad-juventud-20261211153441.html",
-    "summary": "La Reina Letizia y la Reina Sofía han asistido este viernes en el Palacio Real de El Parto al acto organizado con motivo del 40º aniversario de FAD Juventud, según ha informado la Casa Real.",
-    "published": "Fri, 11 Dec 2026 14:34:41 GMT",
-    "source": "Europa Press Sociedad",
-    "score": 0
-  },
-  {
-    "title": "Las llegadas irregulares a Canarias se disparan un 73% en un año, pese a caer un 19% los cruces a toda la UE",
-    "link": "https://www.europapress.es/epsocial/migracion/noticia-llegadas-irregulares-canarias-disparan-73-ano-pese-caer-19-cruces-toda-ue-20261211114752.html",
-    "summary": "Las llegadas irregulares a las islas Canarias se dispararon un 73% en un año, según los últimos datos ofrecidos por la guardia de fronteras y costas del bloque (Frontex), que advierte de que se trata de cifras récord desde que la agencia europea tiene registros (2009) y en un contexto en el que los ",
-    "published": "Fri, 11 Dec 2026 10:47:52 GMT",
-    "source": "Europa Press Sociedad",
-    "score": 0
-  },
-  {
-    "title": "El Papa alerta de que \"la oración no sustituye a los controles\" ante los abusos y dice que \"quien denuncia no traiciona\"",
-    "link": "https://www.europapress.es/sociedad/noticia-papa-alerta-oracion-no-sustituye-controles-abusos-dice-quien-denuncia-no-traiciona-20261211145657.html",
-    "summary": "El Papa León XIV ha asegurado este viernes que \"la oración no sustituye los procedimientos, la competencia ni los controles\" durante una audiencia con los participantes de una conferencia sobre la prevención del abuso en la vida consagrada, organizada por la Comisión Pontificia para la Protección de",
-    "published": "Fri, 11 Dec 2026 13:56:57 GMT",
-    "source": "Europa Press Sociedad",
+    "title": "Cómo gestionar una crisis reputacional en un centro escolar: guía para equipos directivos",
+    "link": "https://www.educaciontrespuntocero.com/directores/gestionar-una-crisis-reputacional/",
+    "summary": "Actuar con rapidez, pero sin tomar decisiones precipitadas, es clave para afrontar todo tipo de crisis. Para ello, es necesario tener configurados los protocolos de actuación adecuados.",
+    "published": "Sun, 13 Dec 2026 08:00:00 +0000",
+    "source": "Educación 3.0",
     "score": 0
   },
   {
@@ -1056,19 +1064,35 @@
     "score": 0
   },
   {
-    "title": "Vapeo en adolescentes: qué pueden hacer los centros educativos para prevenir su consumo",
-    "link": "https://www.educaciontrespuntocero.com/noticias/vapeo-en-adolescentes-prevencion/",
-    "summary": "Cada vez más jóvenes consumen cigarrillos electrónicos, una práctica que tiene consecuencias en su salud física y en su desarrollo. Analizamos algunas de ellas y qué pueden hacer los centros educativos para evitarlo.",
-    "published": "Sat, 05 Dec 2026 08:00:00 +0000",
-    "source": "Educación 3.0",
+    "title": "Colette Delawalla, la científica que lidera el juicio político contra Kennedy: “Aconsejo a los científicos en España que digan no al fascismo”",
+    "link": "https://elpais.com/ciencia/2026-12-13/colette-delawalla-la-cientifica-que-lidera-el-juicio-politico-contra-kennedy-aconsejo-a-los-cientificos-en-espana-que-digan-no-al-fascismo.html",
+    "summary": "La psicóloga aparcó su carrera académica para organizar las protestas contra los recortes en ciencia del Gobierno de Trump",
+    "published": "Sun, 13 Dec 2026 04:30:01 GMT",
+    "source": "El País Sociedad",
     "score": 0
   },
   {
-    "title": "La IA ya está en las aulas. ¿Quién debe liderarla?",
-    "link": "https://www.educaciontrespuntocero.com/noticias/experto-en-ia-en-educacion/",
-    "summary": "El uso descoordinado de esta tecnología plantea nuevos retos de seguridad, evaluación y organización. Para responder a ellos, surge la figura del experto en IA: un docente formado para establecer criterios comunes y acompañar a toda la comunidad educativa en su integración. Maite Llorente, directora",
-    "published": "Thu, 03 Dec 2026 09:00:00 +0000",
-    "source": "Educación 3.0",
+    "title": "La abuela no cocinaba con carragenina: cómo abandonamos los fogones para tirar de ultraprocesados",
+    "link": "https://elpais.com/salud-y-bienestar/2026-12-13/la-abuela-no-cocinaba-con-carragenina-como-abandonamos-los-fogones-para-tirar-de-ultraprocesados.html",
+    "summary": "La falta de tiempo ha vaciado las cocinas españolas, algo que está impactando en nuestra salud",
+    "published": "Sun, 13 Dec 2026 04:30:01 GMT",
+    "source": "El País Sociedad",
+    "score": 0
+  },
+  {
+    "title": "Sin condena, pero no sin verdad",
+    "link": "https://elpais.com/sociedad/2026-12-13/sin-condena-pero-no-sin-verdad.html",
+    "summary": "Una absolución solo significa que la acusación no ha logrado probar los hechos con la certeza que exige el derecho penal. No significa que no ocurrieran; menos aún, que alguien los inventara",
+    "published": "Sun, 13 Dec 2026 04:30:01 GMT",
+    "source": "El País Sociedad",
+    "score": 0
+  },
+  {
+    "title": "La ventaja académica que Euskadi y Navarra han perdido",
+    "link": "https://elpais.com/educacion/2026-12-02/la-ventaja-academica-que-euskadi-y-navarra-han-perdido.html",
+    "summary": "Las dos comunidades que más invierten por alumno estaban hace 15 años por encima de la media, y ahora no queda ni rastro de ello",
+    "published": "Wed, 02 Dec 2026 09:02:51 GMT",
+    "source": "El País Sociedad",
     "score": 0
   },
   {
@@ -1083,30 +1107,6 @@
     "title": "Madrid es la comunidad que más abortos complejos deniega: “La misma mujer rechazada allí es aceptada en Barcelona o Bruselas”",
     "link": "https://elpais.com/sociedad/2026-12-11/madrid-es-la-comunidad-que-mas-abortos-complejos-deniega-la-misma-mujer-rechazada-alli-es-aceptada-en-barcelona-o-bruselas.html",
     "summary": "Las interrupciones voluntarias del embarazo más allá de la semana 22 por causas médicas excepcionales reciben cada vez más negativas del comité clínico madrileño. Las afectadas denuncian “motivos ideológicos”",
-    "published": "Fri, 11 Dec 2026 04:30:01 GMT",
-    "source": "El País Sociedad",
-    "score": 0
-  },
-  {
-    "title": "La ventaja académica que Euskadi y Navarra han perdido",
-    "link": "https://elpais.com/educacion/2026-12-02/la-ventaja-academica-que-euskadi-y-navarra-han-perdido.html",
-    "summary": "Las dos comunidades que más invierten por alumno estaban hace 15 años por encima de la media, y ahora no queda ni rastro de ello",
-    "published": "Wed, 02 Dec 2026 09:02:51 GMT",
-    "source": "El País Sociedad",
-    "score": 0
-  },
-  {
-    "title": "Fracaso en la cumbre del clima: ¿y ahora qué?",
-    "link": "https://elpais.com/clima-y-medio-ambiente/2026-11-24/fracaso-en-la-cumbre-del-clima-y-ahora-que.html",
-    "summary": "Tras el golpe en la mesa que supone haber salido de Antalya sin un acuerdo, es clave lo que ocurra con la ciencia climática, la financiación y las alianzas para avanzar en la transición",
-    "published": "Tue, 24 Nov 2026 04:30:01 GMT",
-    "source": "El País Sociedad",
-    "score": 0
-  },
-  {
-    "title": "Las víctimas bolivianas piden a Roma una auditoria sobre la pederastia en los jesuitas",
-    "link": "https://elpais.com/sociedad/2026-12-11/las-victimas-bolivianas-piden-a-roma-una-auditoria-sobre-la-pederastia-en-los-jesuitas.html",
-    "summary": "La Compañía de Bolivia prometió una investigación interna hace tres años, pero sigue sin materializarse",
     "published": "Fri, 11 Dec 2026 04:30:01 GMT",
     "source": "El País Sociedad",
     "score": 0

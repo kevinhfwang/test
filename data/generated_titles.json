@@ -1,25 +1,36 @@
 [
   {
-    "title": "西班牙战争风险增加",
-    "original_title": "EURONEWS HOY | Las noticias del miércoles 16 de diciembre de 2026: Trump aumenta la presión sobre Zelenski",
+    "title": "西班牙通胀上涨",
+    "original_title": "El BCE sube tipos por tercera vez en 2026 por la inflación del choque energético",
     "source": {
       "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/16/euronews-hoy-las-noticias-del-miercoles-16-de-diciembre-de-2026-trump-aumenta-la-presion-s",
-      "summary": "Trump cuestiona la voluntad de Zelenski de alcanzar la paz mientras Rusia intensifica sus ataques contra Ucrania y ambos países inician el mayor intercambio de prisioneros de la guerra. Además, El Sal"
+      "url": "https://es.euronews.com/2026/12/17/el-bce-sube-tipos-por-tercera-vez-en-2026-por-la-inflacion-del-choque-energetico",
+      "summary": "El BCE sube los tipos al 2,75% mientras la guerra en Irán encarece la energía y mantiene la inflación alta. El euro se debilita y Pablo Hernández de Cos relevará a Lagarde en febrero."
     },
-    "category": "战争风险",
-    "date": "2026-12-16"
+    "category": "伊朗局势",
+    "date": "2026-12-17"
   },
   {
-    "title": "西班牙就业新动态",
-    "original_title": "Bruselas acorrala a España por discriminar a un millón de interinos y abusar de la temporalidad",
+    "title": "西班牙物价新动态",
+    "original_title": "El Banco de Inglaterra sorprende al mercado y mantiene los tipos en el 4 % por la caída de la energía",
     "source": {
-      "name": "Expansión Economía",
-      "url": "https://www.expansion.com/economia/2026/12/16/bruselas-lleva-espana-justicia-europea-temporalidad-sector-publico.html",
-      "summary": "La Comisión Europea da un paso importante en el conflicto sobre la temporalidad en el empleo público español: ha decidido llevar a España ante el Tribunal de Justicia de la Unión Europea (TJUE) por do"
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/2026/12/17/banco-inglaterra-sorprende-mercado-mantiene-tipos-4-por-ciento-caida-energia",
+      "summary": "El Banco de Inglaterra desafía las expectativas de una segunda subida consecutiva, ya que el retroceso de los precios del petróleo y el gas calma los temores sobre el impacto inflacionista de la guerr"
     },
-    "category": "工作",
-    "date": "2026-12-16"
+    "category": "伊朗局势",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "西班牙奖学金改革",
+    "original_title": "Educación avanza en la tramitación de las becas 2027-2028, que no se aprobarán antes del cambio de Gobierno",
+    "source": {
+      "name": "Europa Press Educación",
+      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-educacion-avanza-tramitacion-becas-2027-2028-no-aprobaran-antes-cambio-gobierno-20261216184434.html",
+      "summary": "El Ministerio de Educación, Formación Profesional y Deportes en funciones avanza en la tramitación de las becas y ayudas al estudio para el curso 2027-2028."
+    },
+    "category": "留学",
+    "date": "2026-12-17"
   },
   {
     "title": "西班牙留学新规",
@@ -30,18 +41,40 @@
       "summary": "El CEU ha superado los 50.000 alumnos en el curso 2026-2027, de los que 32.739 estudian en sus centros universitarios, 27.171 en titulaciones de grado, y 11.373 en sus diez colegios, mientras que el r"
     },
     "category": "留学",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
-    "title": "西班牙就业增加",
-    "original_title": "La tasa de empleo de personas con discapacidad aumenta 1,3 puntos y su salario un 6,8%, hasta 24.739 euros, según el INE",
+    "title": "西班牙居留上涨",
+    "original_title": "Los problemas económicos de Francia se agudizan antes de unas presidenciales inciertas",
     "source": {
-      "name": "Europa Press Sociedad",
-      "url": "https://www.europapress.es/epsocial/igualdad/noticia-tasa-empleo-personas-discapacidad-aumenta-13-puntos-salario-68-24739-euros-ine-20261216120617.html",
-      "summary": "La tasa de empleo de las personas con discapacidad aumentó 1,3 puntos en 2025, hasta el 30,2%, mientras que la de paro bajó 1,6 puntos, hasta el 16,9%, y su salario medio anual bruto alcanzó los 24.73"
+      "name": "Expansión",
+      "url": "https://www.expansion.com/economia/financial-times/2026/12/17/problemas-economicos-francia-agudizan-elecciones-presidenciales-inciertas.html",
+      "summary": "La inversión empresarial ha caído mientras el Estado, fuertemente endeudado, retira su apoyo a la economía y sube los impuestos."
     },
-    "category": "工作",
-    "date": "2026-12-16"
+    "category": "居留",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "西班牙通胀新动态",
+    "original_title": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+    "source": {
+      "name": "Expansión Economía",
+      "url": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
+      "summary": "La inflación de la eurozona se situó en noviembre en una tasa interanual del 3,7%, tres décimas menos que la observada un mes antes, gracias principalmente a unos precios de la energía que ralentizaro"
+    },
+    "category": "政策",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "西班牙住房改革",
+    "original_title": "Mes negro en la compraventa de vivienda: ¿se acerca el cambio de ciclo?",
+    "source": {
+      "name": "Expansión Economía",
+      "url": "https://www.expansion.com/economia/2026/12/17/mes-negro-compraventa-vivienda-acerca-cambio-ciclo.html",
+      "summary": "Octubre, el peor mes en tres años/ En los diez primeros meses del 2026 las operaciones descienden un 5,7% en el acumulado, con Baleares, Madrid y Cantabria como las regiones donde más retroceden."
+    },
+    "category": "租房",
+    "date": "2026-12-17"
   },
   {
     "title": "西班牙教育新动态",
@@ -52,7 +85,7 @@
       "summary": "Cuando se cumplen sesenta días desde que se iniciara el conflicto, la Consejería de Educación no ha dado ningún paso para sentarse a negociar la tabla reivindicativa con los convocantes. Más de 30.000"
     },
     "category": "教育",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
     "title": "西班牙学校新动态",
@@ -63,7 +96,7 @@
       "summary": "Un centro público de una favela gana un premio internacional por su método para cuidar la salud emocional del alumnado en un ambiente tan hostil"
     },
     "category": "医疗",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
     "title": "西班牙教育新动态 (1)",
@@ -74,94 +107,61 @@
       "summary": "El Pleno del Consejo Escolar del Estado ha aprobado este jueves su 'Informe 2026 sobre el estado del sistema educativo', que incluye casi un centenar de propuestas de mejora, entre las que destaca la "
     },
     "category": "教育",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
     "title": "西班牙政策新动态",
-    "original_title": "Largas colas para despedir a Pasqual Maragall: “Este gentío es el ejemplo de que no todos los políticos son iguales”",
+    "original_title": "Dunesday: el doble estreno 'Avengers: Doomsday' vs 'Dune: Part Three'",
     "source": {
-      "name": "El País",
-      "url": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html",
-      "summary": "La capilla ardiente permanecerá abierta al público en el Palau de la Generalitat hasta las 21.00 horas para dar el último adiós al ‘expresident’ y exalcalde de Barcelona"
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/2026/12/17/dunesday-el-doble-estreno-avengers-doomsday-vs-dune-part-three",
+      "summary": "Tinhead genocida vs Lisan al Gaib genocida. Es el gran doble estreno del año, y 2026 no está acabando de la mejor manera..."
     },
     "category": "政策",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
-    "title": "西班牙政策新动态 (1)",
-    "original_title": "La ciudadanía da su último adiós a Maragall, “el alcalde excepcional y el president humanista”",
+    "title": "西班牙移民新动态",
+    "original_title": "Gibraltar, inmigración, Vox y la IA: Los grandes desafíos de España en 2027, según el Instituto Elcano",
     "source": {
-      "name": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261216/11710102/ciudadania-da-ultimo-adios-pasqual-maragall-alcalde-excepcional-president-humanista.html",
-      "summary": "Las largas colas superan los 600 metros y llegan hasta la calle dels Arcs, cerca del Portal de l'Àngel"
-    },
-    "category": "政策",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "西班牙政策上涨",
-    "original_title": "Los divorcios y las separaciones suben un 5,3% en el tercer trimestre de 2026",
-    "source": {
-      "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/suben-las-separaciones-divorcios-un-5-3-tercer-trimestre-respecto-hace-un-ano_7074284_0.html",
-      "summary": "En cambio, las separaciones y los divorcios consensuados del trimestre disminuyeron con respecto al año anterior en torno al 6%."
-    },
-    "category": "政策",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "西班牙战争风险新动态",
-    "original_title": "El PP defiende que Rajoy no \"era consciente\" de Kitchen tras \"diez años de instrucción y 486 páginas de sentencia\"",
-    "source": {
-      "name": "elDiario",
-      "url": "https://www.eldiario.es/politica/pp-defiende-rajoy-no-consciente-kitchen-diez-anos-instruccion-486-paginas-sentencia_1_13739896.html",
-      "summary": "La dirigente Alma Ezcurra, encargada del traspaso de poderes, reclama a Vox \"dejar el concepto de remigración para los publicistas\" y replica que \"los consensos en Europa se rigen por otras directrice"
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/2026/12/17/informe-elcano-espana-2027-fin-sanchez-vox-gobierno-inmigracion-espana",
+      "summary": "El Real Instituto Elcano prevé un 2027 marcado por el relevo de Sánchez, la investidura de Feijóo -en un Gobierno en el que puede entrar Vox-, citas electorales clave en Francia e Italia, el pulso del"
     },
     "category": "移民",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
-    "title": "西班牙中东冲突新动态",
-    "original_title": "El mundo cierra 2026 con 341 periodistas en prisión, con China, Israel y Rusia a la cabeza de las detenciones",
-    "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/16/mundo-cierra-2026-con-341-periodistas-prision-china-israel-rusia-cabeza-detenciones",
-      "summary": "China tiene el mayor número de periodistas encarcelados por cuarto año consecutivo, mientras que Oriente Medio y el norte de África se han convertido en las regiones más afectadas del mundo."
-    },
-    "category": "中东冲突",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "西班牙政策新动态 (2)",
-    "original_title": "Últimas noticias | 16 diciembre 2026 - Tarde",
-    "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/video/2026/12/16/ultimas-noticias-16-diciembre-2026-tarde",
-      "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 16 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes."
-    },
-    "category": "政策",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "西班牙租房新规",
-    "original_title": "Europcar, Hertz, Sixt, Avis, Enterprise... el ‘rent a car’ cerrará 2026 con una facturación récord de 2.800 millones",
+    "title": "西班牙通胀上涨 (1)",
+    "original_title": "El BCE sube los tipos hasta el 2,75% su nivel más alto en casi dos años",
     "source": {
       "name": "Expansión",
-      "url": "https://www.expansion.com/empresas/motor/2026/12/16/europcar-hertz-sixt-avis-enterprise-rent-car-cerrara-2026-facturacion-record-2-800-millones-euros.html",
-      "summary": "Las empresas de alquiler de vehículos prevén cerrar el año con un nuevo récord histórico de facturación en España impulsadas por el crecimiento del turismo, la movilidad empresarial y la capacidad inv"
-    },
-    "category": "租房",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "西班牙政策新动态 (3)",
-    "original_title": "Emprender en femenino: una década de avances y desafíos",
-    "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/catalunya/2026/12/16/opinion-emprender-femenino-decada-avances-desafios.html",
-      "summary": "Según el informe 'Evolución del emprendimiento de las mujeres en España 2015-2025', elaborado por Global Entrepreneurship Monitor (GEM), la intención de emprender entre las mujeres ha dado un salto hi"
+      "url": "https://www.expansion.com/mercados/2026/12/17/bce-sube-tipos-2-75-nivel-alto-dos-anos.html",
+      "summary": "La autoridad monetaria eleva sus tasas en 25 puntos básicos ante la alta inflación para llevar el precio del dinero a un nivel restrictivo en el que ya se considera que empieza a lastrar el crecimient"
     },
     "category": "政策",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
+  },
+  {
+    "title": "西班牙政策飙升",
+    "original_title": "La inversión inmobiliaria se disparará un 17% hasta 19.118 millones pese a la incertidumbre",
+    "source": {
+      "name": "Expansión",
+      "url": "https://www.expansion.com/inmobiliario/2026/12/17/inversion-inmobiliaria-disparara-17-19-118-millones-pese-incertidumbre.html",
+      "summary": "El sector inmobiliario cerrará un buen 2026, con un crecimiento de la inversión del 17%, hasta alcanzar los 19.118 millones en el conjunto del ejercicio, según las estimaciones de la ACI, la asociació"
+    },
+    "category": "政策",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "西班牙居留下降",
+    "original_title": "Aviso a directivos extranjeros: conducir ebrio les puede costar la residencia en España",
+    "source": {
+      "name": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/17/aviso-directivos-extranjeros-conducir-ebrio-les-costar-residencia-espana.html",
+      "summary": "El Tribunal de Justicia de la Unión Europea avala que España retire el permiso de residencia a los trabajadores altamente cualificados que cuenten con antecedentes penales aunque cuenten con la 'Tarje"
+    },
+    "category": "居留",
+    "date": "2026-12-17"
   }
 ]

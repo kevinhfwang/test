@@ -1,18 +1,26 @@
 [
   {
-    "title": "EURONEWS HOY | Las noticias del miércoles 16 de diciembre de 2026: Trump aumenta la presión sobre Zelenski",
-    "link": "https://es.euronews.com/2026/12/16/euronews-hoy-las-noticias-del-miercoles-16-de-diciembre-de-2026-trump-aumenta-la-presion-s",
-    "summary": "Trump cuestiona la voluntad de Zelenski de alcanzar la paz mientras Rusia intensifica sus ataques contra Ucrania y ambos países inician el mayor intercambio de prisioneros de la guerra. Además, El Salvador reconoce haber detenido a miles de personas sin pruebas suficientes.",
-    "published": "Wed, 16 Dec 2026 18:00:13 +0100",
+    "title": "El BCE sube tipos por tercera vez en 2026 por la inflación del choque energético",
+    "link": "https://es.euronews.com/2026/12/17/el-bce-sube-tipos-por-tercera-vez-en-2026-por-la-inflacion-del-choque-energetico",
+    "summary": "El BCE sube los tipos al 2,75% mientras la guerra en Irán encarece la energía y mantiene la inflación alta. El euro se debilita y Pablo Hernández de Cos relevará a Lagarde en febrero.",
+    "published": "Thu, 17 Dec 2026 14:33:32 +0100",
+    "source": "Euronews ES",
+    "score": 5
+  },
+  {
+    "title": "El Banco de Inglaterra sorprende al mercado y mantiene los tipos en el 4 % por la caída de la energía",
+    "link": "https://es.euronews.com/2026/12/17/banco-inglaterra-sorprende-mercado-mantiene-tipos-4-por-ciento-caida-energia",
+    "summary": "El Banco de Inglaterra desafía las expectativas de una segunda subida consecutiva, ya que el retroceso de los precios del petróleo y el gas calma los temores sobre el impacto inflacionista de la guerra de Irán.",
+    "published": "Thu, 17 Dec 2026 13:46:55 +0100",
     "source": "Euronews ES",
     "score": 4
   },
   {
-    "title": "Bruselas acorrala a España por discriminar a un millón de interinos y abusar de la temporalidad",
-    "link": "https://www.expansion.com/economia/2026/12/16/bruselas-lleva-espana-justicia-europea-temporalidad-sector-publico.html",
-    "summary": "La Comisión Europea da un paso importante en el conflicto sobre la temporalidad en el empleo público español: ha decidido llevar a España ante el Tribunal de Justicia de la Unión Europea (TJUE) por dos incumplimientos relacionados con interinos.",
-    "published": "Wed, 16 Dec 2026 15:30:51 +0100",
-    "source": "Expansión Economía",
+    "title": "Educación avanza en la tramitación de las becas 2027-2028, que no se aprobarán antes del cambio de Gobierno",
+    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-educacion-avanza-tramitacion-becas-2027-2028-no-aprobaran-antes-cambio-gobierno-20261216184434.html",
+    "summary": "El Ministerio de Educación, Formación Profesional y Deportes en funciones avanza en la tramitación de las becas y ayudas al estudio para el curso 2027-2028.",
+    "published": "Wed, 16 Dec 2026 17:44:34 GMT",
+    "source": "Europa Press Educación",
     "score": 4
   },
   {
@@ -24,12 +32,28 @@
     "score": 4
   },
   {
-    "title": "La tasa de empleo de personas con discapacidad aumenta 1,3 puntos y su salario un 6,8%, hasta 24.739 euros, según el INE",
-    "link": "https://www.europapress.es/epsocial/igualdad/noticia-tasa-empleo-personas-discapacidad-aumenta-13-puntos-salario-68-24739-euros-ine-20261216120617.html",
-    "summary": "La tasa de empleo de las personas con discapacidad aumentó 1,3 puntos en 2025, hasta el 30,2%, mientras que la de paro bajó 1,6 puntos, hasta el 16,9%, y su salario medio anual bruto alcanzó los 24.739,7 euros en 2024, un 6,8% más que en 2023.",
-    "published": "Wed, 16 Dec 2026 11:06:17 GMT",
-    "source": "Europa Press Sociedad",
-    "score": 4
+    "title": "Los problemas económicos de Francia se agudizan antes de unas presidenciales inciertas",
+    "link": "https://www.expansion.com/economia/financial-times/2026/12/17/problemas-economicos-francia-agudizan-elecciones-presidenciales-inciertas.html",
+    "summary": "La inversión empresarial ha caído mientras el Estado, fuertemente endeudado, retira su apoyo a la economía y sube los impuestos.",
+    "published": "Thu, 17 Dec 2026 14:38:14 +0100",
+    "source": "Expansión",
+    "score": 3
+  },
+  {
+    "title": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+    "link": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
+    "summary": "La inflación de la eurozona se situó en noviembre en una tasa interanual del 3,7%, tres décimas menos que la observada un mes antes, gracias principalmente a unos precios de la energía que ralentizaron su crecimiento, según la actualización de los datos publicada este jueves por Eurostat.",
+    "published": "Thu, 17 Dec 2026 13:10:21 +0100",
+    "source": "Expansión Economía",
+    "score": 3
+  },
+  {
+    "title": "Mes negro en la compraventa de vivienda: ¿se acerca el cambio de ciclo?",
+    "link": "https://www.expansion.com/economia/2026/12/17/mes-negro-compraventa-vivienda-acerca-cambio-ciclo.html",
+    "summary": "Octubre, el peor mes en tres años/ En los diez primeros meses del 2026 las operaciones descienden un 5,7% en el acumulado, con Baleares, Madrid y Cantabria como las regiones donde más retroceden.",
+    "published": "Thu, 17 Dec 2026 00:10:05 +0100",
+    "source": "Expansión Economía",
+    "score": 3
   },
   {
     "title": "Dos meses de la huelga educativa más larga de la historia en Madrid que sigue sin tener solución",
@@ -56,91 +80,51 @@
     "score": 3
   },
   {
-    "title": "Largas colas para despedir a Pasqual Maragall: “Este gentío es el ejemplo de que no todos los políticos son iguales”",
-    "link": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html",
-    "summary": "La capilla ardiente permanecerá abierta al público en el Palau de la Generalitat hasta las 21.00 horas para dar el último adiós al ‘expresident’ y exalcalde de Barcelona",
-    "published": "Wed, 16 Dec 2026 12:04:02 GMT",
-    "source": "El País",
-    "score": 2
-  },
-  {
-    "title": "La ciudadanía da su último adiós a Maragall, “el alcalde excepcional y el president humanista”",
-    "link": "https://www.lavanguardia.com/politica/20261216/11710102/ciudadania-da-ultimo-adios-pasqual-maragall-alcalde-excepcional-president-humanista.html",
-    "summary": "Las largas colas superan los 600 metros y llegan hasta la calle dels Arcs, cerca del Portal de l'Àngel",
-    "published": "16 Dec 2026 15:17:23 +0100",
-    "source": "La Vanguardia",
-    "score": 2
-  },
-  {
-    "title": "Los divorcios y las separaciones suben un 5,3% en el tercer trimestre de 2026",
-    "link": "https://www.20minutos.es/nacional/suben-las-separaciones-divorcios-un-5-3-tercer-trimestre-respecto-hace-un-ano_7074284_0.html",
-    "summary": "En cambio, las separaciones y los divorcios consensuados del trimestre disminuyeron con respecto al año anterior en torno al 6%.",
-    "published": "Wed, 16 Dec 2026 14:07:57 +0100",
-    "source": "20 Minutos",
-    "score": 2
-  },
-  {
-    "title": "El PP defiende que Rajoy no \"era consciente\" de Kitchen tras \"diez años de instrucción y 486 páginas de sentencia\"",
-    "link": "https://www.eldiario.es/politica/pp-defiende-rajoy-no-consciente-kitchen-diez-anos-instruccion-486-paginas-sentencia_1_13739896.html",
-    "summary": "La dirigente Alma Ezcurra, encargada del traspaso de poderes, reclama a Vox \"dejar el concepto de remigración para los publicistas\" y replica que \"los consensos en Europa se rigen por otras directrices y normas\"La Justicia sentencia la guerra sucia del PP para sabotear la investigación de su mayor c",
-    "published": "Wed, 16 Dec 2026 09:24:18 +0000",
-    "source": "elDiario",
-    "score": 2
-  },
-  {
-    "title": "El mundo cierra 2026 con 341 periodistas en prisión, con China, Israel y Rusia a la cabeza de las detenciones",
-    "link": "https://es.euronews.com/2026/12/16/mundo-cierra-2026-con-341-periodistas-prision-china-israel-rusia-cabeza-detenciones",
-    "summary": "China tiene el mayor número de periodistas encarcelados por cuarto año consecutivo, mientras que Oriente Medio y el norte de África se han convertido en las regiones más afectadas del mundo.",
-    "published": "Wed, 16 Dec 2026 18:22:35 +0100",
+    "title": "Dunesday: el doble estreno 'Avengers: Doomsday' vs 'Dune: Part Three'",
+    "link": "https://es.euronews.com/2026/12/17/dunesday-el-doble-estreno-avengers-doomsday-vs-dune-part-three",
+    "summary": "Tinhead genocida vs Lisan al Gaib genocida. Es el gran doble estreno del año, y 2026 no está acabando de la mejor manera...",
+    "published": "Thu, 17 Dec 2026 14:33:12 +0100",
     "source": "Euronews ES",
     "score": 2
   },
   {
-    "title": "Últimas noticias | 16 diciembre 2026 - Tarde",
-    "link": "https://es.euronews.com/video/2026/12/16/ultimas-noticias-16-diciembre-2026-tarde",
-    "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 16 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes.",
-    "published": "Wed, 16 Dec 2026 18:00:34 +0100",
+    "title": "Gibraltar, inmigración, Vox y la IA: Los grandes desafíos de España en 2027, según el Instituto Elcano",
+    "link": "https://es.euronews.com/2026/12/17/informe-elcano-espana-2027-fin-sanchez-vox-gobierno-inmigracion-espana",
+    "summary": "El Real Instituto Elcano prevé un 2027 marcado por el relevo de Sánchez, la investidura de Feijóo -en un Gobierno en el que puede entrar Vox-, citas electorales clave en Francia e Italia, el pulso del gasto en Defensa al 5% y los riesgos financieros de la inteligencia artificial en el mundo.",
+    "published": "Thu, 17 Dec 2026 13:42:54 +0100",
     "source": "Euronews ES",
     "score": 2
   },
   {
-    "title": "Europcar, Hertz, Sixt, Avis, Enterprise... el ‘rent a car’ cerrará 2026 con una facturación récord de 2.800 millones",
-    "link": "https://www.expansion.com/empresas/motor/2026/12/16/europcar-hertz-sixt-avis-enterprise-rent-car-cerrara-2026-facturacion-record-2-800-millones-euros.html",
-    "summary": "Las empresas de alquiler de vehículos prevén cerrar el año con un nuevo récord histórico de facturación en España impulsadas por el crecimiento del turismo, la movilidad empresarial y la capacidad inversora de las compañías del sector.",
-    "published": "Wed, 16 Dec 2026 18:10:51 +0100",
+    "title": "El BCE sube los tipos hasta el 2,75% su nivel más alto en casi dos años",
+    "link": "https://www.expansion.com/mercados/2026/12/17/bce-sube-tipos-2-75-nivel-alto-dos-anos.html",
+    "summary": "La autoridad monetaria eleva sus tasas en 25 puntos básicos ante la alta inflación para llevar el precio del dinero a un nivel restrictivo en el que ya se considera que empieza a lastrar el crecimiento económico.",
+    "published": "Thu, 17 Dec 2026 14:16:27 +0100",
     "source": "Expansión",
     "score": 2
   },
   {
-    "title": "Emprender en femenino: una década de avances y desafíos",
-    "link": "https://www.expansion.com/catalunya/2026/12/16/opinion-emprender-femenino-decada-avances-desafios.html",
-    "summary": "Según el informe 'Evolución del emprendimiento de las mujeres en España 2015-2025', elaborado por Global Entrepreneurship Monitor (GEM), la intención de emprender entre las mujeres ha dado un salto histórico en la última década.",
-    "published": "Wed, 16 Dec 2026 17:38:54 +0100",
+    "title": "La inversión inmobiliaria se disparará un 17% hasta 19.118 millones pese a la incertidumbre",
+    "link": "https://www.expansion.com/inmobiliario/2026/12/17/inversion-inmobiliaria-disparara-17-19-118-millones-pese-incertidumbre.html",
+    "summary": "El sector inmobiliario cerrará un buen 2026, con un crecimiento de la inversión del 17%, hasta alcanzar los 19.118 millones en el conjunto del ejercicio, según las estimaciones de la ACI, la asociación que integra a las principales consultoras españolas.",
+    "published": "Thu, 17 Dec 2026 14:14:56 +0100",
     "source": "Expansión",
     "score": 2
   },
   {
-    "title": "Balance poco realista sobre las pensiones",
-    "link": "https://www.expansion.com/opinion/2026/12/16/balance-poco-realista-sobre-pensiones.html",
-    "summary": "El desequilibrio entre ingresos y gastos del sistema ha disparado la deuda de la Seguridad Social",
-    "published": "Wed, 16 Dec 2026 12:31:33 +0100",
+    "title": "Aviso a directivos extranjeros: conducir ebrio les puede costar la residencia en España",
+    "link": "https://www.expansion.com/economia/2026/12/17/aviso-directivos-extranjeros-conducir-ebrio-les-costar-residencia-espana.html",
+    "summary": "El Tribunal de Justicia de la Unión Europea avala que España retire el permiso de residencia a los trabajadores altamente cualificados que cuenten con antecedentes penales aunque cuenten con la 'Tarjeta Azul' europea para los grandes profesionales.",
+    "published": "Thu, 17 Dec 2026 13:52:32 +0100",
+    "source": "Expansión",
+    "score": 2
+  },
+  {
+    "title": "Los costes laborales y los salarios marcan cifras récord en 26 años para un tercer trimestre",
+    "link": "https://www.expansion.com/economia/2026/12/17/costes-laborales-salarios-marcan-cifras-record-26-anos-tercer-trimestre.html",
+    "summary": "El coste laboral medio por trabajador y mes (que incluye las remuneraciones y las cotizaciones sociales) subió un 3,5% en el tercer trimestre en relación al mismo periodo de 2025, hasta situarse en 3.219,28 euros, su valor más alto en un tercer trimestre desde el año 2000, cuando se inició la serie,",
+    "published": "Thu, 17 Dec 2026 10:56:07 +0100",
     "source": "Expansión Economía",
-    "score": 2
-  },
-  {
-    "title": "Right-wing bloc aims to limit foreign home buyers in Spain's Andalusia",
-    "link": "https://www.thelocal.es/20261216/right-wing-bloc-aims-to-limit-foreign-home-buyers-in-spains-andalusia",
-    "summary": "The Andalusian Parliament has approved a deal between PP and Vox which aims to introduce restrictive property taxes for foreign buyers and to make it harder for non-Spaniards to access social housing in the southern region home to 900,000 foreigners.",
-    "published": "Wed, 16 Dec 2026 11:55:54 +0100",
-    "source": "The Local ES",
-    "score": 2
-  },
-  {
-    "title": "What will happen to rents in Spain in 2027?",
-    "link": "https://www.thelocal.es/20261216/whats-going-to-happen-rental-prices-in-spain-in-2027",
-    "summary": "Renting is a huge challenge for millions of people in Spain who are increasingly struggling to find decent, affordable housing. Here is what the data and market experts expect will happen to prices and availability in 2027.",
-    "published": "Wed, 16 Dec 2026 10:25:49 +0100",
-    "source": "The Local ES",
     "score": 2
   },
   {
@@ -160,6 +144,14 @@
     "score": 2
   },
   {
+    "title": "La OCDE avisa de que los jóvenes españoles \"tienen menos contacto con el mundo laboral\" que la media internacional",
+    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-ocde-avisa-jovenes-espanoles-tienen-menos-contacto-mundo-laboral-media-internacional-20261217133650.html",
+    "summary": "La Organización para la Cooperación y el Desarrollo Económicos (OCDE) ha avisado de que los jóvenes españoles \"tienen menos contacto con el mundo laboral\" que la media de la OCDE y que concentran sus aspiraciones en \"sólo diez profesiones\".",
+    "published": "Thu, 17 Dec 2026 12:36:50 GMT",
+    "source": "Europa Press Educación",
+    "score": 2
+  },
+  {
     "title": "Santed toma posesión como rector de la UNED: \"Una universidad a distancia no debe ser una universidad distante\"",
     "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-santed-toma-posesion-rector-uned-universidad-distancia-no-debe-ser-universidad-distante-20261214185326.html",
     "summary": "Miguel Ángel Santed Germán ha tomado posesión como rector de la UNED con el compromiso de avanzar en la transformación tecnológica de la universidad sin perder la cercanía con los estudiantes.",
@@ -168,26 +160,10 @@
     "score": 2
   },
   {
-    "title": "El 82% de titulados de FP superior tiene contrato indefinido 4 años después de acabar, frente al 74% de universitarios",
-    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-82-titulados-fp-superior-tiene-contrato-indefinido-anos-despues-acabar-frente-74-universitarios-20261209112630.html",
-    "summary": "El 81,6% de los titulados de Formación Profesional de Grado Superior tiene un contrato indefinido cuatro años después de acabar, frente al 73,9% de los graduados universitarios.",
-    "published": "Wed, 09 Dec 2026 10:26:30 GMT",
-    "source": "Europa Press Educación",
-    "score": 2
-  },
-  {
-    "title": "Suben un 47,8% en 2026 las llegadas de migrantes irregulares a España, con 53.115, y un 80% a Canarias, con 31.668",
-    "link": "https://www.europapress.es/epsocial/migracion/noticia-suben-478-2026-llegadas-migrantes-irregulares-espana-53115-80-canarias-31668-20261216151119.html",
-    "summary": "Un total de 53.115 migrantes han entrado de forma irregular en España este año hasta el 15 de diciembre, un 47,8% más que en el mismo periodo de 2025 (35.939). Mientras, a Canarias han llegado 31.668, lo que supone un incremento del 80,4%, 24.587 de ellos desde octubre.",
-    "published": "Wed, 16 Dec 2026 14:11:19 GMT",
-    "source": "Europa Press Sociedad",
-    "score": 2
-  },
-  {
-    "title": "Figaredo defiende el regreso a su país de quien imponga costumbres \"contrarias al orden público\"",
-    "link": "https://www.europapress.es/epsocial/migracion/noticia-figaredo-defiende-regreso-pais-quien-imponga-costumbres-contrarias-orden-publico-20261216130243.html",
-    "summary": "\"Si para celebrar el Ramadán sales a la calle a realizar sacrificios en la vía pública, eso es contrario al orden público\", avisa Figaredo    MADRID 16 Dic. (EUROPA PRESS) -",
-    "published": "Wed, 16 Dec 2026 12:02:43 GMT",
+    "title": "Aumenta el número de mujeres españolas que llega al final de su vida fértil sin tener hijos y supera el 20% en 2025",
+    "link": "https://www.europapress.es/sociedad/noticia-aumenta-numero-mujeres-espanolas-llega-final-vida-fertil-tener-hijos-supera-20-2025-20261217132639.html",
+    "summary": "&nbsp;&nbsp;&nbsp;Las extranjeras tienen niveles de fecundidad superiores a las españolas: 1,21 hijos por mujeres frente a los 0,92 de las nacionales",
+    "published": "Thu, 17 Dec 2026 12:26:39 GMT",
     "source": "Europa Press Sociedad",
     "score": 2
   },
@@ -216,131 +192,107 @@
     "score": 2
   },
   {
-    "title": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
-    "link": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
-    "summary": "El ‘Boletín Oficial del Estado’ detalla el suelo y el máximo de las prestaciones. También prorroga las cuotas de autónomos",
-    "published": "Wed, 16 Dec 2026 06:50:20 GMT",
+    "title": "Los precios récord, las subidas de tipos y las dudas por la coyuntura política, detrás de la caída en la compra de viviendas",
+    "link": "https://www.20minutos.es/nacional/los-precios-record-las-subidas-tipos-incertidumbre-por-coyuntura-politica-detras-caida-compra-viviendas_7074272_0.html",
+    "summary": "El frenazo del mercado inmobiliario se acentuó en octubre con un desplome del 22,4% en el volumen de transacciones.",
+    "published": "Thu, 17 Dec 2026 05:00:00 +0100",
+    "source": "20 Minutos Nacional",
+    "score": 2
+  },
+  {
+    "title": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+    "link": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
+    "summary": "El ministerio público investiga si el eurodiputado Jorge Buxadé cometió irregularidades en el uso de fondos comunitarios",
+    "published": "Thu, 17 Dec 2026 08:44:51 GMT",
     "source": "El País",
     "score": 1
   },
   {
-    "title": "Inmigración y despoblación: extinguirse antes que mezclarse",
-    "link": "https://elpais.com/opinion/2026-12-16/inmigracion-y-despoblacion-extinguirse-antes-que-mezclarse.html",
-    "summary": "Por lo visto, es compatible presumir de arte andalusí, de la España de las tres culturas y de antiguas y ricas juderías, mientras se reclama un presente monocromo",
-    "published": "Wed, 16 Dec 2026 04:30:01 GMT",
-    "source": "El País",
-    "score": 1
-  },
-  {
-    "title": "“Dejad vuestros preciosos ojos encapotados en paz”: el ‘boom’ de las blefaroplastias a examen",
-    "link": "https://elpais.com/smoda/belleza/2026-12-16/dejad-vuestros-preciosos-ojos-encapotados-en-paz-el-boom-de-las-blefaroplastias-a-examen.html",
-    "summary": "El auge de la blefaroplastia, la cirugía estética más practicada del mundo, aviva el debate en redes sociales sobre los cambios en la mirada de algunas celebridades y la pérdida de sus rasgos más característicos",
-    "published": "Wed, 16 Dec 2026 04:30:01 GMT",
-    "source": "El País",
-    "score": 1
-  },
-  {
-    "title": "Barcelona honra a Maragall, “el alcalde que nos enseñó a pensar en grande y a no resignarnos”",
-    "link": "https://www.lavanguardia.com/local/barcelona/20261216/11710059/pleno-extraordinario-barcelona-honra-maragall-alcalde-leccion-pensar-grande.html",
-    "summary": "Los grupos municipales le agradecen el empeño en que la ciudadanía sintiera orgullo por su propia ciudad y aprueban, sin el voto de Vox, una declaración institucional de reconocimiento a su figura",
-    "published": "16 Dec 2026 14:05:26 +0100",
+    "title": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de varios contratos",
+    "link": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
+    "summary": "El organismo, que pidió levantar la inmunidad a&nbsp;Jorge Buxadé, investiga varios contratos de asistentes que también podrían ser constitutivos de un delito de malversación de fondos públicos y falsedad documental",
+    "published": "17 Dec 2026 09:29:17 +0100",
     "source": "La Vanguardia",
     "score": 1
   },
   {
-    "title": "Bruselas lleva a España ante la Justicia de la UE por las prórrogas de las concesiones de las autopistas AP-9 y AP-66 en Galicia y Asturias",
-    "link": "https://www.20minutos.es/internacional/bruselas-lleva-espana-ante-justicia-ue-las-prorrogas-las-concesiones-las-autopistas-ap-9-ap-66-galicia-asturias_7074384_0.html",
-    "summary": "La Comisión considera que las ampliaciones de 25 y 29 años incumplen la normativa comunitaria al no someterse a una licitación pública.",
-    "published": "Wed, 16 Dec 2026 17:10:55 +0100",
-    "source": "20 Minutos",
+    "title": "El PP acota la “remigración” a “retornos individualizados con todo el proceso de garantías”",
+    "link": "https://www.lavanguardia.com/politica/20261217/11710868/pp-acota-remigracion-retornos-individualizados-proceso-garantias.html",
+    "summary": "Los populares apuestan por “más funcionarios” para “acelerar” las devoluciones&nbsp;",
+    "published": "17 Dec 2026 11:35:01 +0100",
+    "source": "La Vanguardia",
     "score": 1
   },
   {
-    "title": "La Justicia sentencia la guerra sucia del PP para sabotear la investigación de su mayor caso de corrupción",
-    "link": "https://www.eldiario.es/politica/justicia-sentencia-guerra-sucia-pp-sabotear-investigacion-mayor-caso-corrupcion_1_13739034.html",
-    "summary": "El fallo que condena a Jorge Fernández Díaz por dirigir la operación Kitchen constituye un epílogo para el Gobierno de su amigo, Mariano Rajoy, en el que confluyen la malversación de fondos reservados y mandos policiales ultras al servicio del PP, que revive además el caso de su financiación irregul",
-    "published": "Tue, 15 Dec 2026 21:43:15 +0000",
+    "title": "La Fiscalía Europea entra en la sede de Vox por el caso de los asistentes de Buxadé",
+    "link": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html",
+    "summary": "El Ministerio Público investiga en colaboración con la UDEF delitos de fraude contra el presupuesto general de la UE, malversación y falsedad documental\nLa Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado\n\n        La Fiscal&iacute;a Europe",
+    "published": "Thu, 17 Dec 2026 08:22:12 +0000",
     "source": "elDiario",
     "score": 1
   },
   {
-    "title": "Una sentencia dura contra las cloacas del Estado y un elefante en la habitación",
-    "link": "https://www.eldiario.es/opinion/tribuna-abierta/sentencia-dura-cloacas-elefante-habitacion_129_13739274.html",
-    "summary": "La existencia de unas auténticas cloacas del Estado que abusan de los recursos públicos ha quedado demostrada. Sin embargo, habrá quien vea en todo ello una voladura controlada destinada a castigar lo más evidente sin preguntarse por toda la estructura que lo sostenía\n        La Audiencia Nacional a",
-    "published": "Tue, 15 Dec 2026 21:43:17 +0000",
+    "title": "Vox insiste en expulsar de España a \"millones de personas\" en plenas negociaciones con el PP",
+    "link": "https://www.eldiario.es/politica/vox-insiste-expulsar-espana-millones-personas-plenas-negociaciones-pp_1_13743651.html",
+    "summary": "Rocío De Meer plantea de forma inconcreta \"iniciar actuaciones para que todos esos millones que han alterado tantas cosas en nuestro país puedan volver al suyo\" y pone bajo el foco a \"10,43\" millones de habitantesDe grupúsculos neonazis a la Moncloa, en tres años: cómo la extrema derecha ha impuesto",
+    "published": "Thu, 17 Dec 2026 13:33:48 +0000",
     "source": "elDiario",
     "score": 1
   },
   {
-    "title": "Lo que la Junta Electoral exige a Intxaurrondo choca con lo que hoy dicen los códigos del periodismo",
-    "link": "https://www.infolibre.es/medios/junta-electoral-exige-intxaurrondo-choca-hoy-dicen-codigos-periodismo_1_2242826.html",
-    "summary": "Cuando las Cortes aprobaron la Ley Orgánica del Régimen Electoral General, en junio de 1985, en España se pagaba en pesetas, el servicio militar era obligatorio y solo se veía una televisión en todo el territorio. Entre 1956 y 1990, el Estado mantuvo el monopolio de las emisiones y TVE no tuvo rival",
-    "published": "Tue, 15 Dec 2026 19:27:44 +0000",
+    "title": "Los audios inéditos de Villarejo: \"Me piden que se pierdan los papeles donde se demuestra que Rajoy cobraba cada mes un sueldo\"",
+    "link": "https://www.eldiario.es/politica/audios-ineditos-villarejo-piden-pierdan-papeles-demuestra-rajoy-cobraba-mes-sueldo_1_13740101.html",
+    "summary": "Grabaciones incorporadas al sumario del caso Tándem y no escuchadas ni valoradas en el juicio del caso Kitchen detallan la guerra sucia de la policía política del PPRajoy afirma que “respeta” la sentencia contra la operación Kitchen le parezca “bien o mal”\n\n        El comisario Jos&eacute; Manuel Vi",
+    "published": "Wed, 16 Dec 2026 20:47:11 +0000",
+    "source": "elDiario",
+    "score": 1
+  },
+  {
+    "title": "Las auténticas cloacas irrumpen en la investidura de Feijóo",
+    "link": "https://www.eldiario.es/blog/sin-filtro/autenticas-cloacas-irrumpen-investidura-feijoo_132_13739918.html",
+    "summary": "Los populares brindan contra la corrupción ajena mientras arde la propia en una Navidad acompañados de la Kitchen y el ángel Marcelo mientras Vox calla ante la condena de la cúpula de Interior de Rajoy y la izquierda, descabezada, apenas compite\nLa Justicia sentencia la guerra sucia del PP para sabo",
+    "published": "Thu, 17 Dec 2026 06:48:34 +0000",
+    "source": "elDiario",
+    "score": 1
+  },
+  {
+    "title": "La ley da margen a parte de los condenados en 'Kitchen' para intentar evitar la cárcel por razones de edad",
+    "link": "https://www.infolibre.es/justicia/ley-da-margen-parte-condenados-kitchen-evitar-carcel-razones-edad_1_2242855.html",
+    "summary": "La Kitchen no fue, como alegaron los principales acusados durante el juicio, una invención periodística. Se trató, más bien, de una operación ilegal diseñada en el Ministerio del Interior durante el primer Gobierno de Mariano Rajoy para intentar torpedear con recursos del Estado una investigación ju",
+    "published": "Thu, 17 Dec 2026 05:01:27 +0000",
     "source": "InfoLibre",
     "score": 1
   },
   {
-    "title": "Asesinos, secuestradores y criminales de guerra: la red de mercenarios que va de Colombia a Sudán",
-    "link": "https://www.infolibre.es/investigacion/asesinos-secuestradores-criminales-guerra-red-mercenarios-colombia-sudan_1_2242831.html",
-    "summary": "El soldado colombiano entró en pánico. Él y tres compatriotas estaban hacinados en un contenedor militar acondicionado como cabina de control en el oeste de Sudán. Llegaron allí como mercenarios a sueldo para operar una flota de drones armados de misiles, bajo las órdenes de las Fuerzas de Apoyo Ráp",
-    "published": "Wed, 16 Dec 2026 05:01:12 +0000",
+    "title": "El PP se resiste a desvelar si planea trocear la CNMC para arrinconar a los consejeros que no controla",
+    "link": "https://www.infolibre.es/politica/pp-resiste-desvelar-si-planea-trocear-cnmc-arrinconar-consejeros-no-controla_1_2242873.html",
+    "summary": "Quien leyó el programa con el que el PP ganó las elecciones del 29N encontró en sus páginas dos referencias a la Comisión Nacional de los Mercados y la Competencia (CNMC), pero ninguna advertencia de que el partido estudiaba trocearla. El supuesto plan, del que han informado varios medios pero que e",
+    "published": "Wed, 16 Dec 2026 19:17:03 +0000",
     "source": "InfoLibre",
     "score": 1
   },
   {
-    "title": "La Guardia Civil detiene a Nacho Vidal en Valencia por una presunta agresión sexual",
-    "link": "https://es.euronews.com/2026/12/16/la-guardia-civil-detiene-a-nacho-vidal-en-valencia-por-una-presunta-agresion-sexual",
-    "summary": "El actor porno fue condenado en abril a tres años de prisión por tráfico de drogas y tiene pendiente otro juicio por un presunto delito de homicidio imprudente.",
-    "published": "Wed, 16 Dec 2026 18:16:22 +0100",
-    "source": "Euronews ES",
+    "title": "‘Talento para matar’, un viaje a través de la mente de Patricia Highsmith y el espectro de Tom Ripley",
+    "link": "https://www.infolibre.es/cultura/cine/pelicula-semana/talento-matar-viaje-traves-mente-patricia-highsmith-espectro-tom-ripley_1_2242843.html",
+    "summary": "La cultura popular nunca ha logrado liberarse de Tom Ripley. Más de 30 años después de que Patricia Highsmith escribiera la quinta y última novela de la llamada “Ripliada” —por título Ripley en peligro—, se podría decir que este personaje permanece aferrado a ella con mayor vigor que nunca. La cosa ",
+    "published": "Thu, 17 Dec 2026 05:01:28 +0000",
+    "source": "InfoLibre",
     "score": 1
   },
   {
-    "title": "Bruselas denuncia a España ante la Justicia europea por el abuso de la temporalidad laboral",
-    "link": "https://es.euronews.com/2026/12/16/bruselas-denuncia-a-espana-ante-la-justicia-europea-por-el-abuso-de-la-temporalidad-labora",
-    "summary": "Alrededor de un millón de empleados públicos tienen contratos temporales en España, muchos de ellos desde hace más de una década. Bruselas considera insuficientes las medidas para proteger sus derechos laborales",
-    "published": "Wed, 16 Dec 2026 17:16:23 +0100",
-    "source": "Euronews ES",
-    "score": 1
-  },
-  {
-    "title": "CAF refuerza su presencia en Arabia Saudí con un muevo contrato valorado en 600 millones",
-    "link": "https://www.expansion.com/empresas/2026/12/16/caf-refuerza-presencia-arabia-saudi-muevo-contrato-valorado-600-millones.html",
-    "summary": "Logra el contrato para el diseño, fabricación y suministro de una nueva flota de trenes de pasajeros de hasta 200 km/h destinados a su red North-South Line para Saudi Arabia Railways",
-    "published": "Wed, 16 Dec 2026 17:59:47 +0100",
-    "source": "Expansión",
-    "score": 1
-  },
-  {
-    "title": "El PMI de la eurozona toca mínimos de 6 meses y sugiere un crecimiento del 0,2% en el cuarto trimestre",
-    "link": "https://www.expansion.com/economia/2026/12/16/pmi-eurozona-toca-minimos-6-meses-sugiere-crecimiento-0-2-cuarto-trimestre.html",
-    "summary": "El crecimiento de la actividad del sector privado de la zona euro ha experimentado en diciembre una nueva ralentización que ha rebajado el dato preliminar del PMI compuesto de la región hasta los 51,3 puntos desde los 51,9 de noviembre, su peor lectura en seis meses, lo que sugiere una tasa de creci",
-    "published": "Wed, 16 Dec 2026 11:11:43 +0100",
+    "title": "La Seguridad Social lo confirma: si un pensionista fallece, la pensión de ese mes se paga completa y la parte proporcional de la paga extra es para los herederos",
+    "link": "https://www.expansion.com/economia/2026/12/17/seguridad-social-confirma-pensionista-fallece-pension-ese-mes-paga-completa-parte-proporcional-paga-extra-herederos.html",
+    "summary": "Cuando un pensionista fallece, aún le corresponde el último mes de su pensión y la parte proporcional de la paga extra. Ese dinero se suma a la herencia.",
+    "published": "Thu, 17 Dec 2026 12:08:49 +0100",
     "source": "Expansión Economía",
     "score": 1
   },
   {
-    "title": "Garamendi denuncia un “desfase” inversor de 20.000 millones en la red ferroviaria",
-    "link": "https://www.expansion.com/economia/2026/12/16/garamendi-denuncia-desfase-inversor-20-000-millones-red-ferroviaria.html",
-    "summary": "El sector turístico es uno de los grandes motores de impulso de la economía española gracias a la “extraordinaria capacidad” de sus empresas para competir y atraer demanda en los mercados internacionales.",
-    "published": "Wed, 16 Dec 2026 02:03:07 +0100",
+    "title": "El Gobierno vasco moviliza 1.000 millones de capital privado en el primer año de su plan de inversión empresarial",
+    "link": "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html",
+    "summary": "El Instituto Vasco de Finanzas ha desembolsado 500 millones en 33 operaciones y la estrategia Euskadi Eraldatuz 2030 alcanza ya un tercio del objetivo fijado",
+    "published": "Thu, 17 Dec 2026 07:02:14 +0100",
     "source": "Expansión Economía",
-    "score": 1
-  },
-  {
-    "title": "What the new mobility deal between the EU and India will mean for workers",
-    "link": "https://www.thelocal.es/20260207/what-the-mobility-deal-between-the-eu-and-india-will-mean-for-skilled-workers",
-    "summary": "Part of the landmark trade agreement between the EU and India that was officially signed on December 16th includes a ‘mobility framework’ that aims to make it easier for Indian students, researchers and young professionals to move to the EU.",
-    "published": "Sat, 07 Feb 2026 09:19:01 +0100",
-    "source": "The Local ES",
-    "score": 1
-  },
-  {
-    "title": "EU gives Musk's Tesla approval for assisted driving technology",
-    "link": "https://www.thelocal.es/20261215/tesla-gets-eu-approval-for-assisted-driving",
-    "summary": "EU countries on Tuesday gave the green light for Tesla to roll out its assisted driving software in its cars across the bloc, in a boost for Elon Musk's business empire.",
-    "published": "Tue, 15 Dec 2026 15:39:43 +0100",
-    "source": "The Local ES",
     "score": 1
   },
   {
@@ -400,35 +352,27 @@
     "score": 1
   },
   {
-    "title": "IE Business School y MotoGP Group firman un acuerdo para impulsar la innovación y el talento en la gestión deportiva",
-    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-ie-business-school-motogp-group-firman-acuerdo-impulsar-innovacion-talento-gestion-deportiva-20261210124857.html",
-    "summary": "IE Business School y MotoGP Group han firmado un acuerdo estratégico para impulsar proyectos de educación, innovación y desarrollo de talento en la industria del deporte y el motociclismo a nivel internacional, según ha informado la institución educativa.",
-    "published": "Thu, 10 Dec 2026 11:48:57 GMT",
-    "source": "Europa Press Educación",
-    "score": 1
-  },
-  {
-    "title": "Ezcurra (PP) propone \"dejar el concepto de remigración para los publicistas\" y centrarse en políticas concretas",
-    "link": "https://www.europapress.es/epsocial/migracion/noticia-ezcurra-pp-propone-dejar-concepto-remigracion-publicistas-centrarse-politicas-concretas-20261216105802.html",
-    "summary": "La vicesecretaria de Coordinación Sectorial del PP y designada por Alberto Núñez Feijóo para negociar el traspaso de poderes con el Gobierno saliente, Alma Ezcurra, ha propuesto \"dejar el concepto de remigración para los publicistas\" y centrarse en políticas \"en las que se está de acuerdo\" en el mar",
-    "published": "Wed, 16 Dec 2026 09:58:02 GMT",
+    "title": "El TC avisa de que la retirada de la custodia compartida a padres acusados de violencia machista no puede ser automática",
+    "link": "https://www.europapress.es/epsocial/igualdad/noticia-tc-avisa-retirada-custodia-compartida-padres-acusados-violencia-machista-no-puede-ser-automatica-20261217141436.html",
+    "summary": "El Pleno del Tribunal Constitucional (TC) ha rechazado retirar automáticamente la custodia compartida a los padres acusados de violencia de género, en una sentencia por la que resuelve un recurso de inconstitucionalidad interpuesto por más de cincuenta diputados de Vox contra diversos preceptos de l",
+    "published": "Thu, 17 Dec 2026 13:14:36 GMT",
     "source": "Europa Press Sociedad",
     "score": 1
   },
   {
-    "title": "Aagesen hace balance de más de ocho años de políticas verdes: \"De cada una de las crisis hemos salido más fuertes\"",
-    "link": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-aagesen-hace-balance-mas-ocho-anos-politicas-verdes-cada-crisis-hemos-salido-mas-fuertes-20261216140402.html",
-    "summary": "Avisa de que la desinformación es otro de los grandes riesgos actuales y reivindica el diálogo, la cooperación y la participación ciudadana",
-    "published": "Wed, 16 Dec 2026 13:04:02 GMT",
+    "title": "La Defensora del Pueblo visita Ceuta como \"muestra de su apoyo y solidaridad\" con el pueblo ceutí",
+    "link": "https://www.europapress.es/epsocial/migracion/noticia-defensora-pueblo-visita-ceuta-muestra-apoyo-solidaridad-pueblo-ceuti-20261217102205.html",
+    "summary": "La Defensora del Pueblo, Teresa Jiménez-Becerril, ha realizado su primer viaje institucional y de trabajo a Ceuta esta semana para cumplir el \"compromiso\" que adquirió con el presidente de la ciudad autónoma, Juan Jesús Vivas, y \"como muestra de su apoyo y solidaridad con el pueblo ceutí\".",
+    "published": "Thu, 17 Dec 2026 09:22:05 GMT",
     "source": "Europa Press Sociedad",
     "score": 1
   },
   {
-    "title": "Bajan un 50% los mensajes racistas en redes en noviembre, hasta 31.844, pero suben los que incitan a expulsar migrantes",
-    "link": "https://www.europapress.es/epsocial/migracion/noticia-bajan-50-mensajes-racistas-redes-noviembre-31844-suben-incitan-expulsar-migrantes-20261216111525.html",
-    "summary": "El Observatorio Español de Racismo y Xenofobia (Oberaxe), adscrito a la Secretaría de Estado de Migraciones, del Ministerio de Inclusión, Seguridad Social y Migraciones, detectó en el mes de noviembre un total de 31.844 mensajes con discurso de odio y narrativas discriminatorias en redes sociales, l",
-    "published": "Wed, 16 Dec 2026 10:15:25 GMT",
-    "source": "Europa Press Sociedad",
+    "title": "Más tecnología no siempre equivale a un mejor aprendizaje",
+    "link": "https://www.educaciontrespuntocero.com/opinion/mas-tecnologia-no-siempre-equivale-a-un-mejor-aprendizaje/",
+    "summary": "La incorporación de dispositivos digitales y herramientas de IA plantea nuevos retos educativos. Sarah Henkelmann-Hillebrand, responsable de educación en Epson Europe, reflexiona sobre cómo integrarlas con criterio pedagógico y priorizar el aprendizaje.",
+    "published": "Thu, 17 Dec 2026 11:00:00 +0000",
+    "source": "Educación 3.0",
     "score": 1
   },
   {
@@ -472,363 +416,443 @@
     "score": 1
   },
   {
-    "title": "Desconvocada la huelga de camioneros antes de Navidad pero el 15 de enero empezará un paro indefinido por la jubilación anticipada",
-    "link": "https://www.20minutos.es/nacional/desconvocada-huelga-camioneros-navidad-pero-15-enero-empezara-un-paro-indefinido-por-jubilacion-anticipada_7074215_0.html",
-    "summary": "CCOO desconvoca el paro del 23 y 24 de diciembre que había convocado en solitario y acuerda con el resto de sindicatos empezar un \"paro indefinido\" el 15 de enero para exigir avances en la fijación de coeficientes reductores para los transportistas.",
-    "published": "Wed, 16 Dec 2026 13:22:11 +0100",
+    "title": "Primera reunión hoy para el traspaso de poderes: habrá cinco interlocutores y se hablará del \"estado de gasto\" de las cuentas",
+    "link": "https://www.20minutos.es/nacional/pp-pedira-informes-ejecucion-gasto-presupuestario-primera-reunion-con-moncloa-que-tendra-lugar-este-jueves_7074271_0.html",
+    "summary": "Por el PP acudirán Marta Varela y Alma Ezcurra, y por el Gobierno en funciones, Félix Bolaños y Diego Rubio. Vox también asistirá con Montserrat Lluis como interlocutora.",
+    "published": "Wed, 16 Dec 2026 13:47:12 +0100",
     "source": "20 Minutos Nacional",
     "score": 1
   },
   {
-    "title": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
-    "link": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
-    "summary": "Vox defiende la inocencia del eurodiputado y asegura que la solicitud responde a la persecución de Sánchez al partido",
-    "published": "Wed, 16 Dec 2026 17:24:07 GMT",
+    "title": "La Policía ya requirió a la empresa que tramita los pagos de Vox documentación sobre los asesores del Parlamento Europeo",
+    "link": "https://elpais.com/espana/2026-12-17/la-policia-requirio-a-la-empresa-que-tramita-los-pagos-de-vox-informacion-sobre-los-asesores-del-parlamento-europeo.html",
+    "summary": "La Udef acudió a la sede de la consultora, con sede en la Comunidad de Madrid, “a principios de verano”",
+    "published": "Thu, 17 Dec 2026 12:57:54 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
-    "link": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
-    "summary": "El expresidente del Gobierno apoyó a su cúpula de Interior en su declaración como testigo en el juicio de la Audiencia Nacional",
-    "published": "Wed, 16 Dec 2026 12:52:40 GMT",
+    "title": "Vox carga contra “la fiscalía que Sánchez puso en Bruselas” tras la entrada de la UDEF en su sede central",
+    "link": "https://elpais.com/espana/2026-12-17/vox-carga-contra-la-fiscalia-que-sanchez-puso-en-bruselas-tras-la-entrada-de-la-udef-en-su-sede-central.html",
+    "summary": "La formación de Santiago Abascal muestra su “máxima sorpresa” y asegura que colaborará",
+    "published": "Thu, 17 Dec 2026 13:35:38 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
-    "link": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
-    "summary": "Navegue por los pasajes más relevantes de la resolución de la Audiencia Nacional y profundice en los argumentos jurídicos que sustentan la condena",
-    "published": "Wed, 16 Dec 2026 04:30:01 GMT",
+    "title": "Buxadé, el ‘ministrable’ al que la Fiscalía Europea puede dejar en la cuneta",
+    "link": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html",
+    "summary": "Su solidez intelectual y el apoyo del lobby catalán le permitieron escalar en Vox pese a no ser fundador",
+    "published": "Thu, 17 Dec 2026 04:30:01 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Los secuestradores de la AP-7, unos especialistas en ‘vuelcos’ con chalecos antibalas, pistolas y equipos de transmisión",
-    "link": "https://elpais.com/espana/catalunya/2026-12-16/los-secuestradores-de-la-ap-7-unos-especialistas-en-vuelcos-con-chalecos-antibalas-pistolas-y-equipos-de-transmision.html",
-    "summary": "Los detenidos, seis de ellos en prisión, torturaron a la víctima, que ‘perdió’ 2.000 kilos de hachís, y exigieron un pago",
-    "published": "Wed, 16 Dec 2026 11:42:18 GMT",
+    "title": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
+    "link": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
+    "summary": "El líder del PP sopesa opciones en función de si Vox se incorpora al Gobierno y entre veteranos con experiencia de gestión. Sobresalen figuras como Francisco Conde, Alberto Nadal, Íñigo de la Serna y Jaime Pérez Renovales",
+    "published": "Thu, 17 Dec 2026 04:30:01 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Kitchen, perversión de Estado",
-    "link": "https://elpais.com/opinion/2026-12-16/kitchen-perversion-de-estado.html",
-    "summary": "La condena a la cúpula de Interior de Rajoy interpela al PP justo cuando se dispone a volver al Gobierno",
-    "published": "Wed, 16 Dec 2026 04:30:01 GMT",
+    "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
+    "link": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html",
+    "summary": "El triple campeón del mundo fue condenado el 13 de abril pasado a seis meses de alejamiento por un delito leve de vejaciones",
+    "published": "Thu, 17 Dec 2026 08:49:59 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Nace el PDU, el partido de los ricos de La Moraleja para luchar contra el “abandono” del PP",
-    "link": "https://elpais.com/espana/madrid/2026-12-16/nace-el-pdu-el-partido-de-los-ricos-de-la-moraleja-para-luchar-contra-el-abandono-del-pp.html",
-    "summary": "La nueva formación busca revolucionar la política de Alcobendas en las elecciones de mayo, desafiando al Partido Popular en un granero donde consigue el 80% del voto",
-    "published": "Wed, 16 Dec 2026 04:30:01 GMT",
+    "title": "¿Cómo es nuestro día? El mayor estudio en 15 años revela a qué dedicamos nuestra vida minuto a minuto",
+    "link": "https://elpais.com/sociedad/2026-12-17/el-dia-a-dia-de-espanoles-y-espanolas-minuto-a-minuto-lo-que-revelan-los-datos-del-mayor-estudio-en-15-anos-sobre-nuestra-vida.html",
+    "summary": "La encuesta de uso del tiempo del INE permite ver las brechas de género, las diferencias de tiempo en pantalla o las costumbres de cada edad en un día normal",
+    "published": "Thu, 17 Dec 2026 04:30:01 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "La mañana de la despedida",
-    "link": "https://www.lavanguardia.com/politica/20261216/11709824/manana-despedida.html",
-    "summary": "",
-    "published": "16 Dec 2026 10:22:18 +0100",
+    "title": "La Fiscalía sopesa no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme",
+    "link": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
+    "summary": "Anticorrupción sigue este criterio cuando las penas de forma individual no superan los siete años. En el caso de Fernández Díaz, el delito más grave es el de malversación, con cuatro años de cárcel",
+    "published": "Thu, 17 Dec 2026 04:30:01 GMT",
+    "source": "El País",
+    "score": 0
+  },
+  {
+    "title": "De ‘Gürtel’ a Kitchen: Mariano Rajoy declaró tres veces por la corrupción de su Gobierno y de su partido eludiendo la imputación",
+    "link": "https://elpais.com/espana/2026-12-17/de-gurtel-a-kitchen-mariano-rajoy-declaro-tres-veces-por-la-corrupcion-de-su-gobierno-y-de-su-partido-eludiendo-la-imputacion.html",
+    "summary": "El exministro del Interior Jorge Fernández Díaz, condenado a 12 años de cárcel, nunca apuntó directamente al expresidente popular a pesar de que en la sentencia su figura sobrevuela continuamente",
+    "published": "Thu, 17 Dec 2026 04:30:01 GMT",
+    "source": "El País",
+    "score": 0
+  },
+  {
+    "title": "La abogada de Bárcenas: “Me parece injusto que Cospedal no esté en Kitchen. Tenía más implicación que Fernández Díaz”",
+    "link": "https://elpais.com/espana/2026-12-17/la-abogada-de-barcenas-que-no-este-cospedal-me-parece-injusto-tenia-mas-implicacion-que-fernandez-diaz.html",
+    "summary": "Marta Giménez explica que el extesorero está satisfecho porque se han reconocido los hechos y anuncia que no pedirá prisión para el exministro del Interior",
+    "published": "Thu, 17 Dec 2026 04:30:01 GMT",
+    "source": "El País",
+    "score": 0
+  },
+  {
+    "title": "Buxadé, la cabeza jurídica de Vox que puede ser ministro",
+    "link": "https://www.lavanguardia.com/politica/20261217/11710787/buxade-cabeza-juridica-vox-ministro.html",
+    "summary": "Abogado del Estado y número uno de su promoción, ejerce como eurodiputado del partido desde 2019 y lidera el grupo parlamentario en Europa",
+    "published": "17 Dec 2026 10:29:36 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Miles de personas y autoridades despiden al “irrepetible” Maragall",
-    "link": "https://www.lavanguardia.com/politica/20261216/11710004/miles-personas-autoridades-heterogeneas-despiden-irrepetible-pasqual-maragall.html",
-    "summary": "El presidente del Gobierno en funciones, Pedro Sánchez, visita la capilla ardiente",
-    "published": "16 Dec 2026 12:35:09 +0100",
+    "title": "El PSOE resalta que la UDEF entra en Vox el día en que Feijóo le abre la Moncloa",
+    "link": "https://www.lavanguardia.com/politica/20261217/11710818/psoe-resalta-udef-entra-vox-dia-feijoo-le-abre-puertas-moncloa.html",
+    "summary": "Los socialistas siguen cargando contra el “silencio” de Feijóo tras la sentencia de la Kitchen: “Ante la corrupción, calladito”",
+    "published": "17 Dec 2026 10:39:07 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Elogio de Pasqual Maragall",
-    "link": "https://www.lavanguardia.com/politica/20261216/11709443/elogio-pasqual-maragall.html",
-    "summary": "",
-    "published": "16 Dec 2026 06:00:00 +0100",
+    "title": "Los equipos de Feijóo y Sánchez se citan hoy con la participación de Vox para el traspaso de poder",
+    "link": "https://www.lavanguardia.com/politica/20261217/11710473/equipos-feijoo-sanchez-citan-hoy-participacion-vox-traspaso.html",
+    "summary": "Los de Santiago Abascal estarán presente en la reunión representados por Montse Lluís",
+    "published": "17 Dec 2026 09:28:36 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Maragall, un soñador despierto",
-    "link": "https://www.lavanguardia.com/opinion/20261216/11709242/maragall-sonador-despierto.html",
-    "summary": "Vio que sin federalistas aquí y allí, la España federal era prácticamente una utopía",
-    "published": "16 Dec 2026 00:30:00 +0100",
+    "title": "Un acto lleno de simbolismo y emoción pone fin al funeral de Pasqual Maragall",
+    "link": "https://www.lavanguardia.com/politica/20261217/11710748/acto-lleno-simbolismo-emocion-pone-funeral-pasqual-maragall.html",
+    "summary": "La ceremonia de despedida, laica y sobria, estuvo marcada por la música tradicional y la glosa de Josep Maria Muñoz, excolaborador del president",
+    "published": "17 Dec 2026 10:44:57 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Pasqual Maragall, de la higuera al paraíso",
-    "link": "https://www.lavanguardia.com/cultura/20261216/11709848/pasqual-maragall-higuera-paraiso.html",
-    "summary": "",
-    "published": "16 Dec 2026 10:46:10 +0100",
+    "title": "Maragall y el sucesor de Sánchez",
+    "link": "https://www.lavanguardia.com/politica/20261217/11710257/maragall-sucesion-sanchez.html",
+    "summary": "El difunto president tenía una idea de España que el PSOE no supo digerir; ¿cuál será la del nuevo secretario general de los socialistas?",
+    "published": "17 Dec 2026 06:00:00 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "¿Acabará Fernández Díaz en la cárcel?",
-    "link": "https://www.lavanguardia.com/politica/20261216/11710109/acabara-fernandez-diaz-carcel.html",
-    "summary": "La Audiencia Nacional tendrá que resolver la petición del PSOE de enviar a prisión de manera preventiva al exministro del Interior",
-    "published": "16 Dec 2026 14:13:51 +0100",
+    "title": "Sobrio y solemne, el protocolo de despedida a Pasqual Maragall recibe el elogio unánime",
+    "link": "https://www.lavanguardia.com/politica/20261217/11710421/sobrio-solemne-protocolo-despedida-pasqual-maragall-recibe-elogio-unanime.html",
+    "summary": "Han sido tres días de homenaje a quien fue alcalde de Barcelona y president de la Generalitat",
+    "published": "17 Dec 2026 00:05:00 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Rajoy, sobre la sentencia de Kitchen: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
-    "link": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html",
-    "summary": "El PP sostiene que si en 10 años de instrucción y 486 páginas de sentencia “hubiera habido la más mínima duda” sobre el expresidente del Gobierno, se habría sabido y sería “un gran escándalo en España”: “Y no es el caso”",
-    "published": "16 Dec 2026 10:54:55 +0100",
+    "title": "De la pompa política",
+    "link": "https://www.lavanguardia.com/opinion/20261217/11710247/pompa-politica.html",
+    "summary": "¿Qué necesidad hay de que los expresidents sigan moviéndose entre coches oficiales y escoltas?",
+    "published": "17 Dec 2026 00:30:00 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "El PSOE pide el ingreso inmediato en prisión de Jorge Fernández Díaz y Francisco Martínez",
-    "link": "https://www.lavanguardia.com/politica/20261216/11709816/psoe-pide-ingreso-inmediato-prision-jorge-fernandez-diaz-francisco-martinez.html",
-    "summary": "Los socialistas exigen a Feijóo explicaciones inmediatas y que pida perdón en nombre del PP por el uso de los mecanismos del Estado para tapar su corrupción",
-    "published": "16 Dec 2026 10:13:07 +0100",
+    "title": "El Consejo Europeo despide a Pedro Sánchez con un vídeo y una fotografía dedicada",
+    "link": "https://www.lavanguardia.com/politica/20261217/11710424/consejo-europeo-despide-pedro-sanchez-video-fotografia-dedicada.html",
+    "summary": "Los&nbsp;Veintisiete dicen adiós tras ocho años a uno de sus miembros más veteranos",
+    "published": "17 Dec 2026 00:03:09 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Ni perder el décimo ni a los amigos: los consejos de la Policía para evitar disgustos con la Lotería de Navidad",
-    "link": "https://www.20minutos.es/nacional/ni-perder-decimo-ni-los-amigos-los-consejos-policia-para-evitar-disgustos-con-loteria-navidad_7074373_0.html",
-    "summary": "Lo primero que los agentes recomiendan es comprar los décimos únicamente en establecimientos autorizados y comprobar que incluyen todos los elementos que acreditan su validez.",
-    "published": "Wed, 16 Dec 2026 17:01:50 +0100",
+    "title": "La DGT prevé cerca de 24 millones de desplazamientos por carretera esta Navidad, cuyo operativo empieza este viernes",
+    "link": "https://www.20minutos.es/nacional/dgt-preve-cerca-24-millones-desplazamientos-por-carretera-esta-navidad-cuyo-operativo-empieza-este-viernes_7074792_0.html",
+    "summary": "Tráfico ha establecido un dispositivo especial que contará con radares fijos y móviles de control de velocidad, cámaras y drones.",
+    "published": "Thu, 17 Dec 2026 13:52:59 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Elma Saiz exige responsabilidades políticas tras la condena a Fernández Díaz: \"Era la mano derecha del entonces presidente\"",
-    "link": "https://www.20minutos.es/nacional/elma-saiz-exige-responsabilidades-politicas-tras-condena-fernandez-diaz-era-mano-derecha-entonces-presidente_7074417_0.html",
-    "summary": "La portavoz del Gobierno en funciones reprocha a Feijóo sus \"frases vacías\" tras la sentencia del caso Kitchen y le acusa de intentar censurar al PSOE.",
-    "published": "Wed, 16 Dec 2026 18:01:56 +0100",
+    "title": "El PP expresa su \"respeto\" ante el registro en la sede de Vox y defiende la \"máxima transparencia\"",
+    "link": "https://www.20minutos.es/nacional/pp-expresa-su-respeto-ante-registro-sede-vox-defiende-maxima-transparencia_7074796_0.html",
+    "summary": "Muñoz asegura que el partido de Abascal ya ha dicho que va a \"facilitar toda la documentación\". La entrada de la UDEF se produce en plenas negociaciones para formar Gobierno y el mismo día en que tiene lugar la primera reunión en Moncloa para el traspaso de poderes, a la que Vox asistirá.",
+    "published": "Thu, 17 Dec 2026 13:48:42 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "La eólica confía en que la entrada de Vox en el Gobierno no frenará parques: \"Donde tienen competencias no hemos visto cambios\"",
-    "link": "https://www.20minutos.es/nacional/eolica-confia-que-entrada-vox-gobierno-no-frenara-parques-donde-tienen-competencias-no-hemos-visto-cambios_7074364_0.html",
-    "summary": "Tras el compromiso no atendido del Gobierno saliente, el sector eólico pide al próximo que \"active\" la eólica marina con una primera subasta \"piloto\" en Canarias, solución para evitar los vertidos por la operación de REE y rebajas fiscales para sus empresas.",
-    "published": "Wed, 16 Dec 2026 17:58:04 +0100",
+    "title": "Registro de la UDEF en la sede de Vox y última hora sobre Jorge Buxadé, en directo | Viktor Orbán carga contra la Fiscalía Europa: \"¡Mas respeto por España!\"",
+    "link": "https://www.20minutos.es/nacional/registro-udef-sede-vox-ultima-hora-sobre-jorge-buxade-directo_7074637_6.html",
+    "summary": "Última hora sobre el registro de la UDEF en la sede de Vox.",
+    "published": "Thu, 17 Dec 2026 10:32:39 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Cinco muertos y 23 hospitalizados tras consumir carne de hipopótamo infectada con ántrax en Kenia",
-    "link": "https://www.20minutos.es/internacional/cinco-muertos-23-hospitalizados-tras-consumir-carne-hipopotamo-infectada-con-antrax-kenia_7074411_0.html",
-    "summary": "Más de 1.000 personas podrían haber ingerido carne infectada en el condado de Kilifi, donde otras 156 presentan síntomas y están bajo vigilancia sanitaria.",
-    "published": "Wed, 16 Dec 2026 17:56:15 +0100",
+    "title": "Silver, el pequeño de cinco años hallado sin vida de forma \"inexplicable\", desapareció y murió el día de la boda de sus padres",
+    "link": "https://www.20minutos.es/internacional/silver-pequeno-cinco-ano-hallado-sin-vida-forma-inexplicable-desaparecio-murio-dia-boda-sus-padres_7074755_0.html",
+    "summary": "Según el diario británico The Telegraph, Silver Englefield era un niño con autismo y estaba al cuidado de unos familiares en un hotel de Reino Unido.",
+    "published": "Thu, 17 Dec 2026 12:51:44 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "El Ejército de Israel mata a tres cascos azules tras atacar una instalación de la ONU de forma \"accidental\"",
-    "link": "https://www.20minutos.es/internacional/israel-ataca-accidentalmente-una-instalacion-onu-siria-prensa-israeli-apunta-dos-cascos-azules-muertos_7074380_0.html",
-    "summary": "El Ejército israelí asegura que el proyectil de artillería impactó \"accidentalmente\" contra las instalaciones y anuncia una investigación para esclarecer lo ocurrido.",
-    "published": "Wed, 16 Dec 2026 17:02:37 +0100",
+    "title": "El PSOE carga contra Feijóo por llevar a Vox a la Moncloa \"el día que la UDEF registra su sede\": \"Ante la corrupción, calladito\"",
+    "link": "https://www.20minutos.es/nacional/psoe-carga-contra-feijoo-por-llevar-vox-moncloa-dia-que-udef-registra-su-sede-ante-corrupcion-calladito_7074707_0.html",
+    "summary": "Ferraz critica que el presidente del PP \"siga regodeándose en su silencio\" y le recuerda que esta operación tiene lugar \"dos días después de la sentencia de la Kitchen\".",
+    "published": "Thu, 17 Dec 2026 12:08:58 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Dimite un senador rumano por decir que la mujer es inferior y dudar del Holocausto",
-    "link": "https://www.20minutos.es/internacional/dimite-un-senador-rumano-por-decir-que-mujer-es-inferior-dudar-holocausto_7074416_0.html",
-    "summary": "Defiende que las mujeres no son aptas para puestos de dirección porque el liderazgo requiere lo que llama \"habilidades viriles\".",
-    "published": "Wed, 16 Dec 2026 17:43:55 +0100",
+    "title": "Reapertura del AVE entre Madrid y Andalucía: estos son los nuevos protocolos de seguridad, rutas y frecuencias de Renfe, Iryo y Ouigo",
+    "link": "https://www.20minutos.es/nacional/reapertura-ave-entre-madrid-andalucia-novedades-rutas-horarios-frecuencias-renfe-iryo-ouigo_7074703_0.html",
+    "summary": "El restablecimiento de la línea es un primer paso para recuperar la normalidad en un corredor marcado por dos graves accidentes en menos de un año.",
+    "published": "Thu, 17 Dec 2026 12:16:55 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Bárcenas no pedirá el ingreso inmediato en prisión de Fernández Díaz y su ex número dos por el caso Kitchen y la Fiscalía aún lo estudia",
-    "link": "https://www.20minutos.es/nacional/barcenas-no-pedira-ingreso-prision-fernandez-diaz-su-exnumero-dos-por-caso-kitchen-fiscalia-aun-estudia_7074383_0.html",
-    "summary": "El extesorero del PP se considera resarcido con el reconocimiento de los hechos en la sentencia, que todavía no es firme.",
-    "published": "Wed, 16 Dec 2026 17:24:14 +0100",
+    "title": "Multa récord de Bruselas a Tiktok por su diseño adictivo: \"La aplicación funciona como una tragaperras\"",
+    "link": "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
+    "summary": "La Comisión reafirma que los vídeos cortos y el scroll infinito tienen consecuencias sobre la salud mental, especialmente de los menores, e impone una multa de 1.910 millones, la más alta bajo la DSA.",
+    "published": "Thu, 17 Dec 2026 12:02:24 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Quién es Montserrat Lluis, la elegida por Vox para participar en el traspaso de poderes con el Gobierno",
-    "link": "https://www.20minutos.es/nacional/quien-es-montserrat-lluis-vox-traspaso-poderes-gobierno_7050502_0.html",
-    "summary": "La política fue elegida como número dos en las listas por Madrid, por detrás de Santiago Abascal.",
-    "published": "Wed, 16 Dec 2026 17:23:18 +0100",
+    "title": "El Papa León XIV recibirá a Juan Carlos I este sábado en audiencia privada en el Vaticano",
+    "link": "https://www.20minutos.es/nacional/papa-leon-xiv-recibira-juan-carlos-i-este-sabado-audiencia-privada-vaticano_7074691_0.html",
+    "summary": "El encuentro será el primero desde hace 12 años, cuando los entonces Reyes de España, Juan Carlos I y Sofía, se reunieron con el Papa Francisco.",
+    "published": "Thu, 17 Dec 2026 11:44:09 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado",
-    "link": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html",
-    "summary": "La Fiscalía Europea confirma que \"solicitó el levantamiento de la inmunidad del eurodiputado Jorge Buxadé para poder investigar presuntas irregularidades relacionadas con el fraude en materia de contratación pública y la malversación de fondos\"El Tribunal de Cuentas rechaza avalar la contabilidad de",
-    "published": "Wed, 16 Dec 2026 09:05:07 +0000",
+    "title": "Una jueza suspende el proceso civil para extinguir la Fundación Francisco Franco",
+    "link": "https://www.20minutos.es/nacional/una-jueza-suspende-proceso-civil-para-extinguir-fundacion-francisco-franco_7074688_0.html",
+    "summary": "La jueza acuerda la suspensión a la espera de que la Audiencia Nacional resuelva el procedimiento abierto.",
+    "published": "Thu, 17 Dec 2026 11:46:46 +0100",
+    "source": "20 Minutos",
+    "score": 0
+  },
+  {
+    "title": "La Policía belga busca a Gabriel Moreno, un español de 16 años desaparecido desde el pasado domingo en Bruselas",
+    "link": "https://www.20minutos.es/internacional/policia-belga-busca-gabriel-moreno-un-espanol-16-anos-desaparecido-desde-pasado-domingo-bruselas_7074646_0.html",
+    "summary": "El joven salió de su domicilio, situado en la localidad de Saint-Gilles, durante la noche del sábado al domingo y desde entonces no se ha vuelto a tener noticias de él.",
+    "published": "Thu, 17 Dec 2026 11:35:38 +0100",
+    "source": "20 Minutos",
+    "score": 0
+  },
+  {
+    "title": "Quién es Montserrat Lluis, la elegida por Abascal para participar en el traspaso de poderes",
+    "link": "https://www.eldiario.es/politica/montserrat-lluis-elegida-abascal-participar-traspaso-poderes_1_13742645.html",
+    "summary": "Este jueves se dará una situación inédita: una representante de Vox acudirá al encuentro en el que se va a compartir información del Gobierno saliente del PSOE para el entrante del PP pese a que la extrema derecha no ha confirmado si entrarán en una coaliciónPP y Vox ignoran la sentencia por las clo",
+    "published": "Thu, 17 Dec 2026 10:30:35 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "Rajoy afirma que \"respeta\" la sentencia contra la operación Kitchen le parezca \"bien o mal\"",
-    "link": "https://www.eldiario.es/politica/rajoy-afirma-respeta-sentencia-operacion-kitchen-le-parezca-mal_1_13740465.html",
-    "summary": "El expresidente del Gobierno sostiene que \"las responsabilidades políticas\" se \"sustanciaron hace unos cuantos años\" y no ha querido responder a si mantiene que era desconocedor de una operación 'parapolicial' orquestada por la cúpula de Interior de su GobiernoRajoy y Cospedal, presentes en la sente",
-    "published": "Wed, 16 Dec 2026 11:24:56 +0000",
+    "title": "La jueza que debe decidir si extingue la Fundación Francisco Franco suspende el procedimiento",
+    "link": "https://www.eldiario.es/sociedad/jueza-debe-decidir-si-extingue-fundacion-francisco-franco-suspende-procedimiento_1_13742984.html",
+    "summary": "El Juzgado de lo Civil explica que hasta que la Audiencia Nacional no determine si la orden de Urtasun para impulsar la extinción no es irregular, no puede continuar viendo el asuntoLa anomalía de la Fundación Franco: cinco décadas ensalzando al dictador en democracia\n        La jueza que instruye e",
+    "published": "Thu, 17 Dec 2026 09:57:37 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "El PSOE estudia pedir la imputación de Rajoy y Cospedal en el caso Villarejo",
-    "link": "https://www.eldiario.es/politica/psoe-estudia-pedir-imputacion-rajoy-cospedal-caso-villarejo_1_13741114.html",
-    "summary": "La solicitud contra los dirigentes del PP se basaría en el último atestado policial de la pieza 34 y los hechos probados de la sentencia del caso Kitchen Condena histórica por una etapa negra de financiación ilegal en el PP que Aznar comenzó y Rajoy continuó, por José Manuel Romero\n        El PSOE e",
-    "published": "Wed, 16 Dec 2026 16:32:07 +0000",
+    "title": "PP y Vox ignoran la sentencia por las cloacas y siguen con la negociación para la investidura",
+    "link": "https://www.eldiario.es/politica/pp-vox-ignoran-sentencia-cloacas-siguen-negociacion-investidura_1_13741280.html",
+    "summary": "Los populares sitúan en el pasado la condena contra el exministro Jorge Fernández Díaz y la cúpula de Interior del Gobierno de Mariano Rajoy mientras avanzan en su coordinación para el traspaso de poderes y en su posible acuerdo Feijóo defiende a Ayuso el día de la sentencia de Kitchen: “Te han dado",
+    "published": "Wed, 16 Dec 2026 20:47:10 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "Rajoy y Cospedal, presentes en la sentencia 'Kitchen' a pesar de su ausencia en el banquillo",
-    "link": "https://www.eldiario.es/politica/rajoy-cospedal-presentes-sentencia-kitchen-pesar-ausencia-banquillo_1_13738445.html",
-    "summary": "Del apodo de 'El asturiano', a \"la libretita sería mejor poderlo parar\", pasando por el mensaje de 'Luis, sé fuerte' y la contabilidad extracontable que, según el extesorero, el presidente del partido eliminó con una destructora de papel La Audiencia Nacional condena a 12 años de cárcel al exministr",
-    "published": "Tue, 15 Dec 2026 21:43:16 +0000",
+    "title": "Incógnitas y hechos en la sentencia de Kitchen: del falso cura a la verdad del inspector Morocho",
+    "link": "https://www.eldiario.es/politica/incognitas-hechos-sentencia-kitchen-falso-cura-inspector-morocho_1_13741926.html",
+    "summary": "El fallo de la Audiencia Nacional da por probada la operación parapolicial para sabotear el caso de la caja B del PP y reparte responsabilidades entre los acusados. Pero también deja sin aclarar episodios que apenas se investigaron y acontecimientos inexplicables 13 años después La Justicia sentenci",
+    "published": "Wed, 16 Dec 2026 20:47:11 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "¿Tiene que entrar ya en la cárcel el exministro Fernández Díaz? Preguntas y respuestas de la operación Kitchen",
-    "link": "https://www.eldiario.es/politica/entrar-carcel-exministro-fernandez-diaz-preguntas-respuestas-operacion-kitchen_1_13738369.html",
-    "summary": "La sentencia de la Audiencia Nacional todavía es recurrible ante la Sala de Apelaciones y después ante el Tribunal Supremo y los jueces pueden decidir que los condenados esperen en libertad que el caso quede resuelto de forma definitivaLa Audiencia Nacional condena a 12 años de cárcel al exministro ",
-    "published": "Tue, 15 Dec 2026 15:53:52 +0000",
+    "title": "Pérez Dolset niega haberse reunido con Pedro Sánchez y enmienda a la UCO:  \"La reunión de la Moncloa no existió\"",
+    "link": "https://www.eldiario.es/politica/perez-dolset-niega-haberse-reunido-pedro-sanchez-enmienda-uco-reunion-moncloa-no-existio_1_13744049.html",
+    "summary": "El empresario se dirige al juez Santiago Pedraz para explicarle también  que tampoco manejó información secreta o reservada, los audios de las saunas del suegro de Pedro Sánchez, porque ya habían sido publicados en prensa con anterioridad\n        El empresario Javier P&eacute;rez Dolset, investigado",
+    "published": "Thu, 17 Dec 2026 13:17:16 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "Condena histórica por una etapa negra de financiación ilegal en el PP que Aznar comenzó y Rajoy continuó",
-    "link": "https://www.eldiario.es/politica/condena-historica-etapa-negra-financiacion-ilegal-pp-aznar-comenzo-rajoy-continuo_129_13738617.html",
-    "summary": "\nLos hechos enjuiciados tienen su origen en la caja B que funcionó durante casi 20 años y cuyas pruebas intentó destruir la policía política\n\nLa Audiencia Nacional condena a 12 años de cárcel al exministro del Interior del PP Fernández Díaz por la operación Kitchen\n        La sentencia del caso Kitc",
-    "published": "Tue, 15 Dec 2026 21:43:16 +0000",
+    "title": "Armengol perfila la dirección del PSOE en Congreso y Senado mientras gana peso relevar a Sánchez antes de mayo",
+    "link": "https://www.eldiario.es/politica/armengol-perfila-direccion-psoe-congreso-senado-gana-peso-relevar-sanchez-mayo_1_13741788.html",
+    "summary": "En las filas socialistas señalan a Patxi López como la persona con más opciones de repetir como portavoz en el Congreso durante el período de interinidad, aunque la presidenta de la gestora aplaza la decisión final hasta la semana que viene y convoca antes a los líderes territorialesSánchez ignora l",
+    "published": "Wed, 16 Dec 2026 20:47:12 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "Una mafia policial al servicio de los intereses de Mariano Rajoy y del PP",
-    "link": "https://www.eldiario.es/politica/mafia-policial-servicio-intereses-mariano-rajoy-pp_129_13738527.html",
-    "summary": "La Justicia confirma que Fernández Díaz dirigió una trama corrupta para proteger a Rajoy de las consecuencias de la investigación del caso Bárcenas y que \"todo ese material eventualmente incriminatorio para el PP y sus dirigentes\" no apareciera en un procedimiento judicialDocumento - Consulta la sen",
-    "published": "Tue, 15 Dec 2026 21:43:17 +0000",
-    "source": "elDiario",
-    "score": 0
-  },
-  {
-    "title": "El PP deja en manos de Vox la batalla judicial que busca dar la mayoría a la derecha en el Constitucional",
-    "link": "https://www.infolibre.es/politica/pp-deja-manos-vox-batalla-judicial-busca-dar-mayoria-derecha-constitucional_1_2242833.html",
-    "summary": "El Partido Popular deja, por ahora, en manos de Vox una batalla judicial de la que podría depender el vuelco a la derecha del Tribunal Constitucional. La formación de Santiago Abascal presentó este martes un recurso contencioso-electoral ante la Junta Electoral de Melilla para que el Tribunal Suprem",
-    "published": "Tue, 15 Dec 2026 19:27:49 +0000",
+    "title": "El PP y sus medios afines esquivan las culpas a Rajoy y niegan el lawfare tras la sentencia de 'Kitchen'",
+    "link": "https://www.infolibre.es/politica/pp-medios-afines-esquivan-culpas-rajoy-niegan-lawfare-sentencia-kitchen_1_2242878.html",
+    "summary": "Que el PSOE se calle. Esa es la petición de Alberto Núñez Feijóo después de que la Audiencia Nacional condenase este martes a doce años y tres meses de cárcel a un ministro del Gobierno de Mariano Rajoy por poner los recursos del Estado al servicio de los intereses del Partido Popular. “El PSOE lo q",
+    "published": "Wed, 16 Dec 2026 19:16:57 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "El tribunal de 'Kitchen' cree \"sin fisuras\" al investigador de 'Gürtel' que denunció presiones de sus jefes",
-    "link": "https://www.infolibre.es/politica/tribunal-kitchen-cree-fisuras-investigador-gurtel-denuncio-presiones-jefes_1_2242825.html",
-    "summary": "Algunos comisarios llegaron a poner en duda su versión. E, incluso, hablaron de una suerte de \"presión\" autoimpuesta para no cometer \"errores\" en una época de gran efervescencia judicial y policial. Pero este martes la Audiencia Nacional ha respaldado sin fisuras a Manuel Morocho, antaño inspector j",
-    "published": "Tue, 15 Dec 2026 19:27:52 +0000",
+    "title": "La UDEF entra en la sede de Vox en busca de documentos sobre un caso de corrupción",
+    "link": "https://www.infolibre.es/politica/fiscalia-europea-acude-sede-vox-presunto-fraude-presupuesto-ue_1_2242889.html",
+    "summary": "La Fiscalía Europea en Madrid ha acudido este jueves a la sede de Vox, en la calle Bambú, para llevar a cabo \"medidas de investigación\" por un presunto fraude al presupuesto de la Unión Europea. Esta investigación surge tras la solicitud de retirada de la inmunidad parlamentaria del jefe de la deleg",
+    "published": "Thu, 17 Dec 2026 08:50:59 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "El tribunal concluye que ‘Kitchen’ buscaba proteger a Rajoy, pero no valora la veracidad de su declaración",
-    "link": "https://www.infolibre.es/politica/tribunal-concluye-kitchen-buscaba-proteger-rajoy-no-valora-veracidad-declaracion_1_2242836.html",
-    "summary": "La sentencia de la operación Kitchen recoge en sus cerca de 500 páginas un total de 32 menciones a Mariano Rajoy y una docena a María Dolores de Cospedal. La ponente del fallo, la magistrada Teresa Palacios, que también presidió el tribunal juzgador, incluye referencias de quien fuera presidente del",
-    "published": "Tue, 15 Dec 2026 19:27:55 +0000",
+    "title": "La Agencia Química Europea pide a Bruselas prohibir los más de 10.000 PFAS que usa la industria",
+    "link": "https://www.infolibre.es/medioambiente/agencia-quimica-europea-pide-bruselas-prohibir-10-000-pfas-industria_1_2242829.html",
+    "summary": "El principal organismo europeo de seguridad de productos químicos acaba de pedir a Bruselas que prohíba sin excepciones la producción y el uso de PFAS, los conocidos como químicos eternos. Estos elementos se encuentran en millones de productos del día a día –envoltorios de alimentos, cosméticos, pes",
+    "published": "Wed, 16 Dec 2026 19:17:05 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "La Fiscalía antifraude de la UE pide retirar la inmunidad de Jorge Buxadé para investigarlo",
-    "link": "https://www.infolibre.es/politica/fiscalia-anti-fraude-ue-pide-retirar-inmunidad-jorge-buxade-investigarlo_1_2242845.html",
-    "summary": "La Fiscalía Europea contra el Fraude (EPPO) ha pedido al Parlamento Europeo que retire la inmunidad parlamentaria del jefe de la delegación de Vox en la Eurocámara, el español Jorge Buxadé, según ha informado este miércoles la presidenta del Parlamento Europeo, Roberta Metsola, al inicio de la sesió",
-    "published": "Wed, 16 Dec 2026 09:14:09 +0000",
+    "title": "Madrid es la comunidad que menos invierte en sanidad por habitante y la que más dinero deriva a la privada",
+    "link": "https://www.infolibre.es/economia-y-sociedad/salud-y-sanidad/madrid-comunidad-invierte-sanidad-habitante-dinero-deriva-privada_1_2242815.html",
+    "summary": "El primer paso para conseguir una sanidad pública robusta es apostar por ella e invertir lo necesario en su mantenimiento y mejora. Una inversión que, además, debe garantizar que todos los ciudadanos puedan acceder a una asistencia de calidad, independientemente de dónde vivan. “No se puede permitir",
+    "published": "Thu, 17 Dec 2026 05:01:28 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "Irene de Miguel impulsa Agila, una izquierda extremeñista tras la ruptura con Podemos",
-    "link": "https://www.infolibre.es/politica/irene-miguel-impulsa-agila-izquierda-extremenista-ruptura_1_2242293.html",
-    "summary": "“Sin tutelas, radicalmente democrático y extremeñista”. Esos son los cimientos. A partir de esa base, la exlíder de Podemos en Extremadura, Irene de Miguel, quiere construir un espacio político a la izquierda del PSOE que pueda ser competitivo de cara a las próximas municipales del 23 de mayo de 202",
-    "published": "Wed, 16 Dec 2026 05:01:11 +0000",
+    "title": "Los audios de Villarejo se consideran insuficientes para incriminar a Cospedal por ‘Kitchen’",
+    "link": "https://www.infolibre.es/justicia/audios-villarejo-consideran-insuficientes-incriminar-cospedal-kitchen_1_2242882.html",
+    "summary": "Quién fue la x de la operación Kitchen seguirá siendo uno de los grandes interrogantes tras conocerse este martes la sentencia. Pese a que no fueron juzgados y solo comparecieron como testigos, el tribunal de la Audiencia Nacional que juzgó los hechos despachó las declaraciones de Mariano Rajoy y de",
+    "published": "Wed, 16 Dec 2026 19:16:59 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "Doble homenaje en el Ateneo a las víctimas de la violencia ultra durante la Transición",
-    "link": "https://www.infolibre.es/politica/doble-homenaje-ateneo-victimas-violencia-ultra-durante-transicion_1_2242498.html",
-    "summary": "La iniciativa gubernamental España en Libertad. 50 años sigue echando la vista atrás para recordar el camino recorrido desde la muerte del dictador Francisco Franco hasta la España democrática. En esta ocasión, busca rendir homenaje a aquellas víctimas que perdieron la vida a manos de la policía y l",
-    "published": "Tue, 15 Dec 2026 12:08:52 +0000",
+    "title": "La jueza que debe decidir la extinción de la Fundación Francisco Franco suspende el proceso civil",
+    "link": "https://www.infolibre.es/politica/jueza-debe-decidir-extincion-fundacion-francisco-franco-suspende-proceso-civil_1_2242895.html",
+    "summary": "Una jueza de lo civil ha suspendido el proceso judicial para decidir si se extingue la Fundación Franco, tras pedirlo esta entidad después de que la Audiencia Nacional haya suspendido cautelarmente el trámite iniciado por el Ministerio de Cultura para cerrar esta organización.Según el auto al que ha",
+    "published": "Thu, 17 Dec 2026 11:19:27 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "España es el segundo país con más Banksys falsos a la venta",
-    "link": "https://www.infolibre.es/investigacion/espana-segundo-pais-banksys-falsos-venta_130_2242805.html",
-    "summary": "En una galería de Murcia regentada por un ciudadano belga, un lienzo con la espalda de una mujer y el logo de la marca Louis Vuitton se vende por 35.000 euros. Se titula \"Kate Moss – LV\" y, según el anuncio, es un Banksy firmado: \"Esta obra no es una mera copia: es una copia firmada\".Pero Banksy nun",
-    "published": "Wed, 16 Dec 2026 05:01:11 +0000",
+    "title": "Israel mata a cuatro cascos azules tras atacar una instalación de la ONU en el sur de Siria",
+    "link": "https://www.infolibre.es/internacional/israel-mata-cuatro-cascos-azules-atacar-instalacion-onu-sur-siria_1_2242887.html",
+    "summary": "Cuatro cascos azules murieron este miércoles después de que el Ejército israelí disparase un proyectil de artillería contra una instalación de la ONU en el sur de Siria, en un suceso que califican de \"accidente\", confirmó a EFE un portavoz militar. Otros once cascos azules nepalíes resultaron herido",
+    "published": "Thu, 17 Dec 2026 07:23:23 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "El magnate mediático Vincent Bolloré se escuda en casualidades para negar la corrupción en África",
-    "link": "https://www.infolibre.es/mediapart/magnate-mediatico-vincent-bollore-escuda-casualidades-negar-corrupcion-africa_1_2242790.html",
-    "summary": "En el estrado del Tribunal Correccional de París, Gilles Alix se muestra nervioso. El lunes 14 de diciembre, el exdirector general del grupo Bolloré es acribillado a preguntas sobre las declaraciones muy comprometedoras que había realizado en 2018, durante su detención preventiva, acerca de la impli",
-    "published": "Wed, 16 Dec 2026 05:01:12 +0000",
-    "source": "InfoLibre",
-    "score": 0
-  },
-  {
-    "title": "La UE e India desafían los aranceles de Trump con un histórico pacto comercial para 2.000 millones de personas",
-    "link": "https://es.euronews.com/2026/12/16/ue-india-desafian-aranceles-trump-historico-pacto-comercial-para-2000-millones-personas",
-    "summary": "En virtud del nuevo acuerdo, India liberalizará el 96,6 % de sus importaciones procedentes de la UE para 2032, lo que permitirá a las empresas europeas ahorrar 4.000 millones de euros anuales en derechos de aduana.",
-    "published": "Wed, 16 Dec 2026 17:45:16 +0100",
+    "title": "Francia quiere vetar las redes sociales a menores de 15 desde abril",
+    "link": "https://es.euronews.com/2026/12/17/francia-quiere-vetar-las-redes-sociales-a-menores-de-15-desde-abril",
+    "summary": "El gobierno francés tiene un nuevo plan para impedir que los menores de 15 años utilicen las redes sociales. Quiere que las normas entren en vigor en primavera.",
+    "published": "Thu, 17 Dec 2026 14:47:35 +0100",
     "source": "Euronews ES",
     "score": 0
   },
   {
-    "title": "El expresidente español Mariano Rajoy evita asumir culpas tras la condena a su exministro por espionaje",
-    "link": "https://es.euronews.com/2026/12/16/expresidente-espanol-mariano-rajoy-evita-asumir-culpas-tras-condena-exministro-espionaje",
-    "summary": "Rajoy sostiene que las responsabilidades políticas de la Kitchen se sustanciaron hace años, respeta la sentencia, que aún puede recurrirse, y mantiene lo que declaró como testigo, un día después de las condenas de la Audiencia Nacional.",
-    "published": "Wed, 16 Dec 2026 17:09:54 +0100",
+    "title": "Maison Triomphe, nuevo hotel boutique de IHG en edificio histórico de París",
+    "link": "https://es.euronews.com/2026/12/17/maison-triomphe-nuevo-hotel-boutique-de-ihg-en-edificio-historico-de-paris",
+    "summary": "Maison Triomphe, Vignette Collection abrirá en el distrito 16, en un edificio de finales del siglo XIX del arquitecto Paul Sédille.",
+    "published": "Thu, 17 Dec 2026 14:45:47 +0100",
     "source": "Euronews ES",
     "score": 0
   },
   {
-    "title": "Modi llega a Bruselas para firmar un acuerdo comercial UE-India",
-    "link": "https://es.euronews.com/video/2026/12/16/modi-llega-a-bruselas-para-firmar-un-acuerdo-comercial-ue-india",
-    "summary": "El primer ministro indio Narendra Modi llega hoy a Bruselas para firmar un histórico acuerdo de libre comercio con la UE. El pacto es una “situación de beneficio mutuo” para ambas partes, afirma a 'Euronews' el diputado indio Harsh Vardhan Shringla.",
-    "published": "Wed, 16 Dec 2026 15:43:13 +0100",
+    "title": "La Policía desmantela una red internacional que ocultaba cocaína en cebollas falsas",
+    "link": "https://es.euronews.com/video/2026/12/17/la-policia-desmantela-una-red-internacional-que-ocultaba-cocaina-en-cebollas-falsas",
+    "summary": "Las autoridades españolas han desarticulado una organización criminal internacional que introducía cocaína en España oculta en cebollas artificiales muy realistas, transportadas junto a 20 toneladas de cebollas reales por el Puerto de Barcelona hasta Valencia.",
+    "published": "Thu, 17 Dec 2026 14:10:39 +0100",
     "source": "Euronews ES",
     "score": 0
   },
   {
-    "title": "La Fiscalía Europea solicita al Parlamento Europeo retirar la inmunidad a un dirigente de la derecha española",
-    "link": "https://es.euronews.com/2026/12/16/fiscalia-europea-solicita-parlamento-europeo-retirar-inmunidad-dirigente-derecha-espanola",
-    "summary": "La Fiscalía Europea ha pedido al Parlamento Europeo que levante la inmunidad al eurodiputado de Vox Jorge Buxadé para poder investigarlo, una solicitud anunciada este miércoles en Estrasburgo y que estudiará ahora la comisión de Asuntos Jurídicos.",
-    "published": "Wed, 16 Dec 2026 15:40:18 +0100",
+    "title": "Atraco a una sucursal bancaria en Lisboa: un detenido y dos sospechosos atrincherados",
+    "link": "https://es.euronews.com/2026/12/17/atraco-sucursal-bancaria-lisboa-detenido-dos-sospechosos-atrincherados",
+    "summary": "La Policía ha detenido a uno de los tres sospechosos del atraco a una sucursal de Novo Banco en el centro de Lisboa. Otros dos permanecen atrincherados en la caja fuerte del establecimiento mientras las autoridades preparan una entrada táctica.",
+    "published": "Thu, 17 Dec 2026 13:58:18 +0100",
     "source": "Euronews ES",
     "score": 0
   },
   {
-    "title": "Bruselas aplaza la decisión sobre las sanciones a Delcy Rodríguez hasta que Feijóo forme Gobierno",
-    "link": "https://es.euronews.com/2026/12/16/bruselas-aplaza-la-decision-sobre-las-sanciones-a-delcy-rodriguez-hasta-que-feijoo-forme-g",
-    "summary": "Los Veintisiete aplazan hasta el 31 de enero la decisión sobre el levantamiento de las restricciones a la presidenta interina de Venezuela.",
-    "published": "Wed, 16 Dec 2026 15:35:39 +0100",
+    "title": "Banksy reivindica en Newport su nuevo mural galés 'The Office Party'",
+    "link": "https://es.euronews.com/2026/12/17/banksy-reivindica-en-newport-su-nuevo-mural-gales-the-office-party",
+    "summary": "Un globo amarillo sonriente que choca contra torres eléctricas ha aparecido en la pared de una tienda en Newport, Gales. El misterioso mural, titulado «The Office Party», ha sido reivindicado por el esquivo artista Banksy y atrae a visitantes para ver su última obra.",
+    "published": "Thu, 17 Dec 2026 13:39:53 +0100",
     "source": "Euronews ES",
     "score": 0
   },
   {
-    "title": "Rovi nombra consejera a Soraya Sáenz de Santamaría en sustitución de Fátima Báñez",
-    "link": "https://www.expansion.com/empresas/industria/2026/12/16/rovi-nombra-consejera-soraya-saenz-santamaria-sustitucion-fatima-banez.html",
-    "summary": "",
-    "published": "Wed, 16 Dec 2026 18:34:02 +0100",
+    "title": "La UE aplaza la cumbre sobre su presupuesto y el préstamo a Ucrania por la postura de Pedro Sánchez",
+    "link": "https://es.euronews.com/video/2026/12/17/la-ue-aplaza-la-cumbre-sobre-su-presupuesto-y-el-prestamo-a-ucrania-por-la-postura-de-pedr",
+    "summary": "Los líderes europeos debían reunirse hoy en Bruselas para debatir algunos de los problemas más urgentes del bloque, incluido el próximo presupuesto plurianual de la UE. Pero la cumbre se ha pospuesto hasta finales de enero.",
+    "published": "Thu, 17 Dec 2026 13:02:42 +0100",
+    "source": "Euronews ES",
+    "score": 0
+  },
+  {
+    "title": "Bankinter da un potencial del 30% a la Bolsa americana y del 18% a España",
+    "link": "https://www.expansion.com/inversion/2026/12/17/bankinter-da-potencial-30-bolsa-americana-18-espana.html",
+    "summary": "El departamento de análisis del banco destaca tres razones para ser optimistas con las bolsas en 2027. Las atractivas valoraciones tras las caídas de los últimos meses, el crecimiento de los beneficios y riesgos a la baja pueden jugar a favor de los índices.",
+    "published": "Thu, 17 Dec 2026 14:48:01 +0100",
     "source": "Expansión",
     "score": 0
   },
   {
-    "title": "Bruselas lleva a España al TJUE por no aplicar el control fiscal a las plataformas digitales",
-    "link": "https://www.expansion.com/fiscal/2026/12/16/bruselas-lleva-espana-tjue-aplicar-control-fiscal-plataformas-digitales.html",
-    "summary": "La Comisión Europea toma la decisión por no transponer plenamente la DAC7 y pide sanciones económicas. Bruselas toma esta decisión casi cuatro años después de vencer el plazo límite fijado por la Unión Europea.",
-    "published": "Wed, 16 Dec 2026 18:13:22 +0100",
+    "title": "Jainaga triunfa en su opa sobre Azkoyen pese a la resistencia de Navarra",
+    "link": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/17/jainaga-triunfa-opa-sobre-azkoyen-pese-resistencia-navarra.html",
+    "summary": "",
+    "published": "Thu, 17 Dec 2026 13:07:57 +0100",
     "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "Creciente desequilibrio de Europa con China",
+    "link": "https://www.expansion.com/opinion/2026/12/17/creciente-desequilibrio-europa-china.html",
+    "summary": "Las medidas de Bruselas no están funcionando para frenar el aluvión de productos chinos",
+    "published": "Thu, 17 Dec 2026 12:59:09 +0100",
+    "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "Interinos, otro fiasco de la gestión de Sánchez",
+    "link": "https://www.expansion.com/opinion/2026/12/17/interinos-fiasco-gestion-sanchez.html",
+    "summary": "",
+    "published": "Thu, 17 Dec 2026 12:42:26 +0100",
+    "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "Las novedades regulatorias que afrontará el sector cripto en 2027",
+    "link": "https://www.expansion.com/mercados/criptomonedas/2026/12/17/novedades-regulatorias-afrontara-sector-cripto-2027.html",
+    "summary": "A dos semanas para el cierre del año, los focos se desplazan cada vez más al próximo ejercicio. Los expertos consultados avanzan, por un lado, las novedades en materia regulatoria que afectarán a los activos digitales en 2027, y por otro, las reformas que aún quedan pendientes.",
+    "published": "Thu, 17 Dec 2026 12:31:41 +0100",
+    "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "Intereses de demora en entornos de actuación defectuosa de la Administración",
+    "link": "https://www.expansion.com/opinion/2026/12/17/intereses-demora-entornos-actuacion-defectuosa-administracion.html",
+    "summary": "El devengo de intereses de demora a favor de la Administración tributaria no se rige por un criterio objetivo ajeno a la culpa del deudor.",
+    "published": "Thu, 17 Dec 2026 12:22:47 +0100",
+    "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "El déficit comercial de la UE con China bate récords: 367.000 millones hasta octubre",
+    "link": "https://www.expansion.com/economia/2026/12/17/deficit-comercial-ue-china-bate-records-367-000-millones-octubre.html",
+    "summary": "Pese a los esfuerzos del bloque comunitario para frenar al gigante asiático, los desequilibrios se hacen cada vez más abultados. El déficit europeo con China aumentó casi un 16% entre enero y octubre, con caída de las exportaciones al gigante asiático.",
+    "published": "Thu, 17 Dec 2026 01:18:32 +0100",
+    "source": "Expansión Economía",
+    "score": 0
+  },
+  {
+    "title": "El G20 no logra desbloquear el relevo al frente de la ONU",
+    "link": "https://www.expansion.com/economia/2026/12/16/g20-logra-desbloquear-relevo-frente-onu.html",
+    "summary": "Las negociaciones entre los líderes internacionales durante la cumbre del G20 de Miami no han logrado desbloquear el relevo de António Guterres al frente de Naciones Unidas a apenas dos semanas de que expire su mandato.",
+    "published": "Wed, 16 Dec 2026 21:20:53 +0100",
+    "source": "Expansión Economía",
     "score": 0
   },
   {
@@ -836,127 +860,7 @@
     "link": "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
     "summary": "Ezcurra, Varela y Lluis comenzarán mañana las conversaciones con Félix Bolaños y Diego Rubio, aunque el PP incorporará a sus líderes económicos a medida que avance la negociación.",
     "published": "Wed, 16 Dec 2026 18:09:01 +0100",
-    "source": "Expansión",
-    "score": 0
-  },
-  {
-    "title": "Telefónica España integra Tech con el negocio de B2B",
-    "link": "https://www.expansion.com/empresas/2026/12/16/telefonica-espana-integra-tech-negocio-b2b.html",
-    "summary": "Telefónica España ha cerrado finalmente la integración de la filial Telefónica Tech, que ofrece servicios de IT para empresas (cloud, ciberseguridad, IA, Big Data e IoT) en el área de B2B de España.",
-    "published": "Wed, 16 Dec 2026 17:59:08 +0100",
-    "source": "Expansión",
-    "score": 0
-  },
-  {
-    "title": "Altria y Japan Tobacco ofrecen 34.000 millones por Imperial Brands",
-    "link": "https://www.expansion.com/empresas/2026/12/16/altria-japan-tobacco-ofrecen-34-000-millones-imperial-brands.html",
-    "summary": "Altria y Japan Tobacco han presentado una tercera oferta de compra por la tabaquera británica Imperial Brands, que valora la compañía en 28.500 millones de libras (34.050 millones de euros), sin incluir deuda.",
-    "published": "Wed, 16 Dec 2026 17:56:17 +0100",
-    "source": "Expansión",
-    "score": 0
-  },
-  {
-    "title": "Santander y los sindicatos concluyen sin avances otra reunión del ERE en Tecnología",
-    "link": "https://www.expansion.com/empresas/banca/2026/12/16/santander-sindicatos-concluyen-avances-reunion-ere-tecnologia.html",
-    "summary": "El banco ha planteado un recorte de 1.952 empleados en su filial Santander Digital Services, el 30% de la plantilla que esta sociedad tiene en España.",
-    "published": "Wed, 16 Dec 2026 17:56:12 +0100",
-    "source": "Expansión",
-    "score": 0
-  },
-  {
-    "title": "EM&amp;E aterriza en Eslovenia y busca expandir su negocio de torretas y sistemas antidrón en Europa Central",
-    "link": "https://www.expansion.com/empresas/2026/12/16/em-e-aterriza-eslovenia-busca-expandir-negocio-torretas-sistemas-antidron-europa-central.html",
-    "summary": "",
-    "published": "Wed, 16 Dec 2026 17:36:59 +0100",
-    "source": "Expansión",
-    "score": 0
-  },
-  {
-    "title": "La UE culmina con India “la madre de todos los acuerdos comerciales”",
-    "link": "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
-    "summary": "Casi un año después de finalizar las negociaciones, los líderes comunitarios e indios ratifican en Bruselas su acercamiento con un guiño a Trump.",
-    "published": "Wed, 16 Dec 2026 16:32:21 +0100",
     "source": "Expansión Economía",
-    "score": 0
-  },
-  {
-    "title": "Trump y Xi pactan cooperar en chips y explorar salvaguardas a la IA",
-    "link": "https://www.expansion.com/economia/2026/12/16/trump-xi-pactan-cooperar-chips-explorar-salvaguardas-ia.html",
-    "summary": "Los presidentes de EEUU y China ponen el broche a la cumbre del G20 con una cena bilateral que no termina de desatascar la prórroga de la tregua comercial entre las dos grandes potencias.",
-    "published": "Wed, 16 Dec 2026 16:16:46 +0100",
-    "source": "Expansión Economía",
-    "score": 0
-  },
-  {
-    "title": "Inversión ferroviaria y seguridad en el AVE",
-    "link": "https://www.expansion.com/opinion/2026/12/16/inversion-ferroviaria-seguridad-ave.html",
-    "summary": "",
-    "published": "Wed, 16 Dec 2026 12:06:34 +0100",
-    "source": "Expansión Economía",
-    "score": 0
-  },
-  {
-    "title": "Playtomic y Hexagon lanzan el Playtomic Team, liderado por Sito Pons y Paquito Navarro",
-    "link": "https://www.expansion.com/sociedad/2026/12/16/playtomic-hexagon-lanzan-playtomic-team-liderado-sito-pons-paquito-navarro.html",
-    "summary": "El nuevo conjunto toma el relevo del equipo de los aficionados para competir en el circuito internacional Hexagon World Series, que arrancará en enero de 2027 en Madrid.",
-    "published": "Wed, 16 Dec 2026 10:33:07 +0100",
-    "source": "Expansión Economía",
-    "score": 0
-  },
-  {
-    "title": "Trump: “No aposté por el caballo equivocado con Huang. No quería otro Lehman Brothers”",
-    "link": "https://www.expansion.com/economia/2026/12/16/trump-aposte-caballo-equivocado-huang-queria-lehman-brothers.html",
-    "summary": "El presidente de Estados Unidos se abre a pactar salvaguardas para la IA con China, vaticina un cambio de régimen en Cuba en los próximos dos años y carga contra Zelenski por no convocar elecciones.",
-    "published": "Wed, 16 Dec 2026 01:29:29 +0100",
-    "source": "Expansión Economía",
-    "score": 0
-  },
-  {
-    "title": "Are Spaniards swapping tapas for snacks?",
-    "link": "https://www.thelocal.es/20261216/are-spaniards-swapping-tapas-for-snacking",
-    "summary": "New data reveals that Spaniards are having more ready-made meals and snacks than ever, but does that mean they've given up on the traditional Spanish way of eating?",
-    "published": "Wed, 16 Dec 2026 15:00:50 +0100",
-    "source": "The Local ES",
-    "score": 0
-  },
-  {
-    "title": "El Gordo: What you need to know about Spain's Christmas lottery",
-    "link": "https://www.thelocal.es/20191218/el-gordo-everything-you-need-to-know-about-spains-christmas-lottery-2",
-    "summary": "Every Christmas, Spaniards go lottery mad, queuing for hours to buy tickets for the famous \"El Gordo\" - The Fat One - and this year is no exception.",
-    "published": "Wed, 18 Dec 2019 08:40:09 +0100",
-    "source": "The Local ES",
-    "score": 0
-  },
-  {
-    "title": "Driving in Spain: What happened to EU's new law on licences for over 65s?",
-    "link": "https://www.thelocal.es/20261216/driving-in-spain-what-happened-to-eus-new-law-on-licences-for-over-65s",
-    "summary": "New EU driving licence rules will eventually bring changes for drivers in Spain aged 65 and over - here's the latest on that new law, and when it will be adopted in Spain.",
-    "published": "Wed, 16 Dec 2026 12:47:31 +0100",
-    "source": "The Local ES",
-    "score": 0
-  },
-  {
-    "title": "Spain's ex-interior minister jailed for 12 years over spying operation",
-    "link": "https://www.thelocal.es/20261216/spains-ex-interior-minister-jailed-for-12-years-over-spying-operation",
-    "summary": "A court in Spain sentenced a former Popular Party (PP) interior minister to 12 years and three months in prison on Tuesday for his role in an illegal police operation linked to a graft scandal.",
-    "published": "Wed, 16 Dec 2026 09:20:08 +0100",
-    "source": "The Local ES",
-    "score": 0
-  },
-  {
-    "title": "Today in Spain: A roundup of the latest news on Wednesday",
-    "link": "https://www.thelocal.es/20261216/today-in-spain-a-roundup-of-the-latest-news-on-wednesday-113",
-    "summary": "Spain aims to reverse EU plan to reduce bottom trawling in the Med, extreme ‘win a car’ competition ends after 52 hours and other news from Spain on Wednesday December 16th.",
-    "published": "Wed, 16 Dec 2026 09:00:36 +0100",
-    "source": "The Local ES",
-    "score": 0
-  },
-  {
-    "title": "Cyberattack in Spain hits 500,000 bank cards: How to check your money is safe",
-    "link": "https://www.thelocal.es/20261215/what-to-know-about-the-cyberattack-affecting-500000-bank-cards-in-spain",
-    "summary": "Half a million bank cards in Spain could be at risk following a cyberattack on payment platform Redsys. Here’s what happened and how to check if your account is safe.",
-    "published": "Tue, 15 Dec 2026 15:50:37 +0100",
-    "source": "The Local ES",
     "score": 0
   },
   {
@@ -984,43 +888,67 @@
     "score": 0
   },
   {
-    "title": "España integra bien al alumnado de origen inmigrante pero cuenta con pocos de alto rendimiento, según un estudio",
-    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-espana-integra-bien-alumnado-origen-inmigrante-cuenta-pocos-alto-rendimiento-estudio-20261209114125.html",
-    "summary": "El sistema educativo español integra con eficacia al alumnado de origen inmigrante, pero encuentra una barrera a la hora de impulsar la excelencia, tanto entre este alumnado como entre el nativo.",
-    "published": "Wed, 09 Dec 2026 10:41:25 GMT",
+    "title": "El CEU premia al pueblo de Ceuta por su respuesta a la crisis migratoria",
+    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-ceu-premia-pueblo-ceuta-respuesta-crisis-migratoria-20261217125252.html",
+    "summary": "La Fundación Universitaria San Pablo CEU ha concedido el Premio CEU Ángel Herrera, en la categoría de Ética y Valores, al pueblo de Ceuta, en reconocimiento a la solidaridad, la responsabilidad y el espíritu de comunidad demostrados por sus ciudadanos durante la crisis migratoria vivida el pasado me",
+    "published": "Thu, 17 Dec 2026 11:52:52 GMT",
     "source": "Europa Press Educación",
     "score": 0
   },
   {
-    "title": "Un 83,2% de mujeres hacen tarea de hogar y familia frente al 70% de hombres, con 1,15 horas diarias más de ellas",
-    "link": "https://www.europapress.es/epsocial/igualdad/noticia-832-mujeres-hacen-tarea-hogar-familia-frente-70-hombres-ellas-le-dedican-115-horas-diarias-mas-20261216142912.html",
-    "summary": "Ellas cocinan, limpian la casa y lavan ropa mucho más que ellos, aunque el total de tiempo destinado a estas labores se ha reducido en 15 años",
-    "published": "Wed, 16 Dec 2026 13:29:12 GMT",
+    "title": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+    "link": "https://www.europapress.es/sociedad/noticia-bruselas-multa-1910-millones-tiktok-dano-diseno-adictivo-menores-adultos-vulnerables-20261217120257.html",
+    "summary": "La Comisión equipara su diseño al de una \"tragaperras\" y TikTok tacha de inaceptable la sanción, que apelará en los tribunales",
+    "published": "Thu, 17 Dec 2026 11:02:57 GMT",
     "source": "Europa Press Sociedad",
     "score": 0
   },
   {
-    "title": "Rescatan tres embarcaciones con 322 inmigrantes en aguas próximas a Canarias en las últimas horas",
-    "link": "https://www.europapress.es/islas-canarias/noticia-rescatan-tres-embarcaciones-322-inmigrantes-aguas-proximas-canarias-ultimas-horas-20261216093244.html",
-    "summary": "Salvamento Marítimo ha rescatado tres embarcaciones con unos 322 inmigrantes en aguas próximas a Canarias entre la noche de este martes y la madrugada de este miércoles, según ha informado el ente institucional.",
-    "published": "Wed, 16 Dec 2026 08:32:44 GMT",
+    "title": "TikTok acusa a Bruselas de \"ignorar\" sus soluciones y apelará la multa de 1.910 millones impuesta por su diseño adictivo",
+    "link": "https://www.europapress.es/sociedad/noticia-tiktok-acusa-bruselas-ignorar-soluciones-apelara-multa-1910-millones-impuesta-diseno-adictivo-20261217125643.html",
+    "summary": "TikTok ha acusado este jueves a la Comisión Europea de \"ignorar\" sus propuestas de cambio para corregir las irregularidades detectadas por Bruselas en el diseño adictivo de su plataforma, por lo que ha anunciado medidas legales para recurrir la multa de 1.910 millones de euros que le ha sido impuest",
+    "published": "Thu, 17 Dec 2026 11:56:43 GMT",
     "source": "Europa Press Sociedad",
     "score": 0
   },
   {
-    "title": "La Eurocámara pide a los Veintisiete que reclamen ante la ONU un acceso universal al aborto",
-    "link": "https://www.europapress.es/sociedad/noticia-eurocamara-pide-veintisiete-reclamen-onu-acceso-universal-aborto-20261216160350.html",
-    "summary": "El Parlamento Europeo ha pedido este miércoles a los Veintisiete que reclamen ante Naciones Unidas que se garantice el acceso al aborto en todo el mundo, al tiempo que ha instado a los Estados miembro a mantener una posición común y asumir un papel de liderazgo internacional en la defensa de los der",
-    "published": "Wed, 16 Dec 2026 15:03:50 GMT",
+    "title": "El Papa recibirá a Juan Carlos I este sábado en audiencia privada en el Vaticano",
+    "link": "https://www.europapress.es/sociedad/noticia-papa-recibira-juan-carlos-sabado-audiencia-privada-vaticano-20261217112855.html",
+    "summary": "El Papa León VIV recibirá al Rey Emérito Juan Carlos I este sábado 19 de diciembre en audiencia privada en el Vaticano, según han informado a Europa Press fuentes de Casa Real, que señala que estaba informada de la visita, y ha adelantado The Objetive.",
+    "published": "Thu, 17 Dec 2026 10:28:55 GMT",
     "source": "Europa Press Sociedad",
     "score": 0
   },
   {
-    "title": "El Padre Ángel, en el día de la soledad no deseada: \"La soledad es una lacra pero tiene remedio\"",
-    "link": "https://www.europapress.es/epsocial/cooperacion-desarrollo/noticia-padre-angel-dia-soledad-no-deseada-soledad-lacra-tiene-remedio-20261216155711.html",
-    "summary": "El Padre Ángel ha hecho un llamamiento, en el día de la soledad no deseada, que se celebra este miércoles 16 de diciembre, contra esta \"lacra\" aunque ha defendido que \"tiene remedio\". Así se ha manifestado en el acto celebrado por la Fundación del Padre Ángel en esta jornada, que ha reunido a difere",
-    "published": "Wed, 16 Dec 2026 14:57:11 GMT",
+    "title": "Detenido el exciclista Óscar Freire por presunta agresión a su mujer y a un hombre",
+    "link": "https://www.europapress.es/cantabria/noticia-detenido-exciclista-cantabro-oscar-freire-presunta-agresion-exmujer-hombre-estaba-ella-20261217101828.html",
+    "summary": "La Guardia Civil detuvo el miércoles por la noche en Santillana del Mar al exciclista cántabro Óscar Freire por presunta agresión a su mujer y a un hombre que la acompañaba, que han sido atendidos en el Hospital Sierrallana de Torrelavega. El varón permanece ingresado tras haber sido operado por un ",
+    "published": "Thu, 17 Dec 2026 09:18:28 GMT",
     "source": "Europa Press Sociedad",
+    "score": 0
+  },
+  {
+    "title": "Control financiero en la pareja: El 47% de mujeres en España se siente atrapada por motivos económicos",
+    "link": "https://www.europapress.es/epsocial/igualdad/noticia-control-financiero-pareja-47-mujeres-espana-siente-atrapada-motivos-economicos-20261217122056.html",
+    "summary": "MADRID, 17 Dic. (EUROPA PRESS) -     El 47% de las mujeres españolas se ha sentido atrapada en una relación de pareja por motivos económicos, según el primer estudio del Observatorio ORBA.",
+    "published": "Thu, 17 Dec 2026 11:20:56 GMT",
+    "source": "Europa Press Sociedad",
+    "score": 0
+  },
+  {
+    "title": "Parlamento Europeo y Fad Juventud animan a los padres a hablar con sus hijos de los riesgos del móvil: el 51% no lo hace",
+    "link": "https://www.europapress.es/epsocial/infancia/noticia-parlamento-europeo-fad-juventud-animan-padres-hablar-hijos-riesgos-movil-51-no-hace-20261217125702.html",
+    "summary": "El Parlamento Europeo y Fad Juventud han lanzado una campaña bajo el lema 'El Debate sobre el Estado de la Conexión' con la que invitan a los padres y madres a que estas Navidades tengan una \"conversación\" con sus hijos antes de regalarles un móvil.",
+    "published": "Thu, 17 Dec 2026 11:57:02 GMT",
+    "source": "Europa Press Sociedad",
+    "score": 0
+  },
+  {
+    "title": "5 regalos tecnológicos para dar rienda suelta a la creatividad",
+    "link": "https://www.educaciontrespuntocero.com/tecnologia/regalos-tecnologicos-para-creativos/",
+    "summary": "Tabletas gráficas, lápices digitales o impresoras fotográficas son algunos de los dispositivos que permiten desarrollar la creatividad y transformar ideas en ilustraciones, diseños y creaciones originales.",
+    "published": "Thu, 17 Dec 2026 12:00:00 +0000",
+    "source": "Educación 3.0",
     "score": 0
   },
   {
@@ -1040,42 +968,18 @@
     "score": 0
   },
   {
-    "title": "Cómo gestionar una crisis reputacional en un centro escolar: guía para equipos directivos",
-    "link": "https://www.educaciontrespuntocero.com/directores/gestionar-una-crisis-reputacional/",
-    "summary": "Actuar con rapidez, pero sin tomar decisiones precipitadas, es clave para afrontar todo tipo de crisis. Para ello, es necesario tener configurados los protocolos de actuación adecuados.",
-    "published": "Sun, 13 Dec 2026 08:00:00 +0000",
-    "source": "Educación 3.0",
-    "score": 0
-  },
-  {
-    "title": "5 vídeos de villancicos con letra para cantar en Navidad",
-    "link": "https://www.educaciontrespuntocero.com/recursos/villancicos-con-letra/",
-    "summary": "‘Noche de paz’, ‘Campana sobre campana’ o ‘Feliz Navidad’ son algunos de los clásicos imprescindibles para animar las fiestas escolares o las reuniones familiares.",
-    "published": "Sat, 12 Dec 2026 11:00:00 +0000",
-    "source": "Educación 3.0",
-    "score": 0
-  },
-  {
-    "title": "La española María Jesús Lamas, elegida para dirigir la Agencia Europea del Medicamento",
-    "link": "https://elpais.com/sociedad/2026-12-16/la-espanola-maria-jesus-lamas-sera-la-nueva-directiva-ejecutiva-de-la-agencia-europea-del-medicamento.html",
-    "summary": "La actual responsable de la AEMPS se convierte así en una de las figuras del país con más peso en las instituciones de la UE y mayor influencia en la regulación sanitaria internacional",
-    "published": "Wed, 16 Dec 2026 12:35:11 GMT",
+    "title": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida, pero no de forma automática",
+    "link": "https://elpais.com/sociedad/2026-12-17/el-constitucional-avala-que-los-padres-acusados-de-violencia-machista-pierdan-la-custodia-compartida.html",
+    "summary": "El pleno del tribunal avala la exclusión como regla general, pero considera que es el juez, atendiendo al interés superior del menor, el que debe decidir en cada caso concreto",
+    "published": "Thu, 17 Dec 2026 10:12:25 GMT",
     "source": "El País Sociedad",
     "score": 0
   },
   {
-    "title": "Las mujeres dedican casi hora y media diaria más que los hombres al cuidado del hogar y la familia",
-    "link": "https://elpais.com/sociedad/2026-12-16/las-mujeres-dedican-una-hora-y-cuarto-diaria-mas-que-los-hombres-al-cuidado-del-hogar-y-la-familia.html",
-    "summary": "Las pantallas suponen el 24% del ocio, un porcentaje que se eleva al 41% en el grupo de 10 a 19 años, según una encuesta del INE que no se publicaba desde hace tres lustros",
-    "published": "Wed, 16 Dec 2026 17:18:06 GMT",
-    "source": "El País Sociedad",
-    "score": 0
-  },
-  {
-    "title": "Las víctimas del brote de listeriosis de la cárnica Magrudis en Sevilla, el mayor de Europa, pactan indemnizaciones por cinco millones",
-    "link": "https://elpais.com/sociedad/2026-12-16/las-victimas-del-mayor-brote-de-listeriosis-de-europa-cierran-un-acuerdo-de-cinco-millones-en-indemnizaciones.html",
-    "summary": "Los gemelos que nacieron con discapacidad tras haberse intoxicado su madre en 2019 recibirán 2,5 millones y el resto se repartirá entre otras 257 víctimas",
-    "published": "Wed, 16 Dec 2026 10:24:43 GMT",
+    "title": "Nagore, la mujer que aguantó 53 horas con la mano pegada a un Fiat 500: “Lo hice por aventura, no por pobreza”",
+    "link": "https://elpais.com/sociedad/2026-12-17/nagore-la-mujer-que-aguanto-53-horas-con-la-mano-pegada-a-un-fiat-500-lo-hice-por-aventura-no-por-pobreza.html",
+    "summary": "La ganadora del polémico concurso organizado por el centro comercial The Style Outlets de A Coruña padece lupus y su médico la revisó tras esta prueba extrema en la que no pudo sentarse ni ir al baño",
+    "published": "Thu, 17 Dec 2026 04:30:01 GMT",
     "source": "El País Sociedad",
     "score": 0
   },
@@ -1104,50 +1008,34 @@
     "score": 0
   },
   {
-    "title": "La paradoja de la alimentación: comemos peor, pero muere menos gente por una mala dieta",
-    "link": "https://elpais.com/salud-y-bienestar/2026-12-16/la-paradoja-de-la-alimentacion-comemos-peor-pero-muere-menos-gente-por-una-mala-dieta.html",
-    "summary": "Un estudio asocia casi el 15% de las muertes en todo el mundo a la mala alimentación, que está empeorando en muchos países, incluida España",
-    "published": "Tue, 15 Dec 2026 23:30:00 GMT",
+    "title": "La víctima que denunció la pasividad de Omella ante un sacerdote abusador: “Quiero que el cardenal me pida perdón por escrito”",
+    "link": "https://elpais.com/sociedad/2026-12-17/la-victima-que-denuncio-la-pasividad-de-omella-ante-un-sacerdote-abusador-quiero-que-el-cardenal-me-pida-perdon-por-escrito.html",
+    "summary": "J. P. lamenta que no se tomaran medidas contra el cura, que acabó detenido por pederastia: “Si se hubiera tomado en serio mi testimonio, quizás no estaríamos lamentando dos víctimas más”",
+    "published": "Thu, 17 Dec 2026 04:30:01 GMT",
     "source": "El País Sociedad",
     "score": 0
   },
   {
-    "title": "Las brechas de datos en las empresas se triplican en un año: “Los ciberataques constantes ya son la normalidad”",
-    "link": "https://elpais.com/tecnologia/2026-12-16/las-brechas-de-datos-en-las-empresas-se-triplican-en-un-ano-los-ciberataques-constantes-ya-son-la-normalidad.html",
-    "summary": "Dos incidentes sacuden los sistemas de pago en España, ¿por qué se dispara la ciberdelincuencia en los pagos digitales? ¿Están en peligro nuestros pagos con tarjeta?",
-    "published": "Wed, 16 Dec 2026 04:30:01 GMT",
+    "title": "Ghazi Zaatari, experto en tabaquismo: “Se está intentando normalizar de nuevo el consumo y asociarlo con una imagen de glamour”",
+    "link": "https://elpais.com/salud-y-bienestar/2026-12-17/ghazi-zaatari-experto-en-tabaquismo-se-esta-intentando-normalizar-de-nuevo-el-consumo-y-asociarlo-con-una-imagen-de-glamour.html",
+    "summary": "El director del grupo asesor de la OMS sobre la regulación de productos del tabaco alerta de las artimañas de la industria para captar nuevos consumidores, sobre todo entre niños y adolescentes",
+    "published": "Thu, 17 Dec 2026 04:30:01 GMT",
     "source": "El País Sociedad",
     "score": 0
   },
   {
-    "title": "La española María Jesús Lamas se juega este miércoles ser elegida como directora de la Agencia Europea del Medicamento",
-    "link": "https://elpais.com/sociedad/2026-12-16/la-espanola-maria-jesus-lamas-se-juega-este-miercoles-ser-elegida-como-directora-de-la-agencia-europea-del-medicamento.html",
-    "summary": "La actual responsable de la AEMPS y el alemán Thomas Müller se disputan el cargo en un momento crucial para el sector por las presiones del Gobierno de Trump y el auge de China",
-    "published": "Wed, 16 Dec 2026 04:30:01 GMT",
+    "title": "Por qué queremos crear embriones humanos de 30 días en el laboratorio",
+    "link": "https://elpais.com/ciencia/2026-12-17/por-que-queremos-crear-embriones-humanos-de-30-dias-en-el-laboratorio.html",
+    "summary": "El autor valora la extensión de los límites legales para investigar cuestiones fundamentales de la fertilidad",
+    "published": "Thu, 17 Dec 2026 04:30:01 GMT",
     "source": "El País Sociedad",
     "score": 0
   },
   {
-    "title": "La primera reunión en Moncloa para el traspaso será mañana: el PP pedirá informes para preparar los Presupuestos y asistirá Vox",
-    "link": "https://www.20minutos.es/nacional/pp-pedira-informes-ejecucion-gasto-presupuestario-primera-reunion-con-moncloa-que-tendra-lugar-este-jueves_7074271_0.html",
-    "summary": "Por el PP acudirán Marta Varela y Alma Ezcurra, y por el Gobierno en funciones, Félix Bolaños y Diego Rubio. Vox también asistirá con Montserrat Lluis como interlocutora.",
-    "published": "Wed, 16 Dec 2026 13:47:12 +0100",
-    "source": "20 Minutos Nacional",
-    "score": 0
-  },
-  {
-    "title": "Bruselas denuncia a España ante la Justicia europea por discriminar a los interinos y por el abuso al encadenar contratos temporales",
-    "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-denuncia-espana-ante-justicia-europea-por-discriminar-los-empleados-publicos-por-abuso-con-los-interinos_7074235_0.html",
-    "summary": "Las autoridades comunitarias consideran que la protección de estos trabajadores es insuficiente frente al uso abusivo de sucesivos contratos de duración determinada.",
-    "published": "Wed, 16 Dec 2026 13:13:55 +0100",
-    "source": "20 Minutos Nacional",
-    "score": 0
-  },
-  {
-    "title": "El PSOE solicitará la entrada inmediata en prisión de Fernández Díaz y su ex número dos, condenados por el caso Kitchen",
-    "link": "https://www.20minutos.es/nacional/psoe-solicitara-entrada-inmediata-prision-fernandez-diaz-su-ex-numero-dos-condenados-por-caso-kitchen_7074117_0.html",
-    "summary": "Acusa a Feijóo de \"quedarse mudo\" y le pide \"explicaciones inmediatas\" y que pida \"perdón\" por el uso que se hizo del Ministerio del Interior \"para proteger a un partido político\".",
-    "published": "Wed, 16 Dec 2026 10:46:54 +0100",
+    "title": "Génova desvincula a Rajoy de la Kitchen y defiende que no corresponde a los partidos cuestionar decisiones judiciales",
+    "link": "https://www.20minutos.es/nacional/genova-desvincula-rajoy-kitchen-defiende-que-no-corresponde-los-partidos-cuestionar-decisiones-judiciales_7074211_0.html",
+    "summary": "Ezcurra y Sémper defienden que el PP ya asumió las responsabilidades políticas de aquella etapa y emprendió una \"renovación profunda\". Frente al PSOE, subrayan que Génova no criticará el fallo.",
+    "published": "Wed, 16 Dec 2026 13:06:29 +0100",
     "source": "20 Minutos Nacional",
     "score": 0
   },
@@ -1160,26 +1048,34 @@
     "score": 0
   },
   {
+    "title": "Armengol asistirá a la ronda de consultas del Rey y reunirá a los barones del PSOE el lunes para designar sus portavoces en las Cortes",
+    "link": "https://www.20minutos.es/nacional/armengol-asistira-ronda-consultas-rey-reunira-los-barones-psoe-lunes-para-designar-sus-portavoces-las-cortes_7074386_0.html",
+    "summary": "El partido decidirá sus caras visibles en el Congreso y el Senado durante su periodo de transitoriedad apenas dos días antes de que dé inicio la nueva legislatura.",
+    "published": "Thu, 17 Dec 2026 05:00:11 +0100",
+    "source": "20 Minutos Nacional",
+    "score": 0
+  },
+  {
+    "title": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox \"perjudicados\" por sus políticas",
+    "link": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
+    "summary": "Por ahora queda en el aire el papel que jugará Emilio Delgado, el cabeza de lista de la coalición por Madrid el 29-N, que en la campaña tuvo un peso similar al de Colau.",
+    "published": "Wed, 16 Dec 2026 19:16:11 +0100",
+    "source": "20 Minutos Nacional",
+    "score": 0
+  },
+  {
+    "title": "Bruselas denuncia a España ante la Justicia europea por discriminar a los interinos y por el abuso al encadenar contratos temporales",
+    "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-denuncia-espana-ante-justicia-europea-por-discriminar-los-empleados-publicos-por-abuso-con-los-interinos_7074235_0.html",
+    "summary": "Las autoridades comunitarias consideran que la protección de estos trabajadores es insuficiente frente al uso abusivo de sucesivos contratos de duración determinada.",
+    "published": "Wed, 16 Dec 2026 13:13:55 +0100",
+    "source": "20 Minutos Nacional",
+    "score": 0
+  },
+  {
     "title": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé para investigar sus presuntos contratos irregulares",
     "link": "https://www.20minutos.es/internacional/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-para-ser-investigado_7074079_0.html",
     "summary": "Vox defiende que todos los contratos formalizados por su delegación en Europa \"son perfectamente legales\".",
     "published": "Wed, 16 Dec 2026 10:00:55 +0100",
-    "source": "20 Minutos Nacional",
-    "score": 0
-  },
-  {
-    "title": "Los catalanes dan el último adiós a Maragall en los libros de condolencias: \"Siempre te llevaremos en nuestro recuerdo\"",
-    "link": "https://www.20minutos.es/cataluna/barcelona/los-catalanes-dan-ultimo-adios-maragall-los-libros-condolencias-siempre-te-llevaremos-nuestro-recuerdo_7074131_0.html",
-    "summary": "Las personas que pasan por la capilla ardiente situada en el Palau de la Generalitat, después pueden dejar unas últimas palabras en los libros situados en el Pati de Carruatges.",
-    "published": "Wed, 16 Dec 2026 11:17:34 +0100",
-    "source": "20 Minutos Nacional",
-    "score": 0
-  },
-  {
-    "title": "Gestha calcula que 186 millones de la Lotería de Navidad irán a parar a Hacienda",
-    "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gestha-calcula-que-186-millones-loteria-navidad-iran-parar-hacienda_7074175_0.html",
-    "summary": "Los técnicos de Hacienda aseguran que este año se producirá un incremento de las retenciones en 6,37 millones con respecto al año pasado, algo que vinculan al aumento de 7 series.",
-    "published": "Wed, 16 Dec 2026 12:08:24 +0100",
     "source": "20 Minutos Nacional",
     "score": 0
   },

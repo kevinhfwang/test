@@ -1,27 +1,5 @@
 [
   {
-    "title": "西班牙通胀上涨",
-    "original_title": "El BCE sube tipos por tercera vez en 2026 por la inflación del choque energético",
-    "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/17/el-bce-sube-tipos-por-tercera-vez-en-2026-por-la-inflacion-del-choque-energetico",
-      "summary": "El BCE sube los tipos al 2,75% mientras la guerra en Irán encarece la energía y mantiene la inflación alta. El euro se debilita y Pablo Hernández de Cos relevará a Lagarde en febrero."
-    },
-    "category": "伊朗局势",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "西班牙物价新动态",
-    "original_title": "El Banco de Inglaterra sorprende al mercado y mantiene los tipos en el 4 % por la caída de la energía",
-    "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/17/banco-inglaterra-sorprende-mercado-mantiene-tipos-4-por-ciento-caida-energia",
-      "summary": "El Banco de Inglaterra desafía las expectativas de una segunda subida consecutiva, ya que el retroceso de los precios del petróleo y el gas calma los temores sobre el impacto inflacionista de la guerr"
-    },
-    "category": "伊朗局势",
-    "date": "2026-12-17"
-  },
-  {
     "title": "西班牙奖学金改革",
     "original_title": "Educación avanza en la tramitación de las becas 2027-2028, que no se aprobarán antes del cambio de Gobierno",
     "source": {
@@ -30,51 +8,29 @@
       "summary": "El Ministerio de Educación, Formación Profesional y Deportes en funciones avanza en la tramitación de las becas y ayudas al estudio para el curso 2027-2028."
     },
     "category": "留学",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   {
-    "title": "西班牙留学新规",
-    "original_title": "El CEU supera los 50.000 alumnos y amplía su oferta académica con nuevos centros y estudios",
-    "source": {
-      "name": "Europa Press Educación",
-      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-ceu-supera-50000-alumnos-amplia-oferta-academica-nuevos-centros-estudios-20261210133141.html",
-      "summary": "El CEU ha superado los 50.000 alumnos en el curso 2026-2027, de los que 32.739 estudian en sus centros universitarios, 27.171 en titulaciones de grado, y 11.373 en sus diez colegios, mientras que el r"
-    },
-    "category": "留学",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "西班牙居留上涨",
-    "original_title": "Los problemas económicos de Francia se agudizan antes de unas presidenciales inciertas",
-    "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/economia/financial-times/2026/12/17/problemas-economicos-francia-agudizan-elecciones-presidenciales-inciertas.html",
-      "summary": "La inversión empresarial ha caído mientras el Estado, fuertemente endeudado, retira su apoyo a la economía y sube los impuestos."
-    },
-    "category": "居留",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "西班牙通胀新动态",
-    "original_title": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+    "title": "西班牙失业下降",
+    "original_title": "Un trabajador de 56 años se queda sin paro y sigue pagando a la Seguridad Social de su bolsillo: el convenio especial que protege su pensión de jubilación",
     "source": {
       "name": "Expansión Economía",
-      "url": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
-      "summary": "La inflación de la eurozona se situó en noviembre en una tasa interanual del 3,7%, tres décimas menos que la observada un mes antes, gracias principalmente a unos precios de la energía que ralentizaro"
+      "url": "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
+      "summary": "Para quienes se queden sin trabajo y sin paro, existe una manera de seguir cotizando para su futura pensión. Normalmente tendrán que pagar esas cotizaciones de su propio bolsillo, pero en algunos caso"
     },
-    "category": "政策",
-    "date": "2026-12-17"
+    "category": "工作",
+    "date": "2026-12-18"
   },
   {
-    "title": "西班牙住房改革",
-    "original_title": "Mes negro en la compraventa de vivienda: ¿se acerca el cambio de ciclo?",
+    "title": "西班牙工作下降",
+    "original_title": "El absentismo desbocado apunta a un cierre de año récord por encima del 8%",
     "source": {
       "name": "Expansión Economía",
-      "url": "https://www.expansion.com/economia/2026/12/17/mes-negro-compraventa-vivienda-acerca-cambio-ciclo.html",
-      "summary": "Octubre, el peor mes en tres años/ En los diez primeros meses del 2026 las operaciones descienden un 5,7% en el acumulado, con Baleares, Madrid y Cantabria como las regiones donde más retroceden."
+      "url": "https://www.expansion.com/economia/2026/12/18/absentismo-desbocado-apunta-cierre-ano-record-encima-8.html",
+      "summary": "El 78% de las horas de trabajo perdidas son a causa de procesos de incapacidad temporal. Las empresas asumen en 2026 una factura de 17.500 millones de euros asociada a las bajas médicas, más del doble"
     },
-    "category": "租房",
-    "date": "2026-12-17"
+    "category": "工作",
+    "date": "2026-12-18"
   },
   {
     "title": "西班牙教育新动态",
@@ -85,18 +41,7 @@
       "summary": "Cuando se cumplen sesenta días desde que se iniciara el conflicto, la Consejería de Educación no ha dado ningún paso para sentarse a negociar la tabla reivindicativa con los convocantes. Más de 30.000"
     },
     "category": "教育",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "西班牙学校新动态",
-    "original_title": "La mejor escuela del mundo brilla en medio del fuego cruzado entre el narco y la policía en Río de Janeiro",
-    "source": {
-      "name": "El País Educación",
-      "url": "https://elpais.com/america/2026-12-08/la-mejor-escuela-del-mundo-brilla-en-medio-del-fuego-cruzado-entre-el-narco-y-la-policia-en-rio-de-janeiro.html",
-      "summary": "Un centro público de una favela gana un premio internacional por su método para cuidar la salud emocional del alumnado en un ambiente tan hostil"
-    },
-    "category": "医疗",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   {
     "title": "西班牙教育新动态 (1)",
@@ -107,61 +52,116 @@
       "summary": "El Pleno del Consejo Escolar del Estado ha aprobado este jueves su 'Informe 2026 sobre el estado del sistema educativo', que incluye casi un centenar de propuestas de mejora, entre las que destaca la "
     },
     "category": "教育",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   {
     "title": "西班牙政策新动态",
-    "original_title": "Dunesday: el doble estreno 'Avengers: Doomsday' vs 'Dune: Part Three'",
+    "original_title": "10 novelas gráficas y cómics de 2026 que merece la pena descubrir",
     "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/17/dunesday-el-doble-estreno-avengers-doomsday-vs-dune-part-three",
-      "summary": "Tinhead genocida vs Lisan al Gaib genocida. Es el gran doble estreno del año, y 2026 no está acabando de la mejor manera..."
+      "name": "Educación 3.0",
+      "url": "https://www.educaciontrespuntocero.com/libros/comics-y-novelas-graficas-de-2026/",
+      "summary": "Recopilamos algunos de los títulos gráficos más destacados de este año para que tanto pequeños, jóvenes como adultos disfruten leyéndolos o puedan regalarlos estas Navidades."
     },
     "category": "政策",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   {
-    "title": "西班牙移民新动态",
-    "original_title": "Gibraltar, inmigración, Vox y la IA: Los grandes desafíos de España en 2027, según el Instituto Elcano",
+    "title": "西班牙教育新动态 (2)",
+    "original_title": "¿Utilizas la IA en el aula? Esta plataforma reúne formación y recursos para docentes",
     "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/17/informe-elcano-espana-2027-fin-sanchez-vox-gobierno-inmigracion-espana",
-      "summary": "El Real Instituto Elcano prevé un 2027 marcado por el relevo de Sánchez, la investidura de Feijóo -en un Gobierno en el que puede entrar Vox-, citas electorales clave en Francia e Italia, el pulso del"
+      "name": "Educación 3.0",
+      "url": "https://www.educaciontrespuntocero.com/formacion-docente/microsoft-elevate-for-educators/",
+      "summary": "Microsoft Elevate for Educators ofrece formación, recursos prácticos y acceso a una comunidad internacional de más de 100.000 docentes para ayudar al profesorado a desarrollar competencias y aplicar l"
     },
-    "category": "移民",
-    "date": "2026-12-17"
+    "category": "教育",
+    "date": "2026-12-18"
   },
   {
-    "title": "西班牙通胀上涨 (1)",
-    "original_title": "El BCE sube los tipos hasta el 2,75% su nivel más alto en casi dos años",
+    "title": "西班牙政策排名",
+    "original_title": "La (otra) lista de Babelia: los lectores eligen los libros del año, con Carrère y Portero también a la cabeza, pero algunas sorpresas",
     "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/mercados/2026/12/17/bce-sube-tipos-2-75-nivel-alto-dos-anos.html",
-      "summary": "La autoridad monetaria eleva sus tasas en 25 puntos básicos ante la alta inflación para llevar el precio del dinero a un nivel restrictivo en el que ya se considera que empieza a lastrar el crecimient"
-    },
-    "category": "政策",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "西班牙政策飙升",
-    "original_title": "La inversión inmobiliaria se disparará un 17% hasta 19.118 millones pese a la incertidumbre",
-    "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/inmobiliario/2026/12/17/inversion-inmobiliaria-disparara-17-19-118-millones-pese-incertidumbre.html",
-      "summary": "El sector inmobiliario cerrará un buen 2026, con un crecimiento de la inversión del 17%, hasta alcanzar los 19.118 millones en el conjunto del ejercicio, según las estimaciones de la ACI, la asociació"
+      "name": "El País",
+      "url": "https://elpais.com/babelia/2026-12-18/segunda-vuelta-de-la-lista-de-babelia-carrere-y-portero-vuelven-a-ganar-paco-roca-y-fernando-aramburu-escalan-posiciones-y-sergio-del-molino-rescatado.html",
+      "summary": "Los suscriptores de EL PAÍS eligen sus mejores libros de 2026 y argumentan por qué consideran que algunos títulos deberían haber aparecido en la lista de los 50 más destacados"
     },
     "category": "政策",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
+  },
+  {
+    "title": "西班牙教育改革",
+    "original_title": "Illa recela de la oferta de diálogo ampliada del PP catalán sobre ocupación, educación y vivienda",
+    "source": {
+      "name": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261218/11711827/illa-recela-oferta-dialogo-ampliada-pp-catalan-sobre-ocupacion-educacion-vivienda.html",
+      "summary": "El president celebra el cambio de actitud del grupo popular pero advierte que se guiará “por los hechos” y por sus aportaciones en infraestructuras, prosperidad o legua."
+    },
+    "category": "教育",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "西班牙政策新动态 (1)",
+    "original_title": "Volcado de correos y contratos incautados: las horas de la UDEF dentro de la sede de Vox",
+    "source": {
+      "name": "elDiario",
+      "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html",
+      "summary": "La investigación, que se remonta a 2025, está relacionada con los contratos de asistentes de su delegación en la Eurocámara y aborda posibles delitos de fraude contra el presupuesto de la UE, malversa"
+    },
+    "category": "政策",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "西班牙政策新动态 (2)",
+    "original_title": "En qué consiste el levantamiento de inmunidad de Buxadé y en qué se parece al caso que condenó a Le Pen",
+    "source": {
+      "name": "elDiario",
+      "url": "https://www.eldiario.es/politica/consiste-levantamiento-inmunidad-buxade-parece-caso-condeno-le-pen_1_13744831.html",
+      "summary": "A la líder del partido ultra francés la condenaron en 2025 por dedicar fondos del Parlamento Europeo para financiar otras actividades del partido, acusaciones similares a las que están detrás de la in"
+    },
+    "category": "政策",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "西班牙政策减少",
+    "original_title": "Cataluña reduce la delincuencia entre alertas por sobrevigilancia policial y denuncias de racismo",
+    "source": {
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/economia-y-sociedad/cataluna-reduce-delincuencia-alertas-sobrevigilancia-policial-denuncias-racismo_1_2242863.html",
+      "summary": "Mientras la criminalidad crece un 0,6% en España, Cataluña se mueve en dirección contraria: los delitos registrados han caído un 7,72% durante los nueve primeros meses de 2026, según los datos que rec"
+    },
+    "category": "政策",
+    "date": "2026-12-18"
   },
   {
     "title": "西班牙居留下降",
-    "original_title": "Aviso a directivos extranjeros: conducir ebrio les puede costar la residencia en España",
+    "original_title": "Un adolescente que se hizo viral en Francia por mojar a los policías podría trabajar en las cocinas del Eliseo",
     "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/17/aviso-directivos-extranjeros-conducir-ebrio-les-costar-residencia-espana.html",
-      "summary": "El Tribunal de Justicia de la Unión Europea avala que España retire el permiso de residencia a los trabajadores altamente cualificados que cuenten con antecedentes penales aunque cuenten con la 'Tarje"
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/2026/12/18/adolescente-viral-francia-mojar-policias-trabajar-cocinas-eliseo",
+      "summary": "El joven, conocido por arrojar agua a peatones y policías durante la ola de calor en París, ha sido invitado al Elíseo para hablar de un posible periodo de prácticas en las cocinas presidenciales. La "
     },
     "category": "居留",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
+  },
+  {
+    "title": "西班牙税收下降",
+    "original_title": "Luz verde de la Asamblea de Madrid a los Presupuestos de 2027, con un gasto récord de 32.911 millones",
+    "source": {
+      "name": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/18/luz-verde-asamblea-madrid-presupuestos-2027-gasto-record-32-911-millones.html",
+      "summary": "La Comunidad de Madrid pone el broche a la legislatura con los Presupuestos más altos de su historia, que crecen un 7,3% respecto a las Cuentas de este año y ponen el acento en las políticas sociales "
+    },
+    "category": "税务",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "西班牙签证新动态",
+    "original_title": "El BCE cumple y avisa de lo que está por llegar",
+    "source": {
+      "name": "Expansión",
+      "url": "https://www.expansion.com/opinion/2026/12/18/bce-cumple-avisa-llegar.html",
+      "summary": "Fráncfort agrava sus previsiones: ya no espera lograr la estabilidad de los precios hasta 2029"
+    },
+    "category": "签证",
+    "date": "2026-12-18"
   }
 ]

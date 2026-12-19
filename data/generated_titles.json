@@ -8,29 +8,7 @@
       "summary": "El Ministerio de Educación, Formación Profesional y Deportes en funciones avanza en la tramitación de las becas y ayudas al estudio para el curso 2027-2028."
     },
     "category": "留学",
-    "date": "2026-12-18"
-  },
-  {
-    "title": "西班牙失业下降",
-    "original_title": "Un trabajador de 56 años se queda sin paro y sigue pagando a la Seguridad Social de su bolsillo: el convenio especial que protege su pensión de jubilación",
-    "source": {
-      "name": "Expansión Economía",
-      "url": "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
-      "summary": "Para quienes se queden sin trabajo y sin paro, existe una manera de seguir cotizando para su futura pensión. Normalmente tendrán que pagar esas cotizaciones de su propio bolsillo, pero en algunos caso"
-    },
-    "category": "工作",
-    "date": "2026-12-18"
-  },
-  {
-    "title": "西班牙工作下降",
-    "original_title": "El absentismo desbocado apunta a un cierre de año récord por encima del 8%",
-    "source": {
-      "name": "Expansión Economía",
-      "url": "https://www.expansion.com/economia/2026/12/18/absentismo-desbocado-apunta-cierre-ano-record-encima-8.html",
-      "summary": "El 78% de las horas de trabajo perdidas son a causa de procesos de incapacidad temporal. Las empresas asumen en 2026 una factura de 17.500 millones de euros asociada a las bajas médicas, más del doble"
-    },
-    "category": "工作",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "title": "西班牙教育新动态",
@@ -41,18 +19,29 @@
       "summary": "Cuando se cumplen sesenta días desde que se iniciara el conflicto, la Consejería de Educación no ha dado ningún paso para sentarse a negociar la tabla reivindicativa con los convocantes. Más de 30.000"
     },
     "category": "教育",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
-    "title": "西班牙教育新动态 (1)",
-    "original_title": "El Consejo Escolar insiste en debatir sobre extender la obligatoriedad de la educación hasta los 18 años",
+    "title": "西班牙学生新规",
+    "original_title": "Familias descubren nuevas tradiciones al pasar las fiestas navideñas con alumnos internacionales: \"Muy multicultural\"",
     "source": {
       "name": "Europa Press Educación",
-      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-consejo-escolar-insiste-debatir-extender-obligatoriedad-educacion-18-anos-20261210172108.html",
-      "summary": "El Pleno del Consejo Escolar del Estado ha aprobado este jueves su 'Informe 2026 sobre el estado del sistema educativo', que incluye casi un centenar de propuestas de mejora, entre las que destaca la "
+      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-familias-descubren-nuevas-tradiciones-pasar-fiestas-navidenas-alumnos-internacionales-muy-multicultural-20261219104446.html",
+      "summary": "Compartir las fiestas navideñas con un estudiante internacional permite descubrir nuevas tradiciones culturales y formas de entender la familia.\n\n   En los programas de intercambio cultural de AFS Int"
     },
-    "category": "教育",
-    "date": "2026-12-18"
+    "category": "留学",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "西班牙就业新动态",
+    "original_title": "GRÁFICO | ¿En qué se nos va el día a los españoles? Minuto a minuto",
+    "source": {
+      "name": "Europa Press Sociedad",
+      "url": "https://www.europapress.es/sociedad/noticia-grafico-nos-va-dia-espanoles-minuto-minuto-20261219095946.html",
+      "summary": "El Instituto Nacional de Estadística (INE) ha publicado esta semana la 'Encuesta de empleo del tiempo 2024-2025', la primera en quince años, elaborada con los diarios de más de 34.000 personas de diez"
+    },
+    "category": "工作",
+    "date": "2026-12-19"
   },
   {
     "title": "西班牙政策新动态",
@@ -63,10 +52,10 @@
       "summary": "Recopilamos algunos de los títulos gráficos más destacados de este año para que tanto pequeños, jóvenes como adultos disfruten leyéndolos o puedan regalarlos estas Navidades."
     },
     "category": "政策",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
-    "title": "西班牙教育新动态 (2)",
+    "title": "西班牙教育新动态 (1)",
     "original_title": "¿Utilizas la IA en el aula? Esta plataforma reúne formación y recursos para docentes",
     "source": {
       "name": "Educación 3.0",
@@ -74,94 +63,105 @@
       "summary": "Microsoft Elevate for Educators ofrece formación, recursos prácticos y acceso a una comunidad internacional de más de 100.000 docentes para ayudar al profesorado a desarrollar competencias y aplicar l"
     },
     "category": "教育",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
-    "title": "西班牙政策排名",
-    "original_title": "La (otra) lista de Babelia: los lectores eligen los libros del año, con Carrère y Portero también a la cabeza, pero algunas sorpresas",
+    "title": "西班牙政策新规",
+    "original_title": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
     "source": {
       "name": "El País",
-      "url": "https://elpais.com/babelia/2026-12-18/segunda-vuelta-de-la-lista-de-babelia-carrere-y-portero-vuelven-a-ganar-paco-roca-y-fernando-aramburu-escalan-posiciones-y-sergio-del-molino-rescatado.html",
-      "summary": "Los suscriptores de EL PAÍS eligen sus mejores libros de 2026 y argumentan por qué consideran que algunos títulos deberían haber aparecido en la lista de los 50 más destacados"
+      "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+      "summary": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox"
     },
     "category": "政策",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
-    "title": "西班牙教育改革",
-    "original_title": "Illa recela de la oferta de diálogo ampliada del PP catalán sobre ocupación, educación y vivienda",
+    "title": "西班牙住房新动态",
+    "original_title": "Parejas rotas condenadas a vivir bajo el mismo techo por la crisis de la vivienda: “Tienen clarísimo que su relación está terminada, pero hacen números y frenan en seco”",
     "source": {
-      "name": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261218/11711827/illa-recela-oferta-dialogo-ampliada-pp-catalan-sobre-ocupacion-educacion-vivienda.html",
-      "summary": "El president celebra el cambio de actitud del grupo popular pero advierte que se guiará “por los hechos” y por sus aportaciones en infraestructuras, prosperidad o legua."
+      "name": "El País",
+      "url": "https://elpais.com/economia/negocios/2026-12-19/parejas-rotas-condenadas-a-vivir-bajo-el-mismo-techo-por-la-crisis-de-la-vivienda-tienen-clarisimo-que-su-relacion-esta-terminada-pero-hacen-numeros-y-frenan-en-seco.html",
+      "summary": "La escalada de los precios obliga a retrasar divorcios y dificulta que el dinero obtenido con la venta de la casa familiar sea suficiente para vivir separados"
     },
-    "category": "教育",
-    "date": "2026-12-18"
+    "category": "租房",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "西班牙教育新动态 (2)",
+    "original_title": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+    "source": {
+      "name": "El País",
+      "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
+      "summary": "Los dos partidos han incluido en sus acuerdos medidas sobre inmigración, género, memoria y educación a los que cada uno atribuía un alcance distinto. Ahora discrepan sobre el significado de la “remigr"
+    },
+    "category": "移民",
+    "date": "2026-12-19"
   },
   {
     "title": "西班牙政策新动态 (1)",
-    "original_title": "Volcado de correos y contratos incautados: las horas de la UDEF dentro de la sede de Vox",
+    "original_title": "El simbólico diciembre del 2026",
     "source": {
-      "name": "elDiario",
-      "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html",
-      "summary": "La investigación, que se remonta a 2025, está relacionada con los contratos de asistentes de su delegación en la Eurocámara y aborda posibles delitos de fraude contra el presupuesto de la UE, malversa"
+      "name": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/opinion/20261219/11712384/simbolico-diciembre-2026.html",
+      "summary": ""
     },
     "category": "政策",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "title": "西班牙政策新动态 (2)",
-    "original_title": "En qué consiste el levantamiento de inmunidad de Buxadé y en qué se parece al caso que condenó a Le Pen",
+    "original_title": "Comprobar Lotería Nacional: resultados de hoy, sábado 19 de diciembre de 2026",
+    "source": {
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/nacional/comprobar-loteria-nacional-resultados-hoy-sabado-19-diciembre-2026_7075658_0.html",
+      "summary": "El sorteo de la Lotería Nacional del sábado 19 de diciembre de 2026 se traslada al próximo martes, 22 de diciembre."
+    },
+    "category": "政策",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "西班牙政策新动态 (3)",
+    "original_title": "Álvaro Lobato, juez: \"Peinado es lo más próximo al lawfare que hemos visto en la Justicia española en los últimos 40 años\"",
     "source": {
       "name": "elDiario",
-      "url": "https://www.eldiario.es/politica/consiste-levantamiento-inmunidad-buxade-parece-caso-condeno-le-pen_1_13744831.html",
-      "summary": "A la líder del partido ultra francés la condenaron en 2025 por dedicar fondos del Parlamento Europeo para financiar otras actividades del partido, acusaciones similares a las que están detrás de la in"
+      "url": "https://www.eldiario.es/politica/alvaro-lobato-juez-peinado-proximo-lawfare-hemos-visto-justicia-espanola-ultimos-40-anos_1_13727050.html",
+      "summary": "El magistrado que rechazó la demanda contra Glovo por el abuso de falsos autónomos publica 'Justicia, ¿quién responde?', un libro que aborda las \"grietas\" por las que se politizan los tribunales, la n"
     },
     "category": "政策",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
-    "title": "西班牙政策减少",
-    "original_title": "Cataluña reduce la delincuencia entre alertas por sobrevigilancia policial y denuncias de racismo",
+    "title": "西班牙政策新动态 (4)",
+    "original_title": "El PSOE entrega a Pedraz contratos con 200 abogados por valor de 3,6 millones y la trazabilidad de los pagos",
     "source": {
       "name": "InfoLibre",
-      "url": "https://www.infolibre.es/economia-y-sociedad/cataluna-reduce-delincuencia-alertas-sobrevigilancia-policial-denuncias-racismo_1_2242863.html",
-      "summary": "Mientras la criminalidad crece un 0,6% en España, Cataluña se mueve en dirección contraria: los delitos registrados han caído un 7,72% durante los nueve primeros meses de 2026, según los datos que rec"
+      "url": "https://www.infolibre.es/justicia/psoe-entrega-pedraz-contratos-centenares-abogados-trazabilidad-pagos_1_2242974.html",
+      "summary": "Dos días antes de que venciera el ultimátum dado al PSOE para que entregara al instructor del caso Leire Díez, Santiago Pedraz, las hojas de encargo a abogados del partido entre 2021 y 2025, el PSOE h"
     },
     "category": "政策",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
-    "title": "西班牙居留下降",
-    "original_title": "Un adolescente que se hizo viral en Francia por mojar a los policías podría trabajar en las cocinas del Eliseo",
+    "title": "西班牙政策新动态 (5)",
+    "original_title": "Del hospital a la deportación: Europa impone fronteras en sus servicios públicos",
+    "source": {
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/internacional/hospital-deportacion-europa-impone-fronteras-servicios-publicos_1_2242980.html",
+      "summary": "Imagínate que, tras sufrir un aborto espontáneo, acudes a urgencias en busca de asistencia médica y que el personal sanitario que debe atenderte acaba denunciándote ante las autoridades de extranjería"
+    },
+    "category": "政策",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "西班牙政策新规 (1)",
+    "original_title": "Europe Tonight repasa el 2026 europeo: ampliación, giro a la derecha y pulso con Reino Unido",
     "source": {
       "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/18/adolescente-viral-francia-mojar-policias-trabajar-cocinas-eliseo",
-      "summary": "El joven, conocido por arrojar agua a peatones y policías durante la ola de calor en París, ha sido invitado al Elíseo para hablar de un posible periodo de prácticas en las cocinas presidenciales. La "
+      "url": "https://es.euronews.com/2026/12/19/europe-tonight-repasa-el-2026-europeo-ampliacion-giro-a-la-derecha-y-pulso-con-reino-unido",
+      "summary": "Balance del decisivo 2026 europeo: fin de las negociaciones de adhesión de Ucrania, nuevo marco de asilo, elecciones en España, auge de AfD, Juegos Olímpicos en Italia y coqueteo de Andy Burnham con l"
     },
-    "category": "居留",
-    "date": "2026-12-18"
-  },
-  {
-    "title": "西班牙税收下降",
-    "original_title": "Luz verde de la Asamblea de Madrid a los Presupuestos de 2027, con un gasto récord de 32.911 millones",
-    "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/18/luz-verde-asamblea-madrid-presupuestos-2027-gasto-record-32-911-millones.html",
-      "summary": "La Comunidad de Madrid pone el broche a la legislatura con los Presupuestos más altos de su historia, que crecen un 7,3% respecto a las Cuentas de este año y ponen el acento en las políticas sociales "
-    },
-    "category": "税务",
-    "date": "2026-12-18"
-  },
-  {
-    "title": "西班牙签证新动态",
-    "original_title": "El BCE cumple y avisa de lo que está por llegar",
-    "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/opinion/2026/12/18/bce-cumple-avisa-llegar.html",
-      "summary": "Fráncfort agrava sus previsiones: ya no espera lograr la estabilidad de los precios hasta 2029"
-    },
-    "category": "签证",
-    "date": "2026-12-18"
+    "category": "政策",
+    "date": "2026-12-19"
   }
 ]

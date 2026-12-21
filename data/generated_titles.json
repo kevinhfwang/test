@@ -1,5 +1,16 @@
 [
   {
+    "title": "西班牙教育增加",
+    "original_title": "Desciende el porcentaje de población que finaliza Bachillerato, aumenta en ESO y la FP de Grado Medio alcanza su máximo",
+    "source": {
+      "name": "Europa Press Educación",
+      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-desciende-porcentaje-poblacion-finaliza-bachillerato-aumenta-eso-fp-grado-medio-alcanza-maximo-20261221113702.html",
+      "summary": "El porcentaje de población en España que finaliza el Bachillerato descendió en el curso 2024-2025, mientras que el de Educación Secundaria Obligatoria aumentó y el de Formación Profesional de Grado Bá"
+    },
+    "category": "教育",
+    "date": "2026-12-21"
+  },
+  {
     "title": "西班牙奖学金改革",
     "original_title": "Educación avanza en la tramitación de las becas 2027-2028, que no se aprobarán antes del cambio de Gobierno",
     "source": {
@@ -8,18 +19,73 @@
       "summary": "El Ministerio de Educación, Formación Profesional y Deportes en funciones avanza en la tramitación de las becas y ayudas al estudio para el curso 2027-2028."
     },
     "category": "留学",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
-    "title": "西班牙教育新动态",
-    "original_title": "Los 68 días de huelga madrileña, símbolo de una educación pública al límite: “Estoy tirando de ahorros desde hace semanas”",
+    "title": "西班牙经济下降",
+    "original_title": "Bajar impuestos, ayudas públicas para coches o bombas de calor y límites al CO2: Bruselas recoge el guante en favor de la electrificación",
+    "source": {
+      "name": "20 Minutos Nacional",
+      "url": "https://www.20minutos.es/nacional/bajar-impuestos-ayudas-publicas-para-coches-bombas-calor-limites-co2-bruselas-recoge-guante-favor-electrificacion_7075860_0.html",
+      "summary": "El prestigioso Instituto Bruegel plantea en un reciente informe esas medidas para incrementar la electrificación de la economía de la que el consumo final de electricidad está \"estancado\" en el 23% de"
+    },
+    "category": "税务",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "西班牙油价下降",
+    "original_title": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
     "source": {
       "name": "El País",
-      "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html",
-      "summary": "EL PAÍS acompaña a un profesor en las movilizaciones que forman parte del paro docente más largo de la historia en la región: “Exigimos que el dinero público vaya a la pública”"
+      "url": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
+      "summary": "El Ejecutivo en funciones extiende un mes la ayuda fiscal a carburantes para particulares y profesionales. El gasóleo se rebajará en 20 céntimos por litro y la gasolina en 15 céntimos"
     },
-    "category": "教育",
-    "date": "2026-12-20"
+    "category": "油价",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "西班牙政策新动态",
+    "original_title": "España registra 1.212 muertes por envenenamiento accidental por psicofármacos y drogas de abuso en 2025",
+    "source": {
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/nacional/espana-registra-1-212-muertes-por-envenenamiento-accidental-por-psicofarmacos-drogas-abuso-2025_7076279_0.html",
+      "summary": "Esta cifra supone el mayor dato desde 1980 y un aumento del 21,4% respecto a 2024, año en el que se registraron 998 muertes."
+    },
+    "category": "政策",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "西班牙住房新规",
+    "original_title": "Del freno a los desahucios al control de precios, las medidas de vivienda que tienen los días contados",
+    "source": {
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/economia-y-sociedad/vivienda/le-queda-prorroga-alquileres-freno-desahucios_1_2242875.html",
+      "summary": "La regulación sobre vivienda que planea el nuevo Gobierno comienza por las derogaciones. Desaparecerán, previsiblemente, tanto la ley de vivienda de 2023 como el real decreto ley que entró en vigor el"
+    },
+    "category": "租房",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "西班牙经济新动态",
+    "original_title": "Eslovenia lidera en 2026 la clasificación de economías de la OCDE de 'The Economist'",
+    "source": {
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/2026/12/21/slovenia-lidera-en-2026-la-clasificacion-de-economias-de-la-ocde-de-the-economist",
+      "summary": "Grecia y Portugal, antiguos países rescatados, entraron en el top cinco, mientras que Alemania, antes símbolo de disciplina fiscal, cayó hacia el fondo."
+    },
+    "category": "政策",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "西班牙战争风险新规",
+    "original_title": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en el último Consejo de Ministros del año",
+    "source": {
+      "name": "Expansión Economía",
+      "url": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
+      "summary": "El penúltimo Consejo de Ministros de la 'era Sánchez' aprueba varios reales decretos leyes que tendrá que votar el nuevo Pleno, que se constituye el miércoles. Alberto González Amador recurrirá el per"
+    },
+    "category": "战争风险",
+    "date": "2026-12-21"
   },
   {
     "title": "西班牙政策下降",
@@ -30,7 +96,18 @@
       "summary": "Los trabajadores que sufran un accidente laboral tendrán que recibir un subsidio. La cantidad económica de este aumentará en función de los daños y de la gravedad."
     },
     "category": "政策",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
+  },
+  {
+    "title": "西班牙教育新动态",
+    "original_title": "Los 68 días de huelga madrileña, símbolo de una educación pública al límite: “Estoy tirando de ahorros desde hace semanas”",
+    "source": {
+      "name": "El País Educación",
+      "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html",
+      "summary": "EL PAÍS acompaña a un profesor en las movilizaciones que forman parte del paro docente más largo de la historia en la región: “Exigimos que el dinero público vaya a la pública”"
+    },
+    "category": "教育",
+    "date": "2026-12-21"
   },
   {
     "title": "西班牙教育新动态 (1)",
@@ -41,127 +118,50 @@
       "summary": "Cuando se cumplen sesenta días desde que se iniciara el conflicto, la Consejería de Educación no ha dado ningún paso para sentarse a negociar la tabla reivindicativa con los convocantes. Más de 30.000"
     },
     "category": "教育",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
-    "title": "西班牙就业新动态",
-    "original_title": "GRÁFICO | ¿En qué se nos va el día a los españoles? Minuto a minuto",
+    "title": "西班牙学生新规",
+    "original_title": "Familias descubren nuevas tradiciones al pasar las fiestas navideñas con alumnos internacionales: \"Muy multicultural\"",
+    "source": {
+      "name": "Europa Press Educación",
+      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-familias-descubren-nuevas-tradiciones-pasar-fiestas-navidenas-alumnos-internacionales-muy-multicultural-20261219104446.html",
+      "summary": "Compartir las fiestas navideñas con un estudiante internacional permite descubrir nuevas tradiciones culturales y formas de entender la familia.\n\n   En los programas de intercambio cultural de AFS Int"
+    },
+    "category": "留学",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "西班牙政策批准",
+    "original_title": "El Gobierno en funciones aprueba un real decreto ley sobre el  del IVA de RTVE que deberá convalidar el próximo Congreso",
     "source": {
       "name": "Europa Press Sociedad",
-      "url": "https://www.europapress.es/sociedad/noticia-grafico-nos-va-dia-espanoles-minuto-minuto-20261219095946.html",
-      "summary": "El Instituto Nacional de Estadística (INE) ha publicado esta semana la 'Encuesta de empleo del tiempo 2024-2025', la primera en quince años, elaborada con los diarios de más de 34.000 personas de diez"
-    },
-    "category": "工作",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "西班牙政策新动态",
-    "original_title": "10 novelas gráficas y cómics de 2026 que merece la pena descubrir",
-    "source": {
-      "name": "Educación 3.0",
-      "url": "https://www.educaciontrespuntocero.com/libros/comics-y-novelas-graficas-de-2026/",
-      "summary": "Recopilamos algunos de los títulos gráficos más destacados de este año para que tanto pequeños, jóvenes como adultos disfruten leyéndolos o puedan regalarlos estas Navidades."
+      "url": "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html",
+      "summary": "El Consejo de Ministros en funciones ha aprobado este lunes un Real Decreto-Ley para \"garantizar la prestación del servicio público\" encomendado a RTVE y resolver el litigio sobre el IVA, como ha dado"
     },
     "category": "政策",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "西班牙教育新动态 (2)",
-    "original_title": "¿Utilizas la IA en el aula? Esta plataforma reúne formación y recursos para docentes",
-    "source": {
-      "name": "Educación 3.0",
-      "url": "https://www.educaciontrespuntocero.com/formacion-docente/microsoft-elevate-for-educators/",
-      "summary": "Microsoft Elevate for Educators ofrece formación, recursos prácticos y acceso a una comunidad internacional de más de 100.000 docentes para ayudar al profesorado a desarrollar competencias y aplicar l"
-    },
-    "category": "教育",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
     "title": "西班牙政策新动态 (1)",
-    "original_title": "El año terrible de los cubanos: “Tengo 80 años y nunca vi nada parecido”",
+    "original_title": "Lotería de Navidad 2026: qué probabilidad tienes de ganar el Gordo según los décimos que tengas | GRÁFICOS",
     "source": {
-      "name": "El País",
-      "url": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html",
-      "summary": "Los alimentos se han encarecido, muchas familias sobreviven con la ayuda de la diáspora, el sector privado prospera y la isla es más dependiente de Estados Unidos"
+      "name": "Europa Press Sociedad",
+      "url": "https://www.europapress.es/sociedad/noticia-loteria-navidad-2026-probabilidad-tienes-ganar-gordo-decimos-tengas-graficos-20261221101152.html",
+      "summary": "¿Cuáles son los números que más veces han salido en la Lotería de Navidad? Las estadísticas históricas del Sorteo Extraordinario de Navidad muestran que algunas cifras y terminaciones han resultado pr"
     },
     "category": "政策",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
-    "title": "西班牙政策新规",
-    "original_title": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+    "title": "西班牙居留新动态",
+    "original_title": "España supera el medio millón de migrantes con autorización de residencia por arraigo tras crecer un 36,6% en un año",
     "source": {
-      "name": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
-      "summary": "Bruselas ya avisó de un posible expediente a España por el aumento del gasto público"
+      "name": "Europa Press Sociedad",
+      "url": "https://www.europapress.es/epsocial/migracion/noticia-espana-supera-medio-millon-migrantes-autorizacion-residencia-arraigo-crecer-366-ano-20261221124552.html",
+      "summary": "&nbsp;&nbsp;&nbsp;España contabiliza un total de 512.745 extranjeros con una autorización de residencia por arraigo en vigor a 30 de septiembre de 2026, lo que supone un incremento del 36,6% respecto "
     },
-    "category": "政策",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "西班牙通胀飙升",
-    "original_title": "Portugal activa el IVA 0 para 44 alimentos básicos: así quedan sus precios... y así se comparan con España",
-    "source": {
-      "name": "20 Minutos",
-      "url": "https://www.20minutos.es/internacional/portugal-activa-iva-0-para-44-alimentos-basicos-asi-quedan-sus-precios-asi-se-comparan-con-espana_5119811_0.html",
-      "summary": "Lo de la inflación disparada es un hecho en toda Europa, también en nuestro vecino Portugal. Allí, el IPC, el Índice de Precios al Consumo, bajó hasta..."
-    },
-    "category": "政策",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "西班牙政策增加",
-    "original_title": "EEUU registra 22 muertes por sarampión en 2026, cinco de ellas en la última semana",
-    "source": {
-      "name": "20 Minutos",
-      "url": "https://www.20minutos.es/internacional/eeuu-registra-22-muertes-por-sarampion-2026-cinco-ellas-ultima-semana_7075814_0.html",
-      "summary": "Los contagios superan los 9.200, la cifra más alta en 35 años, mientras cae la vacunación infantil y aumentan los brotes en varios estados."
-    },
-    "category": "政策",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "西班牙战争风险新动态",
-    "original_title": "Para qué sirve viajar",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/tintalibre/sirve-viajar_1_2242055.html",
-      "summary": "A menudo me pregunto por qué nos implicamos emocionalmente en conflictos distantes, que no nos afectan directamente y cuyos desarrollos escapan completamente a nuestro control. Por qué nos vinculamos "
-    },
-    "category": "战争风险",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "西班牙政策新动态 (2)",
-    "original_title": "Simulación del sorteo de Lotería de Navidad 2026: ¿Qué número saldrá según la IA?",
-    "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/20/simulacion-del-sorteo-de-loteria-de-navidad-2026-que-numero-saldra-segun-la-ia",
-      "summary": "Desde 'Euronews' les acercamos un simulador del sorteo del Gordo de Navidad. En él podrán ver qué números saldrían y qué premios podrían obtener. En nuestra primera ejecución el número que la IA ha pr"
-    },
-    "category": "政策",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "西班牙政策新动态 (3)",
-    "original_title": "Últimas noticias | 20 diciembre 2026 - Mediodía",
-    "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/video/2026/12/20/ultimas-noticias-20-diciembre-2026-mediodia",
-      "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 20 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes."
-    },
-    "category": "政策",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "西班牙伊朗局势新规",
-    "original_title": "El Govern estima que las exportaciones catalanas crecerán un 3% y batirán otro récord",
-    "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/catalunya/2026/12/20/govern-estima-exportaciones-catalanas-creceran-3-batiran-record.html",
-      "summary": "El gobierno catalán estima que las exportaciones catalanas crecerán un 3% en 2026 y superarán, por cuarto año consecutivo, los 100.000 millones de euros, con lo que alcanzarán un nuevo máximo históric"
-    },
-    "category": "伊朗局势",
-    "date": "2026-12-20"
+    "category": "居留",
+    "date": "2026-12-21"
   }
 ]

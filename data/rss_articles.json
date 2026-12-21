@@ -1,5 +1,13 @@
 [
   {
+    "title": "Desciende el porcentaje de población que finaliza Bachillerato, aumenta en ESO y la FP de Grado Medio alcanza su máximo",
+    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-desciende-porcentaje-poblacion-finaliza-bachillerato-aumenta-eso-fp-grado-medio-alcanza-maximo-20261221113702.html",
+    "summary": "El porcentaje de población en España que finaliza el Bachillerato descendió en el curso 2024-2025, mientras que el de Educación Secundaria Obligatoria aumentó y el de Formación Profesional de Grado Básico alcanzó su máximo histórico.",
+    "published": "Mon, 21 Dec 2026 10:37:02 GMT",
+    "source": "Europa Press Educación",
+    "score": 7
+  },
+  {
     "title": "Educación avanza en la tramitación de las becas 2027-2028, que no se aprobarán antes del cambio de Gobierno",
     "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-educacion-avanza-tramitacion-becas-2027-2028-no-aprobaran-antes-cambio-gobierno-20261216184434.html",
     "summary": "El Ministerio de Educación, Formación Profesional y Deportes en funciones avanza en la tramitación de las becas y ayudas al estudio para el curso 2027-2028.",
@@ -8,11 +16,51 @@
     "score": 4
   },
   {
-    "title": "Los 68 días de huelga madrileña, símbolo de una educación pública al límite: “Estoy tirando de ahorros desde hace semanas”",
-    "link": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html",
-    "summary": "EL PAÍS acompaña a un profesor en las movilizaciones que forman parte del paro docente más largo de la historia en la región: “Exigimos que el dinero público vaya a la pública”",
-    "published": "Sun, 20 Dec 2026 04:30:01 GMT",
+    "title": "Bajar impuestos, ayudas públicas para coches o bombas de calor y límites al CO2: Bruselas recoge el guante en favor de la electrificación",
+    "link": "https://www.20minutos.es/nacional/bajar-impuestos-ayudas-publicas-para-coches-bombas-calor-limites-co2-bruselas-recoge-guante-favor-electrificacion_7075860_0.html",
+    "summary": "El prestigioso Instituto Bruegel plantea en un reciente informe esas medidas para incrementar la electrificación de la economía de la que el consumo final de electricidad está \"estancado\" en el 23% de toda la energía, a pesar de que genera el 70% con renovables.",
+    "published": "Mon, 21 Dec 2026 05:00:00 +0100",
+    "source": "20 Minutos Nacional",
+    "score": 4
+  },
+  {
+    "title": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+    "link": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
+    "summary": "El Ejecutivo en funciones extiende un mes la ayuda fiscal a carburantes para particulares y profesionales. El gasóleo se rebajará en 20 céntimos por litro y la gasolina en 15 céntimos",
+    "published": "Mon, 21 Dec 2026 12:53:10 GMT",
     "source": "El País",
+    "score": 3
+  },
+  {
+    "title": "España registra 1.212 muertes por envenenamiento accidental por psicofármacos y drogas de abuso en 2025",
+    "link": "https://www.20minutos.es/nacional/espana-registra-1-212-muertes-por-envenenamiento-accidental-por-psicofarmacos-drogas-abuso-2025_7076279_0.html",
+    "summary": "Esta cifra supone el mayor dato desde 1980 y un aumento del 21,4% respecto a 2024, año en el que se registraron 998 muertes.",
+    "published": "Mon, 21 Dec 2026 16:11:13 +0100",
+    "source": "20 Minutos",
+    "score": 3
+  },
+  {
+    "title": "Del freno a los desahucios al control de precios, las medidas de vivienda que tienen los días contados",
+    "link": "https://www.infolibre.es/economia-y-sociedad/vivienda/le-queda-prorroga-alquileres-freno-desahucios_1_2242875.html",
+    "summary": "La regulación sobre vivienda que planea el nuevo Gobierno comienza por las derogaciones. Desaparecerán, previsiblemente, tanto la ley de vivienda de 2023 como el real decreto ley que entró en vigor el pasado mes de octubre y se convalidó el 12 de noviembre ante la Diputación Permanente del Congreso.",
+    "published": "Mon, 21 Dec 2026 05:00:43 +0000",
+    "source": "InfoLibre",
+    "score": 3
+  },
+  {
+    "title": "Eslovenia lidera en 2026 la clasificación de economías de la OCDE de 'The Economist'",
+    "link": "https://es.euronews.com/2026/12/21/slovenia-lidera-en-2026-la-clasificacion-de-economias-de-la-ocde-de-the-economist",
+    "summary": "Grecia y Portugal, antiguos países rescatados, entraron en el top cinco, mientras que Alemania, antes símbolo de disciplina fiscal, cayó hacia el fondo.",
+    "published": "Mon, 21 Dec 2026 15:30:53 +0100",
+    "source": "Euronews ES",
+    "score": 3
+  },
+  {
+    "title": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en el último Consejo de Ministros del año",
+    "link": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
+    "summary": "El penúltimo Consejo de Ministros de la 'era Sánchez' aprueba varios reales decretos leyes que tendrá que votar el nuevo Pleno, que se constituye el miércoles. Alberto González Amador recurrirá el perdón a Álvaro García Ortiz.",
+    "published": "Mon, 21 Dec 2026 12:33:58 +0100",
+    "source": "Expansión Economía",
     "score": 3
   },
   {
@@ -24,6 +72,14 @@
     "score": 3
   },
   {
+    "title": "Los 68 días de huelga madrileña, símbolo de una educación pública al límite: “Estoy tirando de ahorros desde hace semanas”",
+    "link": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html",
+    "summary": "EL PAÍS acompaña a un profesor en las movilizaciones que forman parte del paro docente más largo de la historia en la región: “Exigimos que el dinero público vaya a la pública”",
+    "published": "Sun, 20 Dec 2026 04:30:01 GMT",
+    "source": "El País Educación",
+    "score": 3
+  },
+  {
     "title": "Dos meses de la huelga educativa más larga de la historia en Madrid que sigue sin tener solución",
     "link": "https://elpais.com/espana/madrid/2026-12-14/dos-meses-de-la-huelga-educativa-mas-larga-de-la-historia-en-madrid-que-sigue-sin-tener-solucion.html",
     "summary": "Cuando se cumplen sesenta días desde que se iniciara el conflicto, la Consejería de Educación no ha dado ningún paso para sentarse a negociar la tabla reivindicativa con los convocantes. Más de 30.000 personas volvieron a salir a las calles ayer en Madrid en defensa de la educación pública",
@@ -32,10 +88,34 @@
     "score": 3
   },
   {
-    "title": "GRÁFICO | ¿En qué se nos va el día a los españoles? Minuto a minuto",
-    "link": "https://www.europapress.es/sociedad/noticia-grafico-nos-va-dia-espanoles-minuto-minuto-20261219095946.html",
-    "summary": "El Instituto Nacional de Estadística (INE) ha publicado esta semana la 'Encuesta de empleo del tiempo 2024-2025', la primera en quince años, elaborada con los diarios de más de 34.000 personas de diez años o más que anotaron sus actividades cada diez minutos durante una jornada completa entre noviem",
-    "published": "Sat, 19 Dec 2026 08:59:46 GMT",
+    "title": "Familias descubren nuevas tradiciones al pasar las fiestas navideñas con alumnos internacionales: \"Muy multicultural\"",
+    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-familias-descubren-nuevas-tradiciones-pasar-fiestas-navidenas-alumnos-internacionales-muy-multicultural-20261219104446.html",
+    "summary": "Compartir las fiestas navideñas con un estudiante internacional permite descubrir nuevas tradiciones culturales y formas de entender la familia.\n\n   En los programas de intercambio cultural de AFS Intercultura España, organización educativa internacional que promueve oportunidades de aprendizaje int",
+    "published": "Sat, 19 Dec 2026 09:44:46 GMT",
+    "source": "Europa Press Educación",
+    "score": 3
+  },
+  {
+    "title": "El Gobierno en funciones aprueba un real decreto ley sobre el  del IVA de RTVE que deberá convalidar el próximo Congreso",
+    "link": "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html",
+    "summary": "El Consejo de Ministros en funciones ha aprobado este lunes un Real Decreto-Ley para \"garantizar la prestación del servicio público\" encomendado a RTVE y resolver el litigio sobre el IVA, como ha dado a conocer la ministra de Inclusión, Seguridad Social y Migraciones y portavoz del Gobierno en funci",
+    "published": "Mon, 21 Dec 2026 11:53:05 GMT",
+    "source": "Europa Press Sociedad",
+    "score": 3
+  },
+  {
+    "title": "Lotería de Navidad 2026: qué probabilidad tienes de ganar el Gordo según los décimos que tengas | GRÁFICOS",
+    "link": "https://www.europapress.es/sociedad/noticia-loteria-navidad-2026-probabilidad-tienes-ganar-gordo-decimos-tengas-graficos-20261221101152.html",
+    "summary": "¿Cuáles son los números que más veces han salido en la Lotería de Navidad? Las estadísticas históricas del Sorteo Extraordinario de Navidad muestran que algunas cifras y terminaciones han resultado premiadas con mayor frecuencia que otras. Sin embargo, más allá de cualquier creencia o superstición, ",
+    "published": "Mon, 21 Dec 2026 09:11:52 GMT",
+    "source": "Europa Press Sociedad",
+    "score": 3
+  },
+  {
+    "title": "España supera el medio millón de migrantes con autorización de residencia por arraigo tras crecer un 36,6% en un año",
+    "link": "https://www.europapress.es/epsocial/migracion/noticia-espana-supera-medio-millon-migrantes-autorizacion-residencia-arraigo-crecer-366-ano-20261221124552.html",
+    "summary": "&nbsp;&nbsp;&nbsp;España contabiliza un total de 512.745 extranjeros con una autorización de residencia por arraigo en vigor a 30 de septiembre de 2026, lo que supone un incremento del 36,6% respecto a la misma fecha del año anterior.",
+    "published": "Mon, 21 Dec 2026 11:45:52 GMT",
     "source": "Europa Press Sociedad",
     "score": 3
   },
@@ -48,115 +128,51 @@
     "score": 3
   },
   {
-    "title": "¿Utilizas la IA en el aula? Esta plataforma reúne formación y recursos para docentes",
-    "link": "https://www.educaciontrespuntocero.com/formacion-docente/microsoft-elevate-for-educators/",
-    "summary": "Microsoft Elevate for Educators ofrece formación, recursos prácticos y acceso a una comunidad internacional de más de 100.000 docentes para ayudar al profesorado a desarrollar competencias y aplicar la IA en la educación.",
-    "published": "Thu, 17 Dec 2026 09:00:00 +0000",
-    "source": "Educación 3.0",
-    "score": 3
-  },
-  {
-    "title": "El año terrible de los cubanos: “Tengo 80 años y nunca vi nada parecido”",
-    "link": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html",
-    "summary": "Los alimentos se han encarecido, muchas familias sobreviven con la ayuda de la diáspora, el sector privado prospera y la isla es más dependiente de Estados Unidos",
-    "published": "Sun, 20 Dec 2026 04:40:00 GMT",
-    "source": "El País",
-    "score": 2
-  },
-  {
-    "title": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
-    "link": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
-    "summary": "Bruselas ya avisó de un posible expediente a España por el aumento del gasto público",
-    "published": "20 Dec 2026 06:00:00 +0100",
-    "source": "La Vanguardia",
-    "score": 2
-  },
-  {
-    "title": "Portugal activa el IVA 0 para 44 alimentos básicos: así quedan sus precios... y así se comparan con España",
-    "link": "https://www.20minutos.es/internacional/portugal-activa-iva-0-para-44-alimentos-basicos-asi-quedan-sus-precios-asi-se-comparan-con-espana_5119811_0.html",
-    "summary": "Lo de la inflación disparada es un hecho en toda Europa, también en nuestro vecino Portugal. Allí, el IPC, el Índice de Precios al Consumo, bajó hasta...",
-    "published": "Tue, 18 Apr 2023 16:43:30 +0200",
+    "title": "Lotería de Navidad 2026, en directo: a qué hora empieza el sorteo del Gordo, hasta cuándo se puede comprar y últimas noticias",
+    "link": "https://www.20minutos.es/nacional/loteria-navidad-directo-cambios-sorteo-horario-gordo-ultimas-noticias_7071816_6.html",
+    "summary": "A pocas horas de que comience el Sorteo Extraordinario de Lotería de Navidad 2026, te contamos todas las novedades y cambios de este año.",
+    "published": "Mon, 21 Dec 2026 10:53:47 +0100",
     "source": "20 Minutos",
     "score": 2
   },
   {
-    "title": "EEUU registra 22 muertes por sarampión en 2026, cinco de ellas en la última semana",
-    "link": "https://www.20minutos.es/internacional/eeuu-registra-22-muertes-por-sarampion-2026-cinco-ellas-ultima-semana_7075814_0.html",
-    "summary": "Los contagios superan los 9.200, la cifra más alta en 35 años, mientras cae la vacunación infantil y aumentan los brotes en varios estados.",
-    "published": "Sun, 20 Dec 2026 11:39:08 +0100",
-    "source": "20 Minutos",
-    "score": 2
-  },
-  {
-    "title": "Para qué sirve viajar",
-    "link": "https://www.infolibre.es/tintalibre/sirve-viajar_1_2242055.html",
-    "summary": "A menudo me pregunto por qué nos implicamos emocionalmente en conflictos distantes, que no nos afectan directamente y cuyos desarrollos escapan completamente a nuestro control. Por qué nos vinculamos simbólicamente con colectivos victimizados cuyas banderas exhibimos en nuestras redes sociales o en ",
-    "published": "Sun, 20 Dec 2026 05:00:54 +0000",
-    "source": "InfoLibre",
-    "score": 2
-  },
-  {
-    "title": "Simulación del sorteo de Lotería de Navidad 2026: ¿Qué número saldrá según la IA?",
-    "link": "https://es.euronews.com/2026/12/20/simulacion-del-sorteo-de-loteria-de-navidad-2026-que-numero-saldra-segun-la-ia",
-    "summary": "Desde 'Euronews' les acercamos un simulador del sorteo del Gordo de Navidad. En él podrán ver qué números saldrían y qué premios podrían obtener. En nuestra primera ejecución el número que la IA ha predicho que va a salir es el: 43.721.",
-    "published": "Sun, 20 Dec 2026 12:00:39 +0100",
+    "title": "El piloto francés Killian Rousseau gana la Drone Racing World Cup en Macau",
+    "link": "https://es.euronews.com/video/2026/12/21/el-piloto-frances-killian-rousseau-gana-la-drone-racing-world-cup-en-macau",
+    "summary": "Pilotos internacionales compitieron con drones iluminados con neón en Macao, donde el campeón francés Killian Rousseau ganó la categoría abierta de la Copa del Mundo de Carreras de Drones 2026.",
+    "published": "Mon, 21 Dec 2026 17:17:20 +0100",
     "source": "Euronews ES",
     "score": 2
   },
   {
-    "title": "Últimas noticias | 20 diciembre 2026 - Mediodía",
-    "link": "https://es.euronews.com/video/2026/12/20/ultimas-noticias-20-diciembre-2026-mediodia",
-    "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 20 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes.",
-    "published": "Sun, 20 Dec 2026 12:00:28 +0100",
+    "title": "Agredido en la calle Carlos Mazón, el expresidente valenciano al que muchos señalan por la DANA",
+    "link": "https://es.euronews.com/2026/12/21/agredido-calle-carlos-mazon-expresidente-valenciano-dana",
+    "summary": "El exdirigente del PP fue trasladado a un hospital para evaluar las lesiones tras recibir varios golpes en la cabeza. Mazón dimitió en noviembre de 2025 tras las críticas por su gestión de las inundaciones de octubre de 2024.",
+    "published": "Mon, 21 Dec 2026 16:20:32 +0100",
     "source": "Euronews ES",
     "score": 2
   },
   {
-    "title": "El Govern estima que las exportaciones catalanas crecerán un 3% y batirán otro récord",
-    "link": "https://www.expansion.com/catalunya/2026/12/20/govern-estima-exportaciones-catalanas-creceran-3-batiran-record.html",
-    "summary": "El gobierno catalán estima que las exportaciones catalanas crecerán un 3% en 2026 y superarán, por cuarto año consecutivo, los 100.000 millones de euros, con lo que alcanzarán un nuevo máximo histórico.",
-    "published": "Sun, 20 Dec 2026 12:57:22 +0100",
-    "source": "Expansión",
+    "title": "Los 20 mejores álbumes de 2026: Fontaines D.C., Phoebe Bridgers y Agnes Obel encabezan la lista del año",
+    "link": "https://es.euronews.com/2026/12/21/los-mejores-discos-de-2026-segun-euronews-culture-fontaines-dc-lidera-la-lista",
+    "summary": "Acompáñanos mientras repasamos nuestros favoritos y contamos hasta el Mejor Álbum de 2026. ¿Cuántas de nuestras elecciones has escuchado?",
+    "published": "Mon, 21 Dec 2026 15:28:11 +0100",
+    "source": "Euronews ES",
     "score": 2
   },
   {
-    "title": "La huelga ferroviaria en Portugal acumula más de 1.300 cancelaciones",
-    "link": "https://www.expansion.com/empresas/transporte/2026/12/20/huelga-ferroviaria-portugal-acumula-1-300-cancelaciones.html",
-    "summary": "La huelga de los maquinistas de la compañía ferroviaria estatal Comboios de Portugal (CP) ha provocado la cancelación de más de 1.300 trenes entre el viernes y el sábado, en un conflicto laboral que amenaza con complicar los desplazamientos de miles de portugueses en vísperas de Navidad.",
-    "published": "Sun, 20 Dec 2026 11:04:25 +0100",
-    "source": "Expansión",
+    "title": "Piragüistas desafían los potentes rápidos del río Nujiang en China",
+    "link": "https://es.euronews.com/video/2026/12/21/piraguistas-desafian-los-potentes-rapidos-del-rio-nujiang-en-china",
+    "summary": "Canoístas de 26 países desafiaron potentes rápidos en el río Nujiang de China en el Tiger Leaping Challenge, que clausuró el open de aguas bravas 2026.",
+    "published": "Mon, 21 Dec 2026 15:09:22 +0100",
+    "source": "Euronews ES",
     "score": 2
   },
   {
-    "title": "Los economistas piden reducir el peso del IRPF como puntal para sostener el gasto público",
-    "link": "https://www.expansion.com/economia/2026/12/18/economistas-piden-reducir-peso-irpf-puntal-sostener-gasto-publico.html",
-    "summary": "Seis de cada diez euros de incremento recaudatorio corresponden al IRPF y a las cotizaciones. Fedea y el Consejo General de Economistas señalan el gasto en pensiones y la productividad como claves para sostener las cuentas.",
-    "published": "Fri, 18 Dec 2026 23:28:23 +0100",
-    "source": "Expansión Economía",
-    "score": 2
-  },
-  {
-    "title": "Luz verde de la Asamblea de Madrid a los Presupuestos de 2027, con un gasto récord de 32.911 millones",
-    "link": "https://www.expansion.com/economia/2026/12/18/luz-verde-asamblea-madrid-presupuestos-2027-gasto-record-32-911-millones.html",
-    "summary": "La Comunidad de Madrid pone el broche a la legislatura con los Presupuestos más altos de su historia, que crecen un 7,3% respecto a las Cuentas de este año y ponen el acento en las políticas sociales y las rebajas de impuestos.",
-    "published": "Fri, 18 Dec 2026 13:03:40 +0100",
-    "source": "Expansión Economía",
-    "score": 2
-  },
-  {
-    "title": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
-    "link": "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
-    "summary": "La institución mantiene su previsión de crecimiento en el 2,6% para este año y en el 2,2% para 2027 y mejora sus perspectivas de inflación, que sitúa en el 3,8% este año y en 3,2% el que viene, una y cinco décimas menos. Anticipa una gradual desaceleración del empleo.",
-    "published": "Fri, 18 Dec 2026 12:00:26 +0100",
-    "source": "Expansión Economía",
-    "score": 2
-  },
-  {
-    "title": "El BCE cumple y avisa de lo que está por llegar",
-    "link": "https://www.expansion.com/opinion/2026/12/18/bce-cumple-avisa-llegar.html",
-    "summary": "Fráncfort agrava sus previsiones: ya no espera lograr la estabilidad de los precios hasta 2029",
-    "published": "Fri, 18 Dec 2026 11:45:29 +0100",
-    "source": "Expansión Economía",
+    "title": "Cuando desahucian a una familia, también se desahucia a niñas y niños",
+    "link": "https://elpais.com/educacion/2026-12-21/cuando-desahucian-a-una-familia-tambien-se-desahucia-a-ninas-y-ninos.html",
+    "summary": "La pérdida de la vivienda no termina en la puerta de casa: entra en las aulas, condiciona el aprendizaje y amenaza el derecho a la educación de la infancia",
+    "published": "Mon, 21 Dec 2026 13:50:46 GMT",
+    "source": "El País Educación",
     "score": 2
   },
   {
@@ -165,14 +181,6 @@
     "summary": "El rector da este paso, que seguirán otras universidades públicas andaluzas, tras rechazar el reparto presupuestario que apenas cubre el déficit de 44 millones que arrastran los nueve centros de estudios superiores",
     "published": "Fri, 18 Dec 2026 08:06:39 GMT",
     "source": "El País Educación",
-    "score": 2
-  },
-  {
-    "title": "Familias descubren nuevas tradiciones al pasar las fiestas navideñas con alumnos internacionales: \"Muy multicultural\"",
-    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-familias-descubren-nuevas-tradiciones-pasar-fiestas-navidenas-alumnos-internacionales-muy-multicultural-20261219104446.html",
-    "summary": "&nbsp;&nbsp;&nbsp;Compartir las fiestas navideñas con un estudiante internacional permite descubrir nuevas tradiciones culturales y formas de entender la familia.",
-    "published": "Sat, 19 Dec 2026 09:44:46 GMT",
-    "source": "Europa Press Educación",
     "score": 2
   },
   {
@@ -192,139 +200,155 @@
     "score": 2
   },
   {
-    "title": "Santed toma posesión como rector de la UNED: \"Una universidad a distancia no debe ser una universidad distante\"",
-    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-santed-toma-posesion-rector-uned-universidad-distancia-no-debe-ser-universidad-distante-20261214185326.html",
-    "summary": "Miguel Ángel Santed Germán ha tomado posesión como rector de la UNED con el compromiso de avanzar en la transformación tecnológica de la universidad sin perder la cercanía con los estudiantes.",
-    "published": "Mon, 14 Dec 2026 17:53:26 GMT",
-    "source": "Europa Press Educación",
+    "title": "Televisiones y radios ofrecen este martes especiales con motivo de la celebración del sorteo de Navidad 2026",
+    "link": "https://www.europapress.es/sociedad/noticia-televisiones-radios-ofrecen-martes-especiales-motivo-celebracion-sorteo-navidad-2026-20261221150206.html",
+    "summary": "Distintas televisiones y radios nacionales emitirán una programación especial este martes 22 de diciembre para ofrecer a los espectadores y oyentes el Sorteo Extraordinario de la Lotería de Navidad, que se celebra en el Teatro Real de Madrid, con la ineludible presencia de las niñas y niños de la Re",
+    "published": "Mon, 21 Dec 2026 14:02:06 GMT",
+    "source": "Europa Press Sociedad",
     "score": 2
   },
   {
-    "title": "Remigración = deportación = limpieza étnica",
-    "link": "https://elpais.com/ideas/2026-12-20/remigracion-deportacion-limpieza-etnica.html",
-    "summary": "Vox usa eufemismos porque es consciente del rechazo que generan sus propuestas",
-    "published": "Sun, 20 Dec 2026 04:30:00 GMT",
+    "title": "Un total de 20.031 migrantes han retornado o sido devueltos de Ceuta a Marruecos desde la entrada masiva",
+    "link": "https://www.europapress.es/epsocial/migracion/noticia-total-20031-migrantes-ceuta-retornado-sido-devueltos-marruecos-20261221144725.html",
+    "summary": "Un total de 20.031 personas migrantes han retornado o han sido devueltas de Ceuta a Marruecos desde la entrada masiva del 30 y 31 de julio de 2026, según ha indicado el ministro de Política Territorial y Memoria Democrática en funciones, Ángel Víctor Torres, este lunes, en una rueda de prensa tras l",
+    "published": "Mon, 21 Dec 2026 13:47:25 GMT",
+    "source": "Europa Press Sociedad",
+    "score": 2
+  },
+  {
+    "title": "Crecen un 11,8% las denuncias por violencia de género en el tercer trimestre y un 9,6% las víctimas, según CGPJ",
+    "link": "https://www.europapress.es/epsocial/igualdad/noticia-crecen-118-denuncias-violencia-genero-tercer-trimestre-96-victimas-cgpj-20261221104516.html",
+    "summary": "Los órganos judiciales de toda España recibieron entre el 1 de julio y el 30 de septiembre un total de 59.556 denuncias por violencia de género, lo que supone un incremento del 11,8% respecto al mismo periodo de 2025, mientras que el número de mujeres que figuran como víctimas creció un 9,61%, hasta",
+    "published": "Mon, 21 Dec 2026 09:45:16 GMT",
+    "source": "Europa Press Sociedad",
+    "score": 2
+  },
+  {
+    "title": "El 75% del profesorado europeo está preocupado por los riesgos de la IA en la educación",
+    "link": "https://www.educaciontrespuntocero.com/noticias/profesorado-europeo-riesgos-de-la-ia-en-la-educacion-2026/",
+    "summary": "Casi dos tercios de los docentes prevén utilizar IA para preparar sus clases, pero solo el 16% cree que estas herramientas mejorarán el aprendizaje del alumnado, según una encuesta realizada por Sanoma Learning.",
+    "published": "Mon, 21 Dec 2026 13:00:00 +0000",
+    "source": "Educación 3.0",
+    "score": 2
+  },
+  {
+    "title": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
+    "link": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
+    "summary": "Los populares y la extrema derecha alejan la posibilidad de llegar al día 23, en el que se constituyen las Cortes, con un acuerdo programático",
+    "published": "Mon, 21 Dec 2026 15:13:55 GMT",
     "source": "El País",
     "score": 1
   },
   {
-    "title": "Envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%",
-    "link": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html",
-    "summary": "El déficit público es otro de los retos que tendrá que abordar el futuro gobierno",
-    "published": "20 Dec 2026 06:00:00 +0100",
-    "source": "La Vanguardia",
+    "title": "Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
+    "link": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
+    "summary": "Vox califica de “tomadura de pelo” la decisión, mientras que desde Frente Amplio consideran que “contribuye a restituir la dignidad” de García Ortiz",
+    "published": "Mon, 21 Dec 2026 13:28:58 GMT",
+    "source": "El País",
     "score": 1
   },
   {
-    "title": "La guerra castiga la vida en Ormuz: debacle económica en la zona rica de Irán",
-    "link": "https://www.lavanguardia.com/internacional/20261220/11712894/costa-irani-estrecho-ormuz-teme-mas-dano-economico-misiles.html",
-    "summary": "Bandar Abas sobrevive al bloqueo estadounidense con el puerto parado y los alimentos un 148% más caros que hace un año",
-    "published": "20 Dec 2026 06:00:00 +0100",
-    "source": "La Vanguardia",
-    "score": 1
-  },
-  {
-    "title": "El ICE se prepara para la detención de miles de refugiados somalíes por orden de Trump",
-    "link": "https://www.20minutos.es/internacional/ice-se-prepara-para-detencion-miles-refugiados-somalies-por-orden-trump_7075837_0.html",
-    "summary": "La medida podría afectar a unos 5.400 somalíes sin residencia permanente o que han perdido su protección temporal. La congresista Ilhan Omar denuncia su carácter racista.",
-    "published": "Sun, 20 Dec 2026 13:05:48 +0100",
+    "title": "Muere otra bebé por hipotermia en Gaza y ya son cinco los fallecidos por frío este invierno",
+    "link": "https://www.20minutos.es/internacional/muere-otra-bebe-por-hipotermia-gaza-ya-son-cuatro-los-fallecidos-por-frio-este-invierno_7075887_0.html",
+    "summary": "Cerca de 1,4 millones de gazatíes siguen viviendo en tiendas de campaña y refugios, mientras la ONU alerta de que 295.000 hogares necesitan ayuda para afrontar el invierno.",
+    "published": "Sun, 20 Dec 2026 17:32:48 +0100",
     "source": "20 Minutos",
     "score": 1
   },
   {
-    "title": "Al menos tres muertos y 20 heridos en varios ataques aéreos rusos contra Zaporiyia",
-    "link": "https://www.20minutos.es/internacional/menos-tres-muertos-20-heridos-varios-ataques-aereos-rusos-contra-zaporiyia_7075828_0.html",
-    "summary": "Los bombardeos han causado incendios y daños en edificios residenciales, mientras los servicios de emergencia advierten de que el balance de víctimas podría aumentar.",
-    "published": "Sun, 20 Dec 2026 12:25:22 +0100",
+    "title": "El Gobierno retira las Medallas del Trabajo a Pilar Primo de Rivera, hermana del fundador de Falange, y a otras figuras del franquismo",
+    "link": "https://www.20minutos.es/nacional/gobierno-retira-las-medallas-merito-trabajo-6-figuras-represion-franquista_7076231_0.html",
+    "summary": "El Ministerio de Yolanda Díaz vincula a esas figuras \"con los valores antidemocráticos de la dictadura\".",
+    "published": "Mon, 21 Dec 2026 14:25:09 +0100",
     "source": "20 Minutos",
     "score": 1
   },
   {
-    "title": "La guerra sucia del PP contra el independentismo catalán y Podemos sigue impune tras la sentencia de Kitchen",
-    "link": "https://www.eldiario.es/politica/guerra-sucia-pp-independentismo-catalan-sigue-impune-sentencia-kitchen_1_13748277.html",
-    "summary": "La Audiencia Nacional condena al exministro del Interior de Rajoy, a su 'número dos' y a dos comisarios que también actuaron para sabotear el proceso soberanista y un acuerdo de gobierno en 2016 entre el partido de Iglesias y el PSOE, operaciones que apenas se han investigado'Las tres guerras sucias",
-    "published": "Sat, 19 Dec 2026 20:41:40 +0000",
+    "title": "El PP presidirá el Congreso y el Senado tras llegar a su primer acuerdo con Vox",
+    "link": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
+    "summary": "El Partido Popular y Vox continúan negociando para el acuerdo programático, cuya fecha límite Feijóo marcó en el próximo 23 de diciembreEl PP dice que el indulto al ex fiscal general es un “desprecio” a la Justicia: “Un Gobierno de Feijóo no indultará corruptos”\n\n        El Partido Popular y Vox cie",
+    "published": "Mon, 21 Dec 2026 12:51:00 +0000",
     "source": "elDiario",
     "score": 1
   },
   {
-    "title": "Manuela Bergerot: \"La única propuesta que tiene Ayuso para Madrid es reventar la convivencia\"",
-    "link": "https://www.eldiario.es/madrid/manuela-bergerot-unica-propuesta-ayuso-madrid-reventar-convivencia_1_13740386.html",
-    "summary": "La portavoz de Más Madrid analiza los resultados tras las elecciones generales y apuesta por \"superar el sanchismo\" de cara a las próximas autonómicas de mayo con \"liderazgos corales\": \"La izquierda tiene la tarea de volver a tener conversaciones difíciles\"Entrevista completa en vídeoLa ley del suel",
-    "published": "Sat, 19 Dec 2026 20:41:41 +0000",
+    "title": "El PP dice que el indulto al ex fiscal general es un \"desprecio\" a la Justicia: \"Un Gobierno de Feijóo no indultará corruptos\"",
+    "link": "https://www.eldiario.es/politica/pp-dice-indulto-ex-fiscal-general-desprecio-justicia-gobierno-feijoo-no-indultara-corruptos_1_13750990.html",
+    "summary": "Borja Sémper califica de \"gravedad extrema\" la decisión del Gobierno en funciones de indultar a Álvaro García Ortiz: \"Les hubiera bastado con decir 'es de los nuestros, por eso le indultamos'\", asegura el portavoz El Gobierno indulta al ex fiscal general y afirma que actuó para “preservar el prestig",
+    "published": "Mon, 21 Dec 2026 12:42:38 +0000",
     "source": "elDiario",
     "score": 1
   },
   {
-    "title": "Opacidad y eufemismos para maquillar la ola de ciberataques: \"La IA está exponiendo las vergüenzas de todos\"",
-    "link": "https://www.eldiario.es/tecnologia/opacidad-eufemismos-maquillar-ola-ciberataques-ia-exponiendo-verguenzas_1_13743828.html",
-    "summary": "Las notificaciones de brechas de datos se triplican en el último año, en parte por el uso de la IA, aunque los expertos avisan de que muchas se habrían evitado \"arreglando cosas básicas\"GLS denuncia un ciberataque que ha extraído direcciones, números de teléfono y nombres de destinatarios de envíos\n",
-    "published": "Sat, 19 Dec 2026 17:15:40 +0000",
-    "source": "elDiario",
-    "score": 1
-  },
-  {
-    "title": "JD Vance desafía a quienes le abucheaban en un acto de la organización fundada por Charlie Kirk: \"Moved el culo y venid a hablar cara a cara\"",
-    "link": "https://www.eldiario.es/internacional/jd-vance-desafia-le-abucheaban-acto-organizacion-fundada-charlie-kirk-moved-culo-venid-hablar-cara-cara_1_13749068.html",
-    "summary": "El vicepresidente de EEUU se enfrenta a un frío recibimiento en la convención anual de Turning Point USA mientras intenta animar al público MAGA tras las derrotas en las elecciones de mitad de legislaturaLa rebelión en el Congreso por los archivos de Epstein y el caso Nvidia evidencian la pérdida de",
-    "published": "Sun, 20 Dec 2026 01:12:55 +0000",
-    "source": "elDiario",
-    "score": 1
-  },
-  {
-    "title": "De la censura a los docentes a la 'limpieza étnica' de Vox: qué hay en juego tras el 29N en ‘Trabajo, ¿luego existo?’",
-    "link": "https://www.infolibre.es/politica/censura-docentes-limpieza-etnica-vox-hay-juego-29n-trabajo-luego-existo_1_2242990.html",
-    "summary": "La actualidad no da tregua. Las calles, tampoco. Llegamos al tercer programa de Trabajo, ¿luego existo? tras el triunfo de las derechas en las urnas, pero con las reivindicaciones de quienes siguen defendiendo sus derechos intactas. Abordamos el cambio de ciclo político, la huelga general del pasado",
-    "published": "Sun, 20 Dec 2026 05:00:55 +0000",
+    "title": "El PP ostentará las presidencias del Congreso y el Senado, tras acordarlo con Vox",
+    "link": "https://www.infolibre.es/politica/pp-ostentara-presidencias-congreso-senado-acordarlo-vox_1_2243063.html",
+    "summary": "Este lunes VOX y PP han alcanzado un acuerdo en el ámbito parlamentario para que los populares se queden con las presidencias del Congreso y del Senado. También han acordado que la formación ultra tenga representación en ambas mesas, \"como corresponde a la tercera fuerza parlamentaria y poniendo fin",
+    "published": "Mon, 21 Dec 2026 13:06:02 +0000",
     "source": "InfoLibre",
     "score": 1
   },
   {
-    "title": "Un edificio de la Alianza Francesa en Dnipro queda dañado por un dron ruso en la guerra en Ucrania",
-    "link": "https://es.euronews.com/2026/12/20/un-edificio-de-la-alianza-francesa-en-dnipro-queda-danado-por-un-dron-ruso-en-la-guerra-en",
-    "summary": "Un bombardeo ruso causó importantes daños materiales en el centro de la Alianza Francesa y en un centro de arte contemporáneo de Dnipro. El ataque tuvo lugar en la noche del viernes al sábado.",
-    "published": "Sun, 20 Dec 2026 12:07:11 +0100",
+    "title": "PP y Vox convierten en ley la ‘prioridad nacional’ en Castilla y León pese al aviso de Bruselas",
+    "link": "https://www.infolibre.es/politica/pp-vox-convierten-ley-prioridad-nacional-castilla-leon-pese-aviso-bruselas_1_2243059.html",
+    "summary": "En plenas negociaciones nacionales para la investidura de Alberto Núñez Feijóo, el Partido Popular acepta trasladar a la legislación autonómica las exigencias de la extrema derecha en materia migratoria pese a las advertencias de Bruselas. Los grupos parlamentarios de PP y Vox han registrado este lu",
+    "published": "Mon, 21 Dec 2026 12:29:20 +0000",
+    "source": "InfoLibre",
+    "score": 1
+  },
+  {
+    "title": "Una década de maniobras y presiones para tapar la corrupción del PP",
+    "link": "https://www.infolibre.es/politica/decada-maniobras-presiones-tapar-corrupcion-pp_1_2242894.html",
+    "summary": "La Operación Kitchen es el último capítulo de una estrategia perfectamente definida para echar paladas de tierra sobre la corrupción del PP. Un plan que se ha articulado desde fuera y dentro de las instituciones, con una utilización partidista y un manoseo más que evidente de los recursos públicos. ",
+    "published": "Sun, 20 Dec 2026 18:20:08 +0000",
+    "source": "InfoLibre",
+    "score": 1
+  },
+  {
+    "title": "De Parmigiano a mortadela: el Farm Bill de EE.UU. convierte en genéricos nombres DOP italianos",
+    "link": "https://es.euronews.com/2026/12/21/de-parmigiano-a-mortadela-el-farm-bill-de-eeuu-convierte-en-genericos-nombres-dop-italiano",
+    "summary": "La ley aprobada por Cámara y Senado de EE. UU. pone en riesgo las denominaciones de origen protegidas: los productores podrán hacer quesos con nombres italianos y exportarlos. Lollobrigida: «La UE debe proteger los productos DOP»",
+    "published": "Mon, 21 Dec 2026 16:45:11 +0100",
     "source": "Euronews ES",
     "score": 1
   },
   {
-    "title": "El precio en origen del aceite de oliva sigue hundiéndose con una caída del 41% en el último año",
-    "link": "https://www.expansion.com/empresas/distribucion/2026/12/20/precio-origen-aceite-oliva-sigue-hundiendose-caida-41-ultimo-ano.html",
-    "summary": "Los precios en origen del aceite de oliva siguen su tendencia a la baja y están ya muy por debajo del umbral de rentabilidad, con un desplome del 41,25% respecto a las cotizaciones de hace un año.",
-    "published": "Sun, 20 Dec 2026 13:41:51 +0100",
+    "title": "Eurojust ayudará a Serbia a investigar las explosiones que causaron 16 muertos en una fábrica de municiones",
+    "link": "https://es.euronews.com/2026/12/21/eurojust-ayudara-a-serbia-a-investigar-las-explosiones-que-causaron-16-muertos-en-una-fabr",
+    "summary": "Un equipo de expertos y fiscales de Eurojust llegará el lunes a Serbia para ayudar a investigar las explosiones en la fábrica de municiones Prva Iskra, que causaron 16 muertos y más de 1.700 heridos. Las autoridades no descartan ninguna hipótesis, incluido un posible sabotaje.",
+    "published": "Mon, 21 Dec 2026 16:43:01 +0100",
+    "source": "Euronews ES",
+    "score": 1
+  },
+  {
+    "title": "Tras la captura de Maduro, Groenlandia elaboró un plan por si EE.UU. secuestraba a su primer ministro",
+    "link": "https://es.euronews.com/2026/12/21/tras-la-captura-de-maduro-groenlandia-elaboro-un-plan-por-si-eeuu-secuestraba-a-su-primer-",
+    "summary": "El presidente estadounidense Donald Trump insistió repetidamente en que Washington necesitaba el territorio autónomo danés por motivos estratégicos, lo que desencadenó meses de tensiones con Dinamarca, aliada de la OTAN, y preocupación en toda Europa.",
+    "published": "Mon, 21 Dec 2026 15:13:12 +0100",
+    "source": "Euronews ES",
+    "score": 1
+  },
+  {
+    "title": "La UE revisará los acuerdos de libre comercio para erradicar las barreras ocultas",
+    "link": "https://www.expansion.com/economia/financial-times/2026/12/21/ue-revisara-acuerdos-libre-comercio-erradicar-barreras-ocultas.html",
+    "summary": "Maroš Šefčovič afirma que Bruselas quiere evitar que se repita con otros países el déficit diario de 1.000 millones de euros que registra con China.",
+    "published": "Mon, 21 Dec 2026 14:45:58 +0100",
     "source": "Expansión",
     "score": 1
   },
   {
-    "title": "Irán busca rutas alternativas para exportar petróleo ante el bloqueo naval de EEUU",
-    "link": "https://www.expansion.com/economia/2026/12/20/iran-busca-rutas-alternativas-exportar-petroleo-bloqueo-naval-eeuu.html",
-    "summary": "El presidente iraní, Masud Pezeshkian, ha afirmado este domingo que su Gobierno busca rutas alternativas para exportar petróleo, casi una semana después de que Teherán anunciara que había comenzado a tomar medidas para romper el bloqueo naval estadounidense, que ha dificultado las ventas de crudo, u",
-    "published": "Sun, 20 Dec 2026 12:40:24 +0100",
+    "title": "El negocio deportivo de Tiger Woods y Rory McIlroy llega a los 1.200 millones de dólares",
+    "link": "https://www.expansion.com/economia/financial-times/2026/12/21/negocio-deportivo-tiger-woods-rory-mcilroy-llega-1-200-millones-dolares.html",
+    "summary": "TMRW Sports cierra una nueva ronda de financiación mientras impulsa ligas de golf y fútbol americano con formatos innovadores.",
+    "published": "Mon, 21 Dec 2026 14:03:28 +0100",
     "source": "Expansión",
     "score": 1
   },
   {
-    "title": "Las empresas se enfrentan a sanciones si no cuentan con un plan de movilidad sostenible",
-    "link": "https://www.expansion.com/sostenibilidad/2026/12/20/empresas-enfrentan-sanciones-cuentan-plan-movilidad-sostenible.html",
-    "summary": "Las empresas y entidades públicas con centros de trabajo de más de 200 empleados, o con 100 trabajadores por turno, están obligadas desde este mes de diciembre a tener un Plan de Movilidad Sostenible, una exigencia que genera dudas y cuyo incumplimiento puede acarrear sanciones y otras consecuencias",
-    "published": "Sun, 20 Dec 2026 12:09:25 +0100",
-    "source": "Expansión",
-    "score": 1
-  },
-  {
-    "title": "La empresa cierra sin pagar las nóminas ni la indemnización: el Estatuto de los Trabajadores obliga al Fogasa a pagarlas, con estos límites",
-    "link": "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html",
-    "summary": "El Fondo de Garantía Social se hará cargo de las indemnizaciones a percibir de los trabajadores cuyas empresas hayan cerrado.",
-    "published": "Sat, 19 Dec 2026 10:08:00 +0100",
-    "source": "Expansión Economía",
-    "score": 1
-  },
-  {
-    "title": "Trenes, vivienda... y regeneración",
-    "link": "https://www.expansion.com/economia/politica/2026/12/18/trenes-vivienda-regeneracion.html",
-    "summary": "",
-    "published": "Fri, 18 Dec 2026 23:39:16 +0100",
-    "source": "Expansión Economía",
+    "title": "Olentzero: Meet the Basque version of Santa Claus",
+    "link": "https://www.thelocal.es/20191216/navidad-meet-the-basque-version-of-santa-claus",
+    "summary": "Move over Santa because there's a pipe-smoking, beret wearing, more rugged version of you living in northern Spain.",
+    "published": "Mon, 16 Dec 2019 09:32:22 +0100",
+    "source": "The Local ES",
     "score": 1
   },
   {
@@ -352,6 +376,14 @@
     "score": 1
   },
   {
+    "title": "Luis Garicano, nombrado catedrático de Economía de IE University",
+    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-luis-garicano-nombrado-catedratico-economia-ie-university-20261221103538.html",
+    "summary": "IE University ha anunciado la incorporación de Luis Garicano como Catedrático de Economía de la institución. Este nombramiento refuerza el Departamento de Economía de IE y se enmarca en la estrategia más amplia de la institución que prevé, entre otras iniciativas, la incorporación de más de 200 nuev",
+    "published": "Mon, 21 Dec 2026 09:35:38 GMT",
+    "source": "Europa Press Educación",
+    "score": 1
+  },
+  {
     "title": "El Gobierno japonés lanza una convocatoria de becas para que universitarios y profesores españoles se formen en Japón",
     "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-gobierno-japones-lanza-convocatoria-becas-universitarios-profesores-espanoles-formen-japon-20261218145714.html",
     "summary": "El Gobierno de Japón ha lanzado una nueva convocatoria de becas de estudios japoneses (Nikken) y de formación de profesores (Kyoken) para 2027, según ha informado su embajada en España.",
@@ -376,22 +408,6 @@
     "score": 1
   },
   {
-    "title": "Alumnos de entre 11 y 14 años aprenderán a desmontar la desinformación científica con la nueva edición de Cazabulos",
-    "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-alumnos-11-14-anos-aprenderan-desmontar-desinformacion-cientifica-nueva-edicion-cazabulos-20261214131537.html",
-    "summary": "El Consejo Superior de Investigaciones Científicas (CSIC) y Big Van Ciencia ponen en marcha una nueva edición del programa Cazabulos, la iniciativa anima a estudiantes de 1º y 2º de la ESO, así como a sus equivalentes en países latinoamericanos, a implicarse en la detección de bulos científicos en r",
-    "published": "Mon, 14 Dec 2026 12:15:37 GMT",
-    "source": "Europa Press Educación",
-    "score": 1
-  },
-  {
-    "title": "Rego tacha la \"remigración\" de concepto \"obsceno\", \"racista\" y \"fascista\" y acusa a Feijóo de \"blanquearlo\"",
-    "link": "https://www.europapress.es/epsocial/migracion/noticia-rego-tacha-remigracion-concepto-obsceno-racista-fascista-acusa-feijoo-blanquearlo-20261220123258.html",
-    "summary": "&nbsp;&nbsp;&nbsp;Advierte de que la \"prioridad nacional\" esconde una hoja de ruta \"autoritaria\" y pide \"rigor\" al PP sobre el retorno de menores",
-    "published": "Sun, 20 Dec 2026 11:32:58 GMT",
-    "source": "Europa Press Sociedad",
-    "score": 1
-  },
-  {
     "title": "He probado unos auriculares que traducen conversaciones, llamadas y vídeos",
     "link": "https://www.educaciontrespuntocero.com/tecnologia/timekettle-livetalk-opiniones-auriculares-traductores/",
     "summary": "Los Timekettle LiveTalk prometen traducir conversaciones en 54 idiomas, interpretar llamadas y hasta ayudarnos a entender vídeos. Pero ¿hasta qué punto cumplen lo que prometen?",
@@ -400,18 +416,10 @@
     "score": 1
   },
   {
-    "title": "Más tecnología no siempre equivale a un mejor aprendizaje",
-    "link": "https://www.educaciontrespuntocero.com/opinion/mas-tecnologia-no-siempre-equivale-a-un-mejor-aprendizaje/",
-    "summary": "La incorporación de dispositivos digitales y herramientas de IA plantea nuevos retos educativos. Sarah Henkelmann-Hillebrand, responsable de educación en Epson Europe, reflexiona sobre cómo integrarlas con criterio pedagógico y priorizar el aprendizaje.",
-    "published": "Thu, 17 Dec 2026 11:00:00 +0000",
-    "source": "Educación 3.0",
-    "score": 1
-  },
-  {
-    "title": "Luis Argüello, presidente de los obispos: “¿Remigración? ¿Cómo se le va a decir a alguien que se vaya? A veces ni siquiera se sabe de dónde han llegado”",
-    "link": "https://elpais.com/sociedad/2026-12-19/luis-arguello-presidente-de-los-obispos-remigracion-como-se-le-va-a-decir-a-alguien-que-se-vaya-a-veces-ni-siquiera-se-sabe-de-donde-han-llegado.html",
-    "summary": "El líder de la Conferencia Episcopal Española dice, en una entrevista con EL PAÍS, que le gustaría que la sociedad considerara los 105.000 abortos que se llevan a cabo cada año “un drama insoportable”",
-    "published": "Sat, 19 Dec 2026 16:36:27 GMT",
+    "title": "España se estanca en la lucha contra los gases de efecto invernadero a las puertas de la irrupción de Vox en el Gobierno",
+    "link": "https://elpais.com/clima-y-medio-ambiente/2026-12-21/espana-se-estanca-en-la-lucha-contra-los-gases-de-efecto-invernadero-a-las-puertas-de-la-irrupcion-de-vox-en-el-gobierno.html",
+    "summary": "Un estudio del BC3 advierte de que el país se aleja de sus objetivos climáticos mientras aumenta la incertidumbre por el impacto de la entrada de la ultraderecha en el Gobierno",
+    "published": "Mon, 21 Dec 2026 04:30:01 GMT",
     "source": "El País Sociedad",
     "score": 1
   },
@@ -424,395 +432,443 @@
     "score": 1
   },
   {
-    "title": "La primera reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz",
-    "link": "https://www.20minutos.es/nacional/las-primeras-imagenes-reunion-para-traspaso-poderes-que-se-celebra-moncloa_7074937_0.html",
-    "summary": "El PP apunta no obstante a la \"buena disposición del Gobierno\" y todas las partes se citan el próximo martes para abordar cuestiones pendientes sobre economía y política exterior.",
-    "published": "Thu, 17 Dec 2026 17:44:46 +0100",
+    "title": "Luis Argüello, presidente de los obispos: “¿Remigración? ¿Cómo se le va a decir a alguien que se vaya? A veces ni siquiera se sabe de dónde han llegado”",
+    "link": "https://elpais.com/sociedad/2026-12-19/luis-arguello-presidente-de-los-obispos-remigracion-como-se-le-va-a-decir-a-alguien-que-se-vaya-a-veces-ni-siquiera-se-sabe-de-donde-han-llegado.html",
+    "summary": "El líder de la Conferencia Episcopal Española dice, en una entrevista con EL PAÍS, que le gustaría que la sociedad considerara los 105.000 abortos que se llevan a cabo cada año “un drama insoportable”",
+    "published": "Sat, 19 Dec 2026 16:36:27 GMT",
+    "source": "El País Sociedad",
+    "score": 1
+  },
+  {
+    "title": "Enrique Arnaldo, magistrado del TC: \"La posición del Constitucional como árbitro ha quedado cuestionada a ojos de la ciudadanía\"",
+    "link": "https://www.20minutos.es/nacional/enrique-arnaldo-magistrado-tc-posicion-constitucional-como-arbitro-ha-quedado-cuestionada-ojos-ciudadania_7074427_0.html",
+    "summary": "El magistrado del Constitucional y catedrático de Derecho ha publicado el libro 'El deporte en la literatura' (Espasa). Cree que el tribunal debe hacer el \"esfuerzo de recuperar la posición institucional\" que, a su juicio, ha perdido en los últimos años.",
+    "published": "Mon, 21 Dec 2026 05:00:00 +0100",
     "source": "20 Minutos Nacional",
     "score": 1
   },
   {
-    "title": "La construcción de viviendas coge ritmo con un 18% más de pisos terminados aunque los protegidos no alcanzan los 6.000",
-    "link": "https://www.20minutos.es/nacional/construccion-viviendas-coge-ritmo-con-un-18-mas-pisos-terminados-aunque-los-protegidos-no-alcanzan-los-6-000_7074806_0.html",
-    "summary": "Entre julio y septiembre se iniciaron 32.175 viviendas libres, el mayor volumen para un tercer trimestre desde 2008.",
-    "published": "Fri, 18 Dec 2026 05:00:00 +0100",
-    "source": "20 Minutos Nacional",
-    "score": 1
-  },
-  {
-    "title": "La subida de la inflación empuja al BCE a nuevas alzas de tipos en 2027 que encarecerán más las hipotecas",
-    "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-respalda-nuevas-alzas-tipos-2027-que-encareceran-mas-las-hipotecas_7075053_0.html",
-    "summary": "\"Quienes están endeudados, especialmente los hipotecados, afrontarán una tendencia al alza en el coste de la financiación\", apuntan los expertos.",
-    "published": "Fri, 18 Dec 2026 05:00:00 +0100",
-    "source": "20 Minutos Nacional",
-    "score": 1
-  },
-  {
-    "title": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
-    "link": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
-    "summary": "El Gobierno tiene a punto los argumentos jurídicos para aplicar la medida a García Ortiz, a la espera de la decisión de Sánchez. El Consejo de Ministros del lunes prorrogará medidas sociales",
-    "published": "Sun, 20 Dec 2026 04:30:01 GMT",
+    "title": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
+    "link": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
+    "summary": "García Ortiz agradece a Pedro Sánchez y a Félix Bolaños la decisión e insiste en que ejerció su responsabilidad “defendiendo al Estado de derecho”",
+    "published": "Mon, 21 Dec 2026 11:38:00 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
-    "link": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html",
-    "summary": "La jefa de gabinete del líder del PP ha mantenido un perfil discreto durante dos décadas. De familia humilde, es periodista y adquiere un papel político de primer nivel con el traspaso de poderes tras una legislatura como diputada de perfil bajo",
-    "published": "Sun, 20 Dec 2026 04:30:01 GMT",
+    "title": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+    "link": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
+    "summary": "El Ejecutivo en funciones argumenta que la finalidad de la conducta sancionada era “preservar el prestigio” de la Fiscalía y que “la respuesta penal, aun siendo técnicamente correcta, podría resultar materialmente desproporcionada”",
+    "published": "Mon, 21 Dec 2026 07:59:32 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
-    "link": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html",
-    "summary": "Kiko Méndez-Monasterio, asesor y empresario, fichó para Vox a esta exdirectiva de la COPE",
-    "published": "Sun, 20 Dec 2026 04:30:01 GMT",
+    "title": "Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?",
+    "link": "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html",
+    "summary": "El Ejecutivo alega que el ex fiscal general actuó para “preservar el buen nombre de la institución” y que la pena “podría resultar materialmente desproporcionada”",
+    "published": "Mon, 21 Dec 2026 12:59:59 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Anatomía del gran agobio: el ‘no me da la vida’ que nos consume día a día",
-    "link": "https://elpais.com/salud-y-bienestar/2026-12-20/anatomia-del-gran-agobio-el-no-me-da-la-vida-que-nos-consume-dia-a-dia.html",
-    "summary": "Una cuarta parte de las mujeres se declara estresada en España ante la cantidad de tareas, según una encuesta del INE que también retrata un país con más tiempo libre. Los expertos explican esta paradoja apuntando a las altas expectativas autoimpuestas y la multitarea",
-    "published": "Sun, 20 Dec 2026 04:30:01 GMT",
+    "title": "Alberto González Amador recurrirá el indulto al ex fiscal general del Estado",
+    "link": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html",
+    "summary": "El abogado de la expareja de Ayuso tiene dos meses para recurrir, pero no agotará el plazo. Defiende que no hay razones de justicia ni equidad en el perdón",
+    "published": "Mon, 21 Dec 2026 08:48:19 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox",
-    "link": "https://elpais.com/espana/2026-12-20/del-gran-reseteo-a-la-iberosfera-asi-son-las-ideas-y-los-socios-internacionales-de-vox.html",
-    "summary": "Abascal, que en plena negociación con el PP prodiga mensajes en clave europea, defiende una UE limitada y destaca incluso entre sus pares por su seguidismo a Trump. Vox ha logrado ser un nexo de la familia ultra entre Europa y América",
-    "published": "Sun, 20 Dec 2026 04:30:01 GMT",
+    "title": "Un juez, un banquero, un cantaor: medio millar de indultos concedidos en tiempo de descuento",
+    "link": "https://elpais.com/espana/2026-12-21/un-juez-un-banquero-un-cantaor-medio-millar-de-indultos-concedidos-en-tiempo-de-descuento.html",
+    "summary": "Todos los gobiernos en funciones han firmado medidas de gracia, salvo el último de Rajoy y los de Sánchez",
+    "published": "Mon, 21 Dec 2026 08:01:02 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Las investigaciones sobre la financiación de Vox y Alvise Pérez derriban el eje de su discurso populista: salvar al pueblo de las “élites corruptas”",
-    "link": "https://elpais.com/espana/2026-12-20/las-investigaciones-sobre-la-financiacion-de-vox-y-alvise-perez-derriban-el-eje-de-su-discurso-populista-salvar-al-pueblo-de-las-elites-corruptas.html",
-    "summary": "Las contradicciones en el discurso de la extrema derecha afloran en plenas negociaciones para conformar el nuevo gobierno",
-    "published": "Sun, 20 Dec 2026 04:30:01 GMT",
+    "title": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
+    "link": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
+    "summary": "El Ejecutivo en funciones ha anunciado que también concederá la medida de gracia al maquinista del tren Alvia accidentado en 2013 y a un ciudadano con una pena de ocho meses de prisión por un delito de resistencia a la autoridad",
+    "published": "Mon, 21 Dec 2026 15:42:14 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
-    "link": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
-    "summary": "Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado, mientras siguen abiertas las negociaciones en secreto sobre el programa y la composición del Gobierno",
-    "published": "Sun, 20 Dec 2026 04:30:01 GMT",
+    "title": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
+    "link": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
+    "summary": "Francisco Garzón no tendrá que entrar en prisión. El Gobierno atiende antes del traspaso de poderes los informes favorables del juzgado y la fiscalía",
+    "published": "Mon, 21 Dec 2026 16:30:43 GMT",
     "source": "El País",
     "score": 0
   },
   {
-    "title": "Presión sobre las negociaciones PP-Vox",
-    "link": "https://www.lavanguardia.com/economia/20261220/11712953/presion-sobre-negociaciones-pp-vox.html",
+    "title": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
+    "link": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
+    "summary": "El PP presidirá ambas cámaras, donde la derecha tiene mayoría absoluta, y Vox tendrá presencia en las respectivas mesas",
+    "published": "21 Dec 2026 13:38:50 +0100",
+    "source": "La Vanguardia",
+    "score": 0
+  },
+  {
+    "title": "El Gobierno asume que el PP “genera ruido” con el traspaso para tapar sus negociaciones con Vox",
+    "link": "https://www.lavanguardia.com/politica/20261221/11714072/gobierno-asume-pp-genera-ruido-traspaso-tapar-negociaciones-vox.html",
+    "summary": "El Consejo de Ministros de Sánchez aún prevé mantener una última reunión en enero antes de la investidura de Feijóo, “para dejarlo todo cerrado”",
+    "published": "21 Dec 2026 14:15:42 +0100",
+    "source": "La Vanguardia",
+    "score": 0
+  },
+  {
+    "title": "Sin luz ni taquígrafos",
+    "link": "https://www.lavanguardia.com/politica/20261221/11713424/luz-taquigrafos.html",
     "summary": "",
-    "published": "20 Dec 2026 06:00:00 +0100",
+    "published": "21 Dec 2026 06:00:00 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Netanyahu lleva a las calles la campaña contra el nuevo gobierno de Eisenkot",
-    "link": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html",
-    "summary": "La policía cargó contra una multitud de personas que se manifestaban de manera violenta en Tel Aviv",
-    "published": "20 Dec 2026 00:36:01 +0100",
-    "source": "La Vanguardia",
-    "score": 0
-  },
-  {
-    "title": "Los árabes palestinos en Israel: un caso de ceguera ideológica ‘woke’",
-    "link": "https://www.lavanguardia.com/internacional/20261220/11712956/arabes-palestinos-israel-caso-ceguera-ideologica-woke.html",
+    "title": "Todos quieren ser Sánchez",
+    "link": "https://www.lavanguardia.com/politica/20261221/11713398/todos-quieren-sanchez.html",
     "summary": "",
-    "published": "20 Dec 2026 06:00:00 +0100",
+    "published": "21 Dec 2026 06:00:00 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "La Iglesia, voz alternativa",
-    "link": "https://www.lavanguardia.com/opinion/20261220/11712955/iglesia-voz-alternativa.html",
-    "summary": "El nuevo arzobispo de Barcelona, Octavi Vilà, apeló ayer al compromiso con pobres y migrantes",
-    "published": "20 Dec 2026 00:05:00 +0100",
+    "title": "El Gobierno indulta a García Ortiz por la “desproporción del daño reputacional”",
+    "link": "https://www.lavanguardia.com/politica/20261221/11713652/bolanos-propone-indulto-garcia-ortiz-desproporcionado-dano-reputacional-sufrido.html",
+    "summary": "El ejecutivo en funciones aprueba medida de gracia parcial para el exfiscal general del Estado por la respuesta “penalmente infrecuente” del Tribunal Supremo a la filtración pública de un documento",
+    "published": "21 Dec 2026 09:00:00 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "La fecha del relevo de Sánchez eleva la tensión en las federaciones del PSOE",
-    "link": "https://www.lavanguardia.com/politica/20261220/11712924/fecha-relevo-sanchez-eleva-tension-territorios-psoe.html",
-    "summary": "La búsqueda del consenso entre las federaciones demora la propuesta de Armengol",
-    "published": "20 Dec 2026 06:00:00 +0100",
+    "title": "González Amador recurrirá el indulto y el Supremo lo analizará",
+    "link": "https://www.lavanguardia.com/politica/20261221/11713782/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo.html",
+    "summary": "La Sala de lo Contencioso-Administrativo del Alto Tribunal estudiará el real decreto que apruebe el Consejo de Ministros",
+    "published": "21 Dec 2026 10:10:47 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Illa tiende la mano a Feijóo",
-    "link": "https://www.lavanguardia.com/politica/20261220/11712874/illa-tiende-mano-feijoo.html",
-    "summary": "",
-    "published": "20 Dec 2026 06:00:00 +0100",
+    "title": "Agreden al expresidente valenciano Carlos Mazón en el centro de Alicante",
+    "link": "https://www.lavanguardia.com/local/valencia/20261221/11714093/agreden-expresidente-valenciano-carlos-mazon-centro-alicante.html",
+    "summary": "El exjefe del Consell ha sido trasladado a un centro hospitalario para comprobar su estado de salud y ha presentado denuncia en ante la Policía Nacional&nbsp;",
+    "published": "21 Dec 2026 14:59:38 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Hay un plan para cargarse la UE",
-    "link": "https://www.lavanguardia.com/politica/20261220/11712959/hay-plan-cargarse-ue.html",
-    "summary": "",
-    "published": "20 Dec 2026 06:00:00 +0100",
+    "title": "El Gobierno concede el indulto parcial al maquinista del Alvia de Angrois",
+    "link": "https://www.lavanguardia.com/vida/20261221/11713766/gobierno-concede-indulto-parcial-maquinista-alvia-angrois.html",
+    "summary": "La medida, adoptada por “razones de justicia y equidad”, evita su entrada en prisión",
+    "published": "21 Dec 2026 10:01:36 +0100",
     "source": "La Vanguardia",
     "score": 0
   },
   {
-    "title": "Última hora de la borrasca Diane, en directo | El temporal golpea España con vientos, lluvia y nieve: hay un desaparecido, cuatro heridos y varias comunidades en aviso rojo",
-    "link": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-    "summary": "Última hora de la borrasca Diane y sus efectos en la Península.",
-    "published": "Sat, 19 Dec 2026 16:30:49 +0100",
+    "title": "'El Ruso' encabeza los 10 fugitivos más buscados en España con solo una mujer en la lista",
+    "link": "https://www.lavanguardia.com/vida/20261221/11713844/ruso-encabeza-10-fugitivos-mas-buscados-espana-mujer-lista.html",
+    "summary": "La Policía Nacional solicita colaboración ciudadana para encontrar estos delincuentes “extremadamente peligrosos y violentos” con distintos perfiles: asesinos, agresores sexuales o narcotraficantes, entre ellos",
+    "published": "21 Dec 2026 11:22:17 +0100",
+    "source": "La Vanguardia",
+    "score": 0
+  },
+  {
+    "title": "El tranvía de la Diagonal podría incumplir gravemente la normativa",
+    "link": "https://www.lavanguardia.com/local/barcelona/20261221/11712900/tranvia-diagonal-incumplir-gravemente-normativa.html",
+    "summary": "El PP detecta anomalías en la aprobación del proyecto y advierte de su posible nulidad",
+    "published": "21 Dec 2026 06:00:00 +0100",
+    "source": "La Vanguardia",
+    "score": 0
+  },
+  {
+    "title": "Condenan a cadena perpetua a Philip Young por drogar y abusar de su mujer durante 13 años en el primer 'caso Pelicot' de Inglaterra",
+    "link": "https://www.20minutos.es/internacional/condenan-cadena-perpetua-philip-young-por-drogar-abusar-su-mujer-durante-13-anos-primer-caso-pelicot-inglaterra_7076281_0.html",
+    "summary": "Young mantuvo una imagen de marido y trabajador ejemplar durante 13 años mientras drogaba a su entonces esposa, Joanne Young, para que otros hombres abusaran sexualmente de ella.",
+    "published": "Mon, 21 Dec 2026 16:19:44 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "El mapa de todos los municipios donde ha caído el 'Gordo' de la Lotería de Navidad",
-    "link": "https://www.20minutos.es/loterias/loteria-navidad/mapa-todos-los-municipios-donde-ha-caido-gordo-loteria-navidad_7074377_0.html",
-    "summary": "Ávila es la única capital en la que nunca ha caído el 'Gordo'. Pero esto tiene una explicación: cuanto mayor sea la cantidad de números vendidos, mayor será la probabilidad.",
-    "published": "Sun, 20 Dec 2026 12:21:19 +0100",
+    "title": "Moncloa pide \"respeto\" al PP tras el indulto a García Ortiz: \"Ya dijimos que acatábamos la sentencia, pero que no la compartíamos\"",
+    "link": "https://www.20minutos.es/nacional/moncloa-pide-respeto-pp-tras-indulto-garcia-ortiz-ya-dijimos-que-acatabamos-sentencia-pero-que-no-compartiamos_7076215_0.html",
+    "summary": "El Gobierno asegura que no acepta \"lecciones de nadie\" después de que el PP haya calificado de \"vergonzosa\" la decisión.",
+    "published": "Mon, 21 Dec 2026 16:19:27 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "\"Destruir el procedimiento del hermano\", las anotaciones del empresario Pérez Dolset en poder de la UCO",
-    "link": "https://www.20minutos.es/nacional/destruir-procedimiento-hermano-las-anotaciones-empresario-perez-dolset-poder-uco_7075824_0.html",
-    "summary": "La Guardia Civil ha remitido al juez Pedraz un nuevo oficio en el que expone el contenido completo de dos anotaciones del empresario, imputado en el caso Leire.",
-    "published": "Sun, 20 Dec 2026 12:19:00 +0100",
+    "title": "La Audiencia de Madrid pide al juzgado del caso 'Begoña Gómez' corregir \"deficiencias\" en el sumario antes del juicio",
+    "link": "https://www.20minutos.es/nacional/audiencia-madrid-pide-juzgado-caso-begona-gomez-corregir-deficiencias-sumario-antes-juicio_7076203_0.html",
+    "summary": "La justicia madrileña pide la numeración correcta del sumario, \"expurgar las declaraciones incorporadas al testimonio\" e incluir \"las piezas separadas de situación personal y de responsabilidad civil\", entre otras \"subsanaciones\".",
+    "published": "Mon, 21 Dec 2026 15:47:42 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Qué hacer si tu décimo de Lotería de Navidad está roto, dañado o deteriorado",
-    "link": "https://www.20minutos.es/loterias/loteria-navidad/debo-hacer-decimo-loteria-navidad-roto-deteriorado-danado_5662289_0.html",
-    "summary": "Hay una serie de recomendaciones que seguir si te toca un décimo roto o dañado en la Lotería de Navidad.",
-    "published": "Tue, 16 Dec 2025 10:50:44 +0100",
+    "title": "Indulto a García Ortiz, en directo | El PP asegura que en el gobierno de Feijóo no habrá indultos para \"corruptos\"",
+    "link": "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+    "summary": "Reacciones al indulto del fiscal general Álvaro García Ortiz y el último Consejo de Ministros del Gobierno en funciones, que aprueba un nuevo escudo social.",
+    "published": "Mon, 21 Dec 2026 07:55:35 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "Los archivos de Epstein podrían contener un vídeo sexual explícito del príncipe Andrés, según el 'Daily Mail'",
-    "link": "https://www.20minutos.es/internacional/archivos-epstein-podrian-contener-video-sexual-explicito-principe-andres-segun-daily-mail_7075816_0.html",
-    "summary": "Virginia Giuffre, la mujer que supuestamente fue agredida sexualmente por el hermano de Carlos III cuando era menor de edad, dice que su encuentro sexual fue \"grabado en vídeo\".",
-    "published": "Sun, 20 Dec 2026 12:02:00 +0100",
+    "title": "El Gobierno da por superada la crisis en Ceuta pese a que aún quedan más de 7.000 inmigrantes",
+    "link": "https://www.20minutos.es/nacional/gobierno-da-por-superada-crisis-ceuta-pese-que-aun-quedan-mas-7-000-inmigrantes_7076113_0.html",
+    "summary": "Más de 20.000 personas han retornado a Marruecos y se han desmantelado tres de los centros de acogida que se habilitaron de forma extraordinaria, aunque en la ciudad autónoma quedan sobre todo menores no acompañados, unos 4.000.",
+    "published": "Mon, 21 Dec 2026 14:37:42 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "JD Vance es fuertemente abucheado en un evento conservador en Arizona: \"Sé que hay mucha gente frustrada\"",
-    "link": "https://www.20minutos.es/internacional/jd-vance-fuertemente-abucheado-evento-conservador-arizona-se-mucha-gente-frustrada_7075805_0.html",
-    "summary": "El vicepresidente de Estados Unidos participó en un acto de Turning Point USA, la organización fundada por el agitador conservador Charlie Kirk.",
-    "published": "Sun, 20 Dec 2026 11:31:20 +0100",
+    "title": "Las víctimas del accidente del Alvia reciben con indiferencia el indulto al maquinista: \"La responsabilidad está mucho más arriba\"",
+    "link": "https://www.20minutos.es/nacional/las-victimas-accidente-alvia-reciben-con-indiferencia-indulto-maquinista-responsabilidad-esta-mucho-mas-arriba_7076210_0.html",
+    "summary": "El portavoz de la Plataforma de Víctimas afirma que su entrada o no en prisión \"no aporta absolutamente nada a la seguridad ferroviaria\".",
+    "published": "Mon, 21 Dec 2026 13:57:11 +0100",
     "source": "20 Minutos",
     "score": 0
   },
   {
-    "title": "El PP planea renovar el Constitucional con candidatos de perfil duro tras años de insultos al tribunal",
-    "link": "https://www.eldiario.es/politica/pp-planea-renovar-constitucional-candidatos-perfil-duro-anos-insultos-tribunal_1_13729351.html",
-    "summary": "Las asambleas autonómicas controladas por los de Alberto Núñez Feijóo proponen que el Senado prolongue el mandato de José María Macías e incluir a la fiscal conservadora Cristina Dexeus, el catedrático Roberto Blanco o Sara Sieira, letrada mayor de la Cámara Alta, mientras el PSOE apuesta por un ex ",
-    "published": "Sat, 19 Dec 2026 20:41:41 +0000",
+    "title": "El Gobierno indulta al ex fiscal general y afirma que actuó para “preservar el prestigio” de la Fiscalía",
+    "link": "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html",
+    "summary": "El Ejecutivo en funciones aprueba un perdón parcial más simbólico que práctico y reduce a un mes la pena de inhabilitación que resta por cumplir a García OrtizEl Gobierno indultará este lunes al ex fiscal general del Estado\n\n        El Gobierno en funciones concede este lunes el indulto al ex fiscal",
+    "published": "Mon, 21 Dec 2026 08:00:02 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "M. Rajoy o alguien de su entorno",
-    "link": "https://www.eldiario.es/blog/el-boletin-del-director/m-rajoy-alguien-entorno_132_13748065.html",
-    "summary": "'El boletín del director' es una carta semanal de Ignacio Escolar exclusiva para socios y socias de elDiario.es. Si tú también lo quieres leer y recibir cada sábado en tu buzón, hazte socio o socia\n        Se acercan las cenas de Navidad y, con ellas, el cu&ntilde;ado. Ese que ya tiene preparada la ",
-    "published": "Sat, 19 Dec 2026 07:39:10 +0000",
+    "title": "Caso fiscal general: indultada la verdad, el bulo sigue impune",
+    "link": "https://www.eldiario.es/politica/caso-fiscal-general-indultada-bulo-sigue-impune_129_13745624.html",
+    "summary": "La medida de gracia a favor de Álvaro García Ortiz hace justicia un año después mientras el doble fraude fiscal del exnovio de Ayuso sigue pendiente de juicioEl Gobierno indultará este lunes al ex fiscal general del Estado\n        Pocas veces un indulto hizo tanta justicia. El &uacute;ltimo consejo ",
+    "published": "Mon, 21 Dec 2026 05:01:22 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "El PSOE discute la sucesión de Sánchez con más líderes territoriales a favor de abordar ya el congreso extraordinario",
-    "link": "https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html",
-    "summary": "Andalucía, Murcia, Canarias, Madrid, Navarra y Euskadi apuestan por no alargar la interinidad en el liderazgo del partido más allá de febrero, una postura que comparten otras federaciones que, sin embargo, prefieren no mostar aún su cartas; Asturias, La Rioja, Castilla-La Mancha y Castilla y León se",
-    "published": "Sat, 19 Dec 2026 20:41:41 +0000",
+    "title": "El ex fiscal general agradece su indulto al Gobierno: \"Una reparación simbólica a un fallo profundamente injusto\"",
+    "link": "https://www.eldiario.es/politica/ex-fiscal-general-agradece-indulto-gobierno-reparacion-simbolica-fallo-profundamente-injusto_1_13750240.html",
+    "summary": "Álvaro García Ortiz reacciona a la medida de gracia: \"Ejercí mis responsabilidades como fiscal general del Estado con la convicción de estar cumpliendo mis obligaciones y defendiendo al Estado de derecho, a la institución y a todos y cada uno de los fiscales\"El Gobierno indulta al ex fiscal general ",
+    "published": "Mon, 21 Dec 2026 11:35:45 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "Negociando cómo perseguir a los inmigrantes",
-    "link": "https://www.eldiario.es/blog/politica-para-supervivientes/negociando-perseguir-inmigrantes_132_13747308.html",
-    "summary": "'Política para supervivientes' es una carta semanal de Iñigo Sáenz de Ugarte exclusiva para socios y socias de elDiario.es con historias sobre política nacional. Si tú también lo quieres leer y recibir cada domingo en tu buzón, hazte socio, hazte socia de elDiario.es\n        Martin Sellner est&aacut",
-    "published": "Sun, 20 Dec 2026 07:12:52 +0000",
+    "title": "González Amador recurrirá el indulto del Gobierno al ex fiscal general",
+    "link": "https://www.eldiario.es/politica/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo_1_13750381.html",
+    "summary": "La expareja de Ayuso impugnará el rea decreto ante la Sala de lo Contencioso-Administrativo del Tribunal Supremo El Gobierno indulta al ex fiscal general y afirma que actuó para “preservar el prestigio” de la Fiscalía\n\n        Alberto Gonz&aacute;lez Amador, expareja de la presidenta madrile&ntilde;",
+    "published": "Mon, 21 Dec 2026 10:08:15 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "Cómo Bristol se convirtió en la capital europea de la ketamina: “Es como un pulpo que te asfixia lentamente”",
-    "link": "https://www.eldiario.es/internacional/theguardian/bristol-convirtio-capital-europea-ketamina-pulpo-asfixia-lentamente_1_13744823.html",
-    "summary": "Esta droga potencialmente mortal se ha extendido tanto en esta ciudad del suroeste de Inglaterra que a veces se la conoce como 'cristal de Bristol'. ¿Por qué se ha disparado el consumo de ketamina en Bristol y qué revela sobre una crisis de alcance internacional?El médico que introdujo la ketamina c",
-    "published": "Sat, 19 Dec 2026 20:41:42 +0000",
+    "title": "El indulto a García Ortiz: una buena noticia para despedir el año",
+    "link": "https://www.eldiario.es/contracorriente/indulto-garcia-ortiz-buena-noticia-despedir-ano_132_13750588.html",
+    "summary": "Hasta la sentencia del Tribunal Constitucional no habrá una reparación total. Pero estoy seguro de que el hecho de que el Gobierno haya aprobado el indulto es una buena noticia a ex fiscal general del Estado, a su familia, a sus amigos y a todos los ciudadanos españoles que creemos en la democraciaE",
+    "published": "Mon, 21 Dec 2026 12:11:33 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "'La bola negra' reina en unos Premios Forqué que coronan a Bardem y Victoria Luengo por 'El ser querido'",
-    "link": "https://www.eldiario.es/cultura/bola-negra-reina-premios-forque-coronan-bardem-victoria-luengo-querido_1_13749095.html",
-    "summary": "'El castillo' se ha alzado como la mejor serie de ficción, que también ha conseguido un galardón para su protanista Raúl Arévalo. Carmen Machi ha conseguido el premio a mejor intérprete femenina en serie por 'Celeste''El castillo', Raúl Arévalo y Carmen Machi triunfan entre las series de los Premios",
-    "published": "Sun, 20 Dec 2026 07:11:39 +0000",
+    "title": "Ayuso carga contra el indulto al ex fiscal general: \"Es una deriva propia de regímenes autoritarios\"",
+    "link": "https://www.eldiario.es/madrid/ayuso-carga-indulto-ex-fiscal-general-deriva-propia-regimenes-autoritarios_1_13750572.html",
+    "summary": "La presidenta de la Comunidad de Madrid comparece en una declaración institucional sin preguntas de la prensa para criticar la medida del Gobierno al ex fiscal general, condenado por la difusión de la confesión de Alberto González Amador, ex pareja de AyusoEl Gobierno indulta al ex fiscal general y ",
+    "published": "Mon, 21 Dec 2026 11:19:01 +0000",
     "source": "elDiario",
     "score": 0
   },
   {
-    "title": "Anatomía de una reconstrucción: la izquierda ante la autocrítica y el reto de volver a ilusionar",
-    "link": "https://www.infolibre.es/politica/anatomia-reconstruccion-izquierda-autocritica-reto-volver-ilusionar_1_2242973.html",
-    "summary": "¿Existe alguna posibilidad, por pequeña que sea, de salvar a la izquierda? La adaptación de una de las frases más icónicas de la inolvidable Marisa Paredes en La flor de mi secreto, de Almodóvar, resume bien la pregunta que sobrevuela el espacio progresista español —entendido desde el PSOE hasta los",
-    "published": "Sat, 19 Dec 2026 18:20:20 +0000",
+    "title": "El Gobierno concede el indulto parcial para el maquinista del Alvia y evita su ingreso en prisión",
+    "link": "https://www.eldiario.es/galicia/gobierno-concede-indulto-parcial-maquinista-alvia-evita-ingreso-prision_1_13749880.html",
+    "summary": "La medida de gracia conmuta la pena privativa de libertad por otra de dos años, por lo que Francisco José Garzón Amo evitará la cárcelLas víctimas del Alvia, desoladas tras la absolución del excargo de Adif: “Terrible para los que viajaban en el tren y para la sociedad”\n        El Consejo de Ministr",
+    "published": "Mon, 21 Dec 2026 08:30:00 +0000",
+    "source": "elDiario",
+    "score": 0
+  },
+  {
+    "title": "Rueda ve con buenos ojos el indulto al maquinista de Angrois, mientras critica el del ex fiscal general",
+    "link": "https://www.eldiario.es/galicia/rueda-ve-buenos-ojos-indulto-maquinista-angrois-critica-ex-fiscal-general_1_13751521.html",
+    "summary": "El presidente de la Xunta considera que el de García Ortiz \"no tiene un pase\", mientras que el de Garzón Amo cree que tiene justificación humanitaria El Gobierno concede el indulto parcial para el maquinista del Alvia y evita su ingreso en prisión\n\n        La posibilidad de conceder indultos a perso",
+    "published": "Mon, 21 Dec 2026 15:16:48 +0000",
+    "source": "elDiario",
+    "score": 0
+  },
+  {
+    "title": "El Gobierno indulta al ex fiscal general del Estado “por razones de justicia y equidad”",
+    "link": "https://www.infolibre.es/politica/gobierno-indultara-lunes-ex-fiscal-general-razones-justicia-equidad_1_2243024.html",
+    "summary": "El Consejo de Ministros ha firmado este lunes un indulto parcial para Álvaro García Ortiz, ex fiscal general del Estado, según ha podido confirmar infoLibre de fuentes de La Moncloa. El indulto es parcial porque es el único que se puede conceder en los casos en los que el tribunal sentenciador ha in",
+    "published": "Sun, 20 Dec 2026 21:38:53 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "¿Es segura la caja fuerte digital? Así contribuye la IA al robo de datos y a crear estafas personalizadas",
-    "link": "https://www.infolibre.es/economia-y-sociedad/segura-caja-fuerte-digital-contribuye-ia-robo-datos-crear-estafas-personalizadas_1_2242969.html",
-    "summary": "En enero, Endensa quedó expuesta a un ciberataque; entre abril y mayo, Basic-Fit, Booking, Inditex, Iberdrola o Naturgy sufrieron brechas de seguridad y secuestros de datos. En noviembre y diciembre les ha ocurrido lo mismo a Quirónsalud, Sanitas, SEUR, Aena o Renfe y, en las últimas dos semanas, ha",
-    "published": "Sat, 19 Dec 2026 18:20:21 +0000",
+    "title": "Una condena inédita por tratar de salvar la reputación de la Fiscalía frente a los bulos de Ayuso",
+    "link": "https://www.infolibre.es/justicia/condena-inedita-tratar-salvar-reputacion-fiscalia-frente-bulos-ayuso_1_2242847.html",
+    "summary": "Un supuesto delito de revelación de datos reservados —algo que en las filtraciones periodísticas los tribunales siempre archivan por falta de autor conocido— justificó diligencias insólitas. El instructor, Ángel Hurtado, mandó a la UCO a la sede de la Fiscalía General del Estado para registrarla y c",
+    "published": "Mon, 21 Dec 2026 05:00:42 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "Mateo Balín: “Al Gobierno en funciones no le queda otra que conceder el indulto a Álvaro García Ortiz”",
-    "link": "https://www.infolibre.es/como-lo-ve/mateo-balin-gobierno-funciones-no-le-queda-conceder-indulto-alvaro-garcia-ortiz_1_2242986.html",
-    "summary": "Mateo Balín (Bembibre, León, 1980) se ha incorporado recientemente al equipo de infoLibre para reforzar la cobertura de tribunales, interior y defensa. El periodista llevaba desde 2004 cubriendo estas informaciones desde la Agencia Colpisa y publicando en cabeceras del grupo Vocento. Televisión Espa",
-    "published": "Sat, 19 Dec 2026 18:20:21 +0000",
+    "title": "Aznar y Rajoy propiciaron las sentencias que avalan los indultos en funciones contra los que Feijóo carga",
+    "link": "https://www.infolibre.es/politica/aznar-rajoy-propiciaron-sentencias-supremo-avalan-indultos-funciones-contrs-feijoo-carga_1_2243023.html",
+    "summary": "Dos decisiones de gobiernos en funciones del Partido Popular propiciaron sendas sentencias del Tribunal Supremo que son las que precisamente avalan la competencia de Pedro Sánchez para conceder el indulto al ex fiscal general del Estado por la que Alberto Núñez Feijóo está poniendo el grito en el ci",
+    "published": "Sun, 20 Dec 2026 19:29:19 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "Las agendas, los audios y las causas judiciales que retratan la trama mediática de Villarejo",
-    "link": "https://www.infolibre.es/medios/agendas-audios-causas-judiciales-retratan-trama-mediatica-villarejo_1_2242955.html",
-    "summary": "El 20 de enero de 2013, dos días después de que El Mundo publicase que parte de la cúpula del PP había cobrado sobresueldos en negro, el comisario José Manuel Villarejo habló por teléfono con María Dolores de Cospedal. A la dirigente popular le inquietaba que los periodistas tuvieran la “libretita” ",
-    "published": "Sat, 19 Dec 2026 18:20:21 +0000",
+    "title": "Qué les pasó a los conservadores que metieron a la extrema derecha en el Gobierno",
+    "link": "https://www.infolibre.es/politica/les-paso-conservadores-metieron-extrema-derecha-gobierno_1_2242997.html",
+    "summary": "El 9 de diciembre, mientras respondía a las preguntas de los diputados en el Bundestag, el canciller alemán, Friedrich Merz, oyó cómo le gritaban una vieja palabra desde los escaños de La Izquierda. Steigbügelhalter, el que sujeta el estribo. La víspera, el Parlamento de Sajonia-Anhalt había elegido",
+    "published": "Sun, 20 Dec 2026 18:20:08 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "Los efectos de la corrupción",
-    "link": "https://www.infolibre.es/opinion/columnas/verso-libre/efectos-corrupcion_129_2242953.html",
-    "summary": "Las noticias sobre la corrupción del PP y VOX que han estallado pocos después de las elecciones generales provocan distintas reacciones. Escucho y leo comentarios sobre el control interesado del tiempo judicial, la diversa actitud de la prensa y la indignidad de los que hicieron del insulto y las ac",
-    "published": "Sat, 19 Dec 2026 18:20:22 +0000",
+    "title": "Un desconocido agrede a Carlos Mazón cuando caminaba por el centro de Alicante",
+    "link": "https://www.infolibre.es/politica/desconocido-agrede-carlos-mazon-caminaba-centro-alicante_1_2243071.html",
+    "summary": "El expresident de la Generalitat Valenciana Carlos Mazón, del PP, ha sido golpeado en la cabeza y tirado al suelo al mediodía de este lunes por un desconocido en una calle de Alicante y ha sido atendido en un centro sanitario por unas heridas que, en principio, son leves.Fuentes de su entorno han in",
+    "published": "Mon, 21 Dec 2026 14:46:06 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "Nacho Cano y Buxadé, personajazos del año",
-    "link": "https://www.infolibre.es/opinion/columnas/conjunto-disjunto/nacho-cano-buxade-personajazos-ano_129_2242988.html",
-    "summary": "Llega la Navidad y con ella los listados. De los vestidos de Ayuso, de las equivocaciones de Feijóo, de las sentencias del Supremo y la Audiencia Nacional o de los periodistas que hay que echar. Es la nueva era, lo que mola. Hay que convertir en top ten las aberraciones jurídicas y políticas de quie",
-    "published": "Sat, 19 Dec 2026 18:20:22 +0000",
+    "title": "Las otras operaciones de 'Kitchen': Sánchez, los Pujol, la falsa cuenta de Trias y el espionaje a Podemos",
+    "link": "https://www.infolibre.es/justicia/operaciones-kitchen-sanchez-pujol-falsa-cuenta-trias-espionaje_1_2242987.html",
+    "summary": "\"Esto es un regalo que me han hecho, un poco tarde. Me da pena que no le hayan caído 20 o 30 años\". Poco después de conocerse el pasado martes la sentencia de la operación Kitchen, que condena a prisión a la cúpula del Ministerio del Interior y de la Policía por usar el aparato del Estado para benef",
+    "published": "Sun, 20 Dec 2026 18:20:08 +0000",
     "source": "InfoLibre",
     "score": 0
   },
   {
-    "title": "De 'Gürtel' a 'Kitchen': la impunidad como método",
-    "link": "https://www.infolibre.es/opinion/ideas-propias/gurtel-kitchen-impunidad-metodo_129_2242936.html",
-    "summary": "\"Sobre mí recae la culpa de todos: quien, pudiendo, no prohíbe el crimen, lo ordena\".Séneca, Las troyanas, 290-291El 15 de diciembre, la Audiencia Nacional condenó, entre otros, al exministro del Interior Jorge Fernández Díaz y a su secretario de Estado de Seguridad, Francisco Martínez, a doce años ",
-    "published": "Sun, 20 Dec 2026 05:00:55 +0000",
-    "source": "InfoLibre",
-    "score": 0
-  },
-  {
-    "title": "La IA amenaza la seguridad a nivel mundial, ¿qué podemos hacer?",
-    "link": "https://www.infolibre.es/opinion/plaza-publica/ia-amenaza-seguridad-nivel-mundial_129_2242839.html",
-    "summary": "El G20 ha servido para visibilizar a nivel mundial un desafío de primer orden que ha venido para quedarse: la ciberseguridad. En palabras del primer ministro canadiense, Mark Carney, en los últimos meses los ciberataques se han multiplicado por diez. La causa es estructural, nos encontramos ante una",
-    "published": "Sun, 20 Dec 2026 05:00:56 +0000",
-    "source": "InfoLibre",
-    "score": 0
-  },
-  {
-    "title": "Jordania ejecuta en la horca a 9 condenados por terrorismo y la UE condena el acto",
-    "link": "https://es.euronews.com/2026/12/20/jordania-ejecuta-en-la-horca-a-9-condenados-por-terrorismo-y-la-ue-condena-el-acto",
-    "summary": "La Unión Europea ha condenado las ejecuciones en la horca, calificándolas de \"un paso profundamente lamentable\" y exhortando a Jordania a \"restablecer su moratoria sobre las ejecuciones\".",
-    "published": "Sun, 20 Dec 2026 13:27:42 +0100",
+    "title": "Nueva campaña de Novo sobre salud masculina en fútbol danés provoca críticas",
+    "link": "https://es.euronews.com/2026/12/21/nueva-campana-de-novo-sobre-salud-masculina-en-futbol-danes-provoca-criticas",
+    "summary": "El gigante danés de los medicamentos para adelgazar ofrece donaciones a los clubes de fútbol locales por cada revisión de salud completada, lo que genera preocupación entre expertos médicos y legales.",
+    "published": "Mon, 21 Dec 2026 16:25:27 +0100",
     "source": "Euronews ES",
     "score": 0
   },
   {
-    "title": "Egipto construye un nuevo corredor comercial en el Sinaí para unir Europa con Jordania, Irak y Siria",
-    "link": "https://es.euronews.com/2026/12/20/egipto-construye-un-nuevo-corredor-comercial-en-el-sinai-para-unir-europa-con-jordania-ira",
-    "summary": "Un nuevo corredor comercial a través de la península del Sinaí en Egipto conectaría el Mediterráneo con el golfo de Aqaba, ofreciendo una ruta alternativa para las mercancías entre Europa y Jordania, Irak y Siria, y mejor acceso a mercados exteriores para los productores del Sinaí.",
-    "published": "Sun, 20 Dec 2026 12:51:54 +0100",
+    "title": "Un pueblo australiano de 13 habitantes construye el mayor matamoscas del mundo, para cazar turistas",
+    "link": "https://es.euronews.com/video/2026/12/21/pueblo-australiano-de-13-habitantes-levanta-el-mayor-matamoscas-para-atraer-conductores",
+    "summary": "Una escultura gigante de matamoscas en el remoto Kingoonya, Australia Meridional, atrae a los conductores de la autopista y da nueva vida al diminuto pueblo del interior.",
+    "published": "Mon, 21 Dec 2026 16:00:42 +0100",
     "source": "Euronews ES",
     "score": 0
   },
   {
-    "title": "El Departamento de Interior de Australia sufre un ciberataque en sus servicios en línea",
-    "link": "https://es.euronews.com/2026/12/20/el-departamento-de-interior-de-australia-sufre-un-ciberataque-en-sus-servicios-en-linea",
-    "summary": "A comienzos de mes, el ministro del Interior, Tony Burke, lanzó una severa advertencia sobre el creciente riesgo de que la IA sea usada en ciberataques tras el hackeo a la cadena australiana de supermercados Woolworths.",
-    "published": "Sun, 20 Dec 2026 12:28:08 +0100",
-    "source": "Euronews ES",
-    "score": 0
-  },
-  {
-    "title": "Un informe del Europarlamento ve plausible que la UE desaparezca en 2040",
-    "link": "https://es.euronews.com/2026/12/20/un-informe-del-europarlamento-ve-plausible-que-la-ue-desaparezca-en-2040",
-    "summary": "Un escenario de un documento de prospectiva ve a la UE en 2040 como un bloque descentralizado donde los miembros pueden excluirse de políticas europeas. El texto también describe otros tres futuros plausibles, con distintos niveles de integración, progreso económico y estabilidad global.",
-    "published": "Sun, 20 Dec 2026 12:20:59 +0100",
-    "source": "Euronews ES",
-    "score": 0
-  },
-  {
-    "title": "El Supremo de Brasil reduce las penas por los disturbios pro Bolsonaro de 2023",
-    "link": "https://es.euronews.com/2026/12/20/el-supremo-de-brasil-reduce-las-penas-por-los-disturbios-pro-bolsonaro-de-2023",
-    "summary": "Un juez del Supremo Tribunal Federal de Brasil redujo el sábado las penas de decenas de personas condenadas por su participación en un intento de golpe de Estado ocurrido en 2023, perpetrado por seguidores del expresidente Jair Bolsonaro.",
-    "published": "Sun, 20 Dec 2026 11:58:11 +0100",
-    "source": "Euronews ES",
-    "score": 0
-  },
-  {
-    "title": "El enigma de las espadas Ulfberht: ¿Quién forjó las armas de los vikingos?",
-    "link": "https://es.euronews.com/2026/12/20/el-enigma-de-las-espadas-ulfberht-quien-forjo-las-armas-de-los-vikingos",
-    "summary": "Casi 200 espadas con la inscripción \"VLFBERHT\" se han hallado en Europa. Se consideraban armas de gran calidad y eran codiciadas por los vikingos. Pero hoy los arqueólogos aún se preguntan: ¿Dónde fueron forjadas?",
-    "published": "Sun, 20 Dec 2026 11:35:00 +0100",
-    "source": "Euronews ES",
-    "score": 0
-  },
-  {
-    "title": "Las minas cerradas en la cuenca del río Sajó esconden graves riesgos ambientales",
-    "link": "https://es.euronews.com/2026/12/20/las-minas-cerradas-en-la-cuenca-del-rio-sajo-esconden-graves-riesgos-ambientales",
-    "summary": "Según resultados de investigaciones conjuntas húngaro-eslovacas, ciertas aguas que salen de minas cerradas y los estériles residuales pueden seguir contaminando el entorno tras el fin de la actividad minera.",
-    "published": "Sun, 20 Dec 2026 11:31:59 +0100",
-    "source": "Euronews ES",
-    "score": 0
-  },
-  {
-    "title": "La Quinta Avenida vuelve a ser la reina del lujo por Navidad",
-    "link": "https://www.expansion.com/estilo-vida/2026/12/20/quinta-avenida-vuelve-reina-lujo-navidad.html",
-    "summary": "Ha recuperado el título de calle más lujosa de todo el planeta tras dos años cediendo el testigo. Sus escaparates navideños despiertan tanto interés como el célebre árbol de Navidad del Rockefeller.",
-    "published": "Sun, 20 Dec 2026 13:51:01 +0100",
+    "title": "Werfen ficha como consejero al exCEO de Novo Nordisk",
+    "link": "https://www.expansion.com/catalunya/2026/12/21/werfen-ficha-consejero-exceo-novo-nordisk.html",
+    "summary": "El vocal Jordi Rubiralta cede su puesto en el consejo a Raúl Camps, director general del hólding familiar.",
+    "published": "Mon, 21 Dec 2026 17:23:27 +0100",
     "source": "Expansión",
     "score": 0
   },
   {
-    "title": "Gobierno y PP retoman el martes el traspaso de poderes",
-    "link": "https://www.expansion.com/economia/politica/2026/12/20/gobierno-pp-retoman-martes-traspaso-poderes.html",
-    "summary": "",
-    "published": "Sun, 20 Dec 2026 11:13:17 +0100",
+    "title": "La DGT sufre un ciberataque y limita temporalmente algunos servicios",
+    "link": "https://www.expansion.com/empresas/motor/2026/12/21/dgt-sufre-ciberataque-limita-temporalmente-servicios.html",
+    "summary": "La Dirección General de Tráfico (DGT) ha informado que, debido a un incidente de ciberseguridad, determinados servicios del organismo podrán experimentar limitaciones temporales durante los próximos días.",
+    "published": "Mon, 21 Dec 2026 17:00:49 +0100",
     "source": "Expansión",
     "score": 0
   },
   {
-    "title": "Santander y los sindicatos volverán a reunirse mañana para avanzar en la negociación del ERE",
-    "link": "https://www.expansion.com/empresas/banca/2026/12/20/santander-sindicatos-volveran-reunirse-manana-avanzar-negociacion-ere.html",
-    "summary": "La mesa negociadora del ERE o despido colectivo en la filial tecnológica Santander Global Technology &amp; Operations (SGTO) volverá a reunirse mañana, lunes, para seguir negociando el ERE, después de haber rebajado la cifra inicial de afectados de 2.308 a 1.952.",
-    "published": "Sun, 20 Dec 2026 11:07:59 +0100",
+    "title": "Hotusa compra a Blackstone el antiguo Four Seasons de Berlín",
+    "link": "https://www.expansion.com/empresas/2026/12/21/hotusa-compra-blackstone-antiguo-four-seasons-berlin.html",
+    "summary": "Eurostars Hotel Company, la cadena hotelera del Grupo Hotusa, sigue inmersa en su estrategia de compras selectivas y adquiere a Blackstone el emblemático Regent Berlin, que en su día fue un Four Seasons.",
+    "published": "Mon, 21 Dec 2026 15:40:41 +0100",
     "source": "Expansión",
     "score": 0
   },
   {
-    "title": "GLS y Red.es, últimas víctimas de la oleada de ciberataques",
-    "link": "https://www.expansion.com/empresas/2026/12/20/gls-red-ultimas-victimas-oleada-ciberataques.html",
-    "summary": "La compañía de transporte y paquetería GLS Spain ha sufrido un ciberataque que ha provocado la extracción de datos personales de algunos de sus proveedores y destinatarios de envíos, entre ellos nombres y apellidos, direcciones postales, correos electrónicos y números de teléfono, según ha informado",
-    "published": "Sun, 20 Dec 2026 10:59:47 +0100",
+    "title": "Carlos Mazón, agredido cuando caminaba por el centro de Alicante",
+    "link": "https://www.expansion.com/valencia/2026/12/21/carlos-mazon-agredido-caminaba-centro-alicante.html",
+    "summary": "El expresident de la Generalitat Valenciana Carlos Mazón, del PP, ha sido golpeado en la cabeza y tirado al suelo el mediodía de este lunes por un desconocido en una calle de Alicante y ha sido atendido en un centro hospitalario por unas heridas que, en principio, son leves.",
+    "published": "Mon, 21 Dec 2026 15:20:42 +0100",
     "source": "Expansión",
     "score": 0
   },
   {
-    "title": "La Bolsa española operará media sesión el día de Nochebuena y cerrará en Navidad",
-    "link": "https://www.expansion.com/mercados/2026/12/20/bolsa-espanola-operara-media-sesion-dia-nochebuena-cerrara-navidad.html",
-    "summary": "La Bolsa española operará la próxima semana solo tres sesiones completas -lunes, martes y miércoles-, mientras que el jueves 24, día de Nochebuena, lo hará media sesión y el viernes 25, día de Navidad, permanecerá cerrada.",
-    "published": "Sun, 20 Dec 2026 10:52:14 +0100",
+    "title": "PP y Vox acuerdan que el Congreso y el Senado estén presididos por los 'populares'",
+    "link": "https://www.expansion.com/economia/politica/2026/12/21/pp-vox-acuerdan-congreso-senado-esten-presididos-populares.html",
+    "summary": "El PP y Vox han acordado que tanto el Congreso como el Senado estén presididos por los 'populares' y que el partido de Santiago Abascal tenga representación en las mesas de ambas cámaras, según han informado fuentes de sendas formaciones.",
+    "published": "Mon, 21 Dec 2026 15:01:12 +0100",
     "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "Santander, BBVA y Sabadell se reivindican como distribuidores de seguros de salud",
+    "link": "https://www.expansion.com/empresas/2026/12/21/santander-bbva-sabadell-reivindican-distribuidores-seguros-salud.html",
+    "summary": "La fuerza de venta de la banca en seguros no se restringe a las pólizas de ahorro. Las coberturas de salud han ganado peso en la oferta de los bancos y tres de los grandes del sector en España, Santander, BBVA y Sabadell, sobresalen hoy entre los distribuidores de este tipo de productos que mayor im",
+    "published": "Mon, 21 Dec 2026 14:53:29 +0100",
+    "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "El italiano BFF Bank se dispara un 60% en Bolsa tras anunciar una inyección de capital de 400 millones",
+    "link": "https://www.expansion.com/empresas/banca/2026/12/21/italiano-bff-bank-dispara-60-bolsa-anunciar-inyeccion-capital-400-millones.html",
+    "summary": "La fecha prevista para completar la ampliación de capital es el segundo trimestre de 2027.",
+    "published": "Mon, 21 Dec 2026 14:31:50 +0100",
+    "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "Línea Directa será más agresiva en el seguro de hogar",
+    "link": "https://www.expansion.com/empresas/2026/12/21/linea-directa-sera-agresiva-seguro-hogar.html",
+    "summary": "Línea Directa se lanzará a cautivar clientes para el seguro de hogar con más intensidad. El director financiero del grupo, Carlos Rodríguez-Ugarte, avanza que la estrategia para el corto plazo pasa por apalancarse en el óptimo nivel de eficiencia que ha alcanzado la entidad en este tipo de cobertura",
+    "published": "Mon, 21 Dec 2026 13:59:55 +0100",
+    "source": "Expansión",
+    "score": 0
+  },
+  {
+    "title": "La regulación laboral, en el foco de PP y Vox",
+    "link": "https://www.expansion.com/opinion/2026/12/21/regulacion-laboral-foco-pp-vox.html",
+    "summary": "El futuro Gobierno de PP y Vox se va a encontrar un aluvión de peticiones del mundo económico en cuanto tome posesión a mediados de enero.",
+    "published": "Mon, 21 Dec 2026 10:23:49 +0100",
+    "source": "Expansión Economía",
+    "score": 0
+  },
+  {
+    "title": "Semana clave para el traspaso de poderes y la constitución de las Cortes antes de Navidad",
+    "link": "https://www.expansion.com/economia/2026/12/21/semana-clave-traspaso-poderes-constitucion-cortes-navidad.html",
+    "summary": "El Gobierno celebra hoy su último Consejo de Ministros y la Diputación Permanente votará cinco decretos mañana antes de que el Pleno se constituya la víspera de Nochebuena.",
+    "published": "Mon, 21 Dec 2026 00:13:29 +0100",
+    "source": "Expansión Economía",
+    "score": 0
+  },
+  {
+    "title": "CEOE urgirá al nuevo Gobierno a derogar la prevalencia del convenio autonómico",
+    "link": "https://www.expansion.com/economia/2026/12/21/ceoe-urgira-nuevo-gobierno-derogar-prevalencia-convenio-autonomico.html",
+    "summary": "Reclamará volver al esquema pactado en la reforma laboral de 2021, eliminando la posibilidad de que las condiciones laborales pactadas a nivel autonómico prevalezcan sobre las fijadas en convenios sectoriales.",
+    "published": "Mon, 21 Dec 2026 00:02:36 +0100",
+    "source": "Expansión Economía",
+    "score": 0
+  },
+  {
+    "title": "La burocracia fiscal aprieta a la gran empresa en Europa",
+    "link": "https://www.expansion.com/fiscal/2026/12/21/burocracia-fiscal-aprieta-gran-empresa-europa.html",
+    "summary": "El coste agregado para las multinacionales de cumplir con Hacienda equivaldría a unos 24.800 millones. El 55% de los grupos prevé un encarecimiento superior al 15% en un trienio.",
+    "published": "Mon, 21 Dec 2026 00:01:14 +0100",
+    "source": "Expansión Economía",
+    "score": 0
+  },
+  {
+    "title": "El Gordo que se repartirá",
+    "link": "https://www.expansion.com/opinion/2026/12/20/gordo-repartira.html",
+    "summary": "La renovación de las Cortes abre un ciclo político que promete devolver la normalidad al papel arbitral de la Corona en las investiduras.",
+    "published": "Sun, 20 Dec 2026 23:51:15 +0100",
+    "source": "Expansión Economía",
+    "score": 0
+  },
+  {
+    "title": "El Gobierno indultará este lunes al ex fiscal general del Estado Álvaro García Ortiz",
+    "link": "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html",
+    "summary": "El Gobierno en funciones concederá este lunes el indulto al ex fiscal general del Estado Álvaro García Ortiz, condenado por el Tribunal Supremo por un delito de revelación de secretos contra el empresario Alberto González Amador, entonces pareja de la presidenta madrileña, Isabel Díaz Ayuso.",
+    "published": "Sun, 20 Dec 2026 23:41:57 +0100",
+    "source": "Expansión Economía",
     "score": 0
   },
   {
@@ -824,19 +880,75 @@
     "score": 0
   },
   {
-    "title": "El próximo fin de semana, gratis con EXPANSIÓN, Los pronósticos para 2027 de grandes gurús globales",
-    "link": "https://www.expansion.com/economia/2026/12/18/proximo-semana-gratis-expansion-pronosticos-2027-grandes-gurus-globales.html",
-    "summary": "",
-    "published": "Fri, 18 Dec 2026 22:31:29 +0100",
-    "source": "Expansión Economía",
+    "title": "Hour-long queues at Spain's Barcelona airport as security staff strike",
+    "link": "https://www.thelocal.es/20261221/hour-long-queues-at-spains-barcelona-airport-due-to-security-strike",
+    "summary": "Crowds, long queues and delays of up to two hours returned to Barcelona El Prat Airport on Monday December 21st as security personnel resumed their walkouts, with more strike days planned over the Christmas holidays.",
+    "published": "Mon, 21 Dec 2026 16:40:58 +0100",
+    "source": "The Local ES",
     "score": 0
   },
   {
-    "title": "Foment reclama a Feijóo que reforme la financiación y arregle Rodalies",
-    "link": "https://www.expansion.com/catalunya/2026/12/18/foment-reclama-feijoo-reforme-financiacion-arregle-rodalies.html",
-    "summary": "Josep Sánchez Llibre espera que las autonomías lideradas por el PP también se posicionen a favor de una nueva financiación autonómica.",
-    "published": "Fri, 18 Dec 2026 16:10:49 +0100",
-    "source": "Expansión Economía",
+    "title": "Spain's PM angers new government by pardoning disgraced prosecutor",
+    "link": "https://www.thelocal.es/20261221/spains-pm-angers-new-government-by-pardoning-disgraced-prosecutor",
+    "summary": "Spain's outgoing Socialist government on Monday pardoned a former prosecutor general who was found guilty of leaking secrets, setting off a new storm with the incoming conservative administration.",
+    "published": "Mon, 21 Dec 2026 14:37:30 +0100",
+    "source": "The Local ES",
+    "score": 0
+  },
+  {
+    "title": "How will Spain's foreign policy change with a right-wing government?",
+    "link": "https://www.thelocal.es/20261221/how-will-spains-foreign-policy-change-with-a-right-wing-government",
+    "summary": "A new era of Spanish diplomatic relations with the US, Israel and Morocco is expected under the leadership of Alberto Núñez Feijóo, as far-right Vox pushes its nationalist rhetoric.",
+    "published": "Mon, 21 Dec 2026 13:48:25 +0100",
+    "source": "The Local ES",
+    "score": 0
+  },
+  {
+    "title": "LISTED: The new flights connecting Spain to the US and Canada in 2027",
+    "link": "https://www.thelocal.es/20261221/listed-the-new-flights-connecting-spain-to-the-us-and-canada-in-2027",
+    "summary": "Plan your 2027 trips with these new routes and returning services connecting Spain with the US and Canada.",
+    "published": "Mon, 21 Dec 2026 10:46:00 +0100",
+    "source": "The Local ES",
+    "score": 0
+  },
+  {
+    "title": "'A joke': Spain's PP and Vox slam outgoing Socialists' power transfer",
+    "link": "https://www.thelocal.es/20261221/a-joke-spains-pp-and-vox-slam-outgoing-socialists-power-transfer",
+    "summary": "Spain's right and far right accused the outgoing government of Socialist Pedro Sánchez on Sunday of withholding information during the transfer of power, according to sources within both parties.",
+    "published": "Mon, 21 Dec 2026 09:41:32 +0100",
+    "source": "The Local ES",
+    "score": 0
+  },
+  {
+    "title": "Today in Spain: A roundup of the latest news on Monday",
+    "link": "https://www.thelocal.es/20261221/today-in-spain-a-roundup-of-the-latest-news-on-monday-108",
+    "summary": "PP and Vox call Socialists' power handover brief a 'joke', British actress Florence Pugh recalls childhood in Spain and more news on Monday December 21st.",
+    "published": "Mon, 21 Dec 2026 09:05:54 +0100",
+    "source": "The Local ES",
+    "score": 0
+  },
+  {
+    "title": "WATCH: Storm Diane batters northern Spain",
+    "link": "https://www.thelocal.es/20261220/one-missing-as-storm-batters-northern-spain",
+    "summary": "A heavy storm that lashed northern Spain on the weekend left one person missing as some regions recorded winds exceeding 100 kilometres (60 miles) per hour, officials said Sunday.",
+    "published": "Sun, 20 Dec 2026 19:45:27 +0100",
+    "source": "The Local ES",
+    "score": 0
+  },
+  {
+    "title": "The different airport strikes that will disrupt Christmas travel in Spain",
+    "link": "https://www.thelocal.es/20261215/the-different-airport-strikes-that-will-disrupt-christmas-travel-in-spain",
+    "summary": "Travel during the festive period in Spain will be subject to delays and difficulties for many travellers this year due to three separate stoppages.",
+    "published": "Tue, 15 Dec 2026 09:24:19 +0100",
+    "source": "The Local ES",
+    "score": 0
+  },
+  {
+    "title": "Cyberattack in Spain hits 500,000 bank cards: How to check your money is safe",
+    "link": "https://www.thelocal.es/20261215/what-to-know-about-the-cyberattack-affecting-500000-bank-cards-in-spain",
+    "summary": "Half a million bank cards in Spain could be at risk following a cyberattack on payment platform Redsys. Here’s what happened and how to check if your account is safe.",
+    "published": "Tue, 15 Dec 2026 15:50:37 +0100",
+    "source": "The Local ES",
     "score": 0
   },
   {
@@ -864,14 +976,6 @@
     "score": 0
   },
   {
-    "title": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
-    "link": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html",
-    "summary": "Una carta abierta, apoyada por más de 2.600 investigadores, pide al futuro presidente que no suprima el departamento, como quiere Vox",
-    "published": "Fri, 11 Dec 2026 15:16:50 GMT",
-    "source": "El País Educación",
-    "score": 0
-  },
-  {
     "title": "El CEU premia al pueblo de Ceuta por su respuesta a la crisis migratoria",
     "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-ceu-premia-pueblo-ceuta-respuesta-crisis-migratoria-20261217125252.html",
     "summary": "La Fundación Universitaria San Pablo CEU ha concedido el Premio CEU Ángel Herrera, en la categoría de Ética y Valores, al pueblo de Ceuta, en reconocimiento a la solidaridad, la responsabilidad y el espíritu de comunidad demostrados por sus ciudadanos durante la crisis migratoria vivida el pasado me",
@@ -880,59 +984,51 @@
     "score": 0
   },
   {
-    "title": "Salvamento Marítimo intercepta un cayuco con 43 subsaharianos y los escolta hasta el Hierro",
-    "link": "https://www.europapress.es/islas-canarias/noticia-salvamento-maritimo-intercepta-cayuco-43-subsaharianos-escolta-hierro-20261220135451.html",
-    "summary": "VALVERDE (EL HIERRO), 20 (EUROPA PRESS)\n\n   Salvamento Marítimo ha interceptado en las horas centrales de este domingo un cayuco que navegaba a unas nueve millas náuticas del Muelle a La Restinga con 43 inmigrantes subsaharianos, a quienes ha escoltado hasta El Hierro.",
-    "published": "Sun, 20 Dec 2026 12:54:51 GMT",
+    "title": "La DGT sufre un ciberataque que podría provocar limitaciones temporales en algunos servicios los próximos días",
+    "link": "https://www.europapress.es/sociedad/noticia-dgt-sufre-ciberataque-podria-provocar-limitaciones-temporales-determinados-servicios-proximos-dias-20261221164534.html",
+    "summary": "La Dirección General de Tráfico (DGT) ha informado que, debido a un incidente de ciberseguridad, determinados servicios del organismo podrán experimentar limitaciones temporales durante los próximos días.",
+    "published": "Mon, 21 Dec 2026 15:45:34 GMT",
     "source": "Europa Press Sociedad",
     "score": 0
   },
   {
-    "title": "El Papa recibe con esperanza el alto el fuego navideño en Ucrania y pide que \"se callen verdaderamente las armas\"",
-    "link": "https://www.europapress.es/sociedad/noticia-papa-recibe-esperanza-alto-fuego-navideno-ucrania-pide-callen-verdaderamente-armas-20261220123919.html",
-    "summary": "El Papa León XIV ha recibido \"con esperanza\" el anuncio de un alto el fuego entre la Rusia y Ucrania con ocasión de las próximas festividades navideñas y del año nuevo, y ha expresado su deseo de que \"se respeten los compromisos anunciados y que se callen verdaderamente las armas\".",
-    "published": "Sun, 20 Dec 2026 11:39:19 GMT",
+    "title": "El Gobierno aprueba la tarjeta europea de discapacidad y la de estacionamiento, que entarán en vigor en junio de 2028",
+    "link": "https://www.europapress.es/epsocial/igualdad/noticia-gobierno-aprueba-tarjeta-europea-discapacidad-estacionamiento-entaran-vigor-junio-2028-20261221123656.html",
+    "summary": "El Consejo de Ministros ha aprobado este lunes un real decreto para transponer la Directiva (UE) sobre la Tarjeta Europea de Discapacidad y la de la Tarjeta Europea de Estacionamiento para personas con discapacidad, que entrarán en vigor en junio de 2028.",
+    "published": "Mon, 21 Dec 2026 11:36:56 GMT",
     "source": "Europa Press Sociedad",
     "score": 0
   },
   {
-    "title": "'A dudar también se aprende': cómo acompañar a los hijos para identificar y combatir los bulos",
-    "link": "https://www.europapress.es/epsocial/infancia/noticia-dudar-tambien-aprende-acompanar-hijos-identificar-combatir-bulos-20261220113253.html",
-    "summary": "&nbsp;&nbsp;&nbsp;La Unión de Asociaciones Familiares (UNAF) ha lanzado la campaña 'A dudar también se aprende' para concienciar a las familias sobre su papel en el desarrollo del pensamiento crítico de sus hijos, ofreciéndoles herramientas para identificar y combatir la desinformación que circula e",
-    "published": "Sun, 20 Dec 2026 10:32:53 GMT",
+    "title": "Un temporal azotará el norte y este peninsulares antes de la estabilidad navideña, con más de 20ºC en el Mediterráneo",
+    "link": "https://www.europapress.es/sociedad/noticia-temporal-azotara-norte-peninsulares-antes-estabilidad-navidena-mas-20c-mediterraneo-20261221121149.html",
+    "summary": "Rachas huracanadas en Cataluña y la Comunidad Valenciana este lunes, borrasca mediterránea el martes y altas presiones desde el miércoles",
+    "published": "Mon, 21 Dec 2026 11:11:49 GMT",
     "source": "Europa Press Sociedad",
     "score": 0
   },
   {
-    "title": "El 37,6% de mujeres que viven en hogares de bajos ingresos ha sufrido algún tipo de violencia en pareja",
-    "link": "https://www.europapress.es/epsocial/igualdad/noticia-376-mujeres-viven-hogares-bajos-ingresos-sufrido-algun-tipo-violencia-pareja-20261220110254.html",
-    "summary": "&nbsp;&nbsp;&nbsp;El 37,6% de las mujeres que viven en hogares de bajos ingresos ha sufrido algún tipo de violencia en la pareja, 7,3 puntos más del conjunto de mujeres. Así se desprende del informe 'Prevención y participación: estrategias contra la violencia de género en contextos de pobreza', que ",
-    "published": "Sun, 20 Dec 2026 10:02:54 GMT",
+    "title": "Los más fieles al Sorteo de Navidad ya esperan ante el Teatro Real: \"Una semana durmiendo en la calle\"",
+    "link": "https://www.europapress.es/cultura/teatroreal-01040/noticia-mas-fieles-sorteo-navidad-ya-esperan-teatro-real-semana-durmiendo-calle-20261221135353.html",
+    "summary": "Los primeros asistentes a la cola del Sorteo Extraordinario de la Lotería de Navidad --que se celebra este martes en el Teatro Real de Madrid-- acumulan ya más de una semana de espera a las puertas del recinto, encabezados por Jesús 'Chuchi', conocido como el 'Papa', que celebra su vigésimo aniversa",
+    "published": "Mon, 21 Dec 2026 12:53:53 GMT",
     "source": "Europa Press Sociedad",
     "score": 0
   },
   {
-    "title": "Restablecida la circulación de trenes entre Madrid y Andalucía con demoras tras caer un árbol en la catenaria",
-    "link": "https://www.europapress.es/sociedad/noticia-restablecida-circulacion-trenes-madrid-andalucia-fuertes-demoras-caer-arbol-catenaria-20261219200314.html",
-    "summary": "La circulación de trenes entre Madrid y Andalucía se ha restablecido por una vía en el tramo comprendido entre La Sagra y Mora y Orgaz (Toledo), según ha informado Renfe, después de que Adif localizara un árbol caído sobre la catenaria que había causado la pérdida de tensión.",
-    "published": "Sat, 19 Dec 2026 19:03:14 GMT",
-    "source": "Europa Press Sociedad",
+    "title": "15 frases para felicitar la Navidad y el Año Nuevo con buenos deseos",
+    "link": "https://www.educaciontrespuntocero.com/familias/dedicatorias-de-navidad/",
+    "summary": "Son ideales para enviar por mensaje, escribir en una tarjeta navideña o dedicar a nuestros seres queridos.",
+    "published": "Mon, 21 Dec 2026 11:00:00 +0000",
+    "source": "Educación 3.0",
     "score": 0
   },
   {
-    "title": "Salvamento Marítimo localiza dos cayucos con 296 inmigrantes y los escolta hasta El Hierro",
-    "link": "https://www.europapress.es/islas-canarias/noticia-salvamento-maritimo-localiza-dos-cayucos-296-inmigrantes-escolta-hierro-20261219174010.html",
-    "summary": "VALVERDE (EL HIERRO), 19 (EUROPA PRESS)\n\n   Salvamento Marítimo ha localizado en la jornada de este sábado dos cayucos que transportaban un total de 296 inmigrantes irregulares, entre ellos 31 presuntos menores de edad, y los ha escoltado hasta la isla de El Hierro.",
-    "published": "Sat, 19 Dec 2026 16:40:10 GMT",
-    "source": "Europa Press Sociedad",
-    "score": 0
-  },
-  {
-    "title": "La borrasca Diane deja este domingo un temporal en España con aviso rojo en Asturias, Cantabria, Galicia y País Vasco",
-    "link": "https://www.europapress.es/sociedad/noticia-borrasca-diane-deja-domingo-temporal-espana-aviso-rojo-asturias-cantabria-galicia-pais-vasco-20261219163048.html",
-    "summary": "La borrasca Diane seguirá impactando a gran parte de España este domingo, con un temporal costero que trae viento muy fuerte, abundantes lluvias y descenso de las temperaturas en varias regiones, según la predicción de la Agencia Estatal de Meteorología (Aemet).",
-    "published": "Sat, 19 Dec 2026 15:30:48 GMT",
-    "source": "Europa Press Sociedad",
+    "title": "Cómo preparar un aula con iPad para formar a docentes y alumnado",
+    "link": "https://www.educaciontrespuntocero.com/tecnologia/como-prepara-un-aula-con-ipad/",
+    "summary": "Elegir los dispositivos, configurar las cuentas y aplicaciones y organizar los tiempos son algunos de los aspectos que deben tener en cuenta los centros antes de poner en marcha estas formaciones.",
+    "published": "Mon, 21 Dec 2026 08:00:00 +0000",
+    "source": "Educación 3.0",
     "score": 0
   },
   {
@@ -976,11 +1072,19 @@
     "score": 0
   },
   {
-    "title": "5 regalos tecnológicos para dar rienda suelta a la creatividad",
-    "link": "https://www.educaciontrespuntocero.com/tecnologia/regalos-tecnologicos-para-creativos/",
-    "summary": "Tabletas gráficas, lápices digitales o impresoras fotográficas son algunos de los dispositivos que permiten desarrollar la creatividad y transformar ideas en ilustraciones, diseños y creaciones originales.",
-    "published": "Thu, 17 Dec 2026 12:00:00 +0000",
-    "source": "Educación 3.0",
+    "title": "El apoyo familiar, el mejor escudo frente a la ansiedad y la depresión de los adolescentes trans y no binarios",
+    "link": "https://elpais.com/sociedad/lgtb/2026-12-21/el-apoyo-familiar-el-mejor-escudo-frente-a-la-ansiedad-y-la-depresion-de-los-adolescentes-trans-y-no-binarios.html",
+    "summary": "El respeto por parte de los familiares, las redes de amistad y el acompañamiento psicológico fortalece la salud mental de los menores LGTBIQ+, según dos investigaciones publicadas este lunes",
+    "published": "Mon, 21 Dec 2026 16:00:32 GMT",
+    "source": "El País Sociedad",
+    "score": 0
+  },
+  {
+    "title": "La OMS vigila la aparición en China de tres casos de coronavirus MERS, uno de ellos fallecido",
+    "link": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
+    "summary": "Las autoridades desconocen el origen de las infecciones y no han identificado ningún vínculo epidemiológico directo entre los afectados. Este virus ha causado casi mil muertes desde 2012",
+    "published": "Mon, 21 Dec 2026 11:06:28 GMT",
+    "source": "El País Sociedad",
     "score": 0
   },
   {
@@ -1000,82 +1104,82 @@
     "score": 0
   },
   {
-    "title": "La ventaja académica que Euskadi y Navarra han perdido",
-    "link": "https://elpais.com/educacion/2026-12-02/la-ventaja-academica-que-euskadi-y-navarra-han-perdido.html",
-    "summary": "Las dos comunidades que más invierten por alumno estaban hace 15 años por encima de la media, y ahora no queda ni rastro de ello",
-    "published": "Wed, 02 Dec 2026 09:02:51 GMT",
+    "title": "Reino Unido dicta sentencia en su ‘caso Pelicot’: Joanne Young, la mujer drogada y violada por su exmarido y otros cinco hombres durante 13 años",
+    "link": "https://elpais.com/sociedad/2026-12-21/reino-unido-dicta-sentencia-en-su-caso-pelicot-joanne-young-la-mujer-drogada-y-violada-por-su-exmarido-y-otros-cinco-hombres-durante-13-anos.html",
+    "summary": "Un tribunal británico dará a conocer la pena contra el exconcejal conservador Philip Young y sus cómplices en el mayor caso de sumisión química del país",
+    "published": "Mon, 21 Dec 2026 04:30:01 GMT",
     "source": "El País Sociedad",
     "score": 0
   },
   {
-    "title": "La Fiscalía brasileña denuncia al jugador del Betis Antony por agresiones y abusos psicológicos a su exnovia",
-    "link": "https://elpais.com/sociedad/2026-12-19/la-fiscalia-brasilena-denuncia-al-jugador-del-betis-antony-por-agresiones-y-abusos-psicologicos-a-su-exnovia.html",
-    "summary": "Los hechos se habrían producido entre 2021 y 2023",
-    "published": "Sat, 19 Dec 2026 14:06:20 GMT",
+    "title": "La UE llama a adelantar la prevención cardiovascular: chequeos a partir de los 18 años y pruebas más completas y continuas a partir de los 35",
+    "link": "https://elpais.com/salud-y-bienestar/2026-12-21/la-ue-llama-a-adelantar-la-prevencion-cardiovascular-chequeos-a-partir-de-los-18-anos-y-pruebas-mas-completas-y-continuas-a-partir-de-los-35.html",
+    "summary": "Un estudio ha demostrado que la aterosclerosis puede detectarse en personas adultas jóvenes aparentemente sanas y que su presencia es mucho más frecuente de lo que se pensaba",
+    "published": "Mon, 21 Dec 2026 04:30:01 GMT",
     "source": "El País Sociedad",
     "score": 0
   },
   {
-    "title": "¿Con quién pasamos nuestra vida? Así cambia la gente que nos rodea según la edad",
-    "link": "https://elpais.com/sociedad/2026-12-19/con-quien-pasamos-nuestra-vida-asi-cambia-la-gente-que-nos-rodea-segun-la-edad.html",
-    "summary": "Primero la familia, luego los amigos, la pareja y los hijos, y al final, la soledad: los diarios del INE muestran con quién pasamos las horas que estamos despiertos en cada etapa de nuestra vida. Y cómo influye tener hijos, ser hombre o mujer, ser más rico o el día de la semana",
-    "published": "Sat, 19 Dec 2026 04:30:01 GMT",
-    "source": "El País Sociedad",
-    "score": 0
-  },
-  {
-    "title": "La UDEF abandona la sede de Vox tras diez horas de diligencias por la investigación sobre Jorge Buxadé",
-    "link": "https://www.20minutos.es/nacional/udef-abandona-sede-vox-tras-diez-horas-diligencias-por-investigacion-sobre-jorge-buxade_7075040_0.html",
-    "summary": "Los agentes han recabado documentación sobre la contratación de tres trabajadores en la Eurocámara en el marco de una investigación de la Fiscalía Europea por presunto fraude, malversación y falsedad documental.",
-    "published": "Thu, 17 Dec 2026 20:37:07 +0100",
+    "title": "El Gobierno indultará hoy al ex fiscal general Álvaro García Ortiz en el Consejo de Ministros",
+    "link": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html",
+    "summary": "La propuesta de indulto incluida en el orden del día del Consejo de Ministros reduce a un mes la pena de inhabilitación que le queda por cumplir a García Ortiz.",
+    "published": "Sun, 20 Dec 2026 21:57:36 +0100",
     "source": "20 Minutos Nacional",
     "score": 0
   },
   {
-    "title": "Jorge Buxadé niega que haya habido un registro en la sede de Vox: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
-    "link": "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
-    "summary": "El eurodiputado asegura que solo ha sido un \"requerimiento documental\".",
-    "published": "Thu, 17 Dec 2026 21:59:32 +0100",
+    "title": "Los indultos del último minuto, o de la vergüenza",
+    "link": "https://www.20minutos.es/nacional/los-indultos-ultimo-minuto-vergueenza_7075940_3.html",
+    "summary": "En el del ex fiscal general del Estado, que se prevé aprobar en el tiempo de descuento, lo que hay es vergüenza y mucha opacidad por no haberlo sometido al escrutinio de las urnas.",
+    "published": "Mon, 21 Dec 2026 05:00:00 +0100",
     "source": "20 Minutos Nacional",
     "score": 0
   },
   {
-    "title": "El PSOE carga contra Feijóo por llevar a Vox a la Moncloa \"el día que la UDEF registra su sede\": \"Ante la corrupción, calladito\"",
-    "link": "https://www.20minutos.es/nacional/psoe-carga-contra-feijoo-por-llevar-vox-moncloa-dia-que-udef-registra-su-sede-ante-corrupcion-calladito_7074707_0.html",
-    "summary": "Ferraz critica que el presidente del PP \"siga regodeándose en su silencio\" y le recuerda que esta operación tiene lugar \"dos días después de la sentencia de la Kitchen\".",
-    "published": "Thu, 17 Dec 2026 12:08:58 +0100",
+    "title": "Manos Limpias asegura que el Gobierno de Feijóo puede anular el indulto a García Ortiz",
+    "link": "https://www.20minutos.es/nacional/manos-limpias-asegura-que-gobierno-feijoo-puede-anular-indulto-garcia-ortiz_7075963_0.html",
+    "summary": "Según el abogado, el recurso de Manos Limpias permitiría al nuevo Gobierno aceptar la anulación del indulto, aunque la decisión definitiva correspondería al Tribunal Supremo.",
+    "published": "Mon, 21 Dec 2026 05:35:15 +0100",
     "source": "20 Minutos Nacional",
     "score": 0
   },
   {
-    "title": "El empresario imputado en el caso cloacas Pérez Dolset niega los encuentros con Pedro Sánchez: \"La reunión en Moncloa no existió\"",
-    "link": "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
-    "summary": "La UCO halló mensajes de Dolset con terceras personas en los que anunciaba que iba a reunirse o que se había reunido con el presidente, pero su defensa niega que los encuentros se produjesen.",
-    "published": "Thu, 17 Dec 2026 14:22:44 +0100",
+    "title": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
+    "link": "https://www.20minutos.es/nacional/ree-advirtio-aagesen-que-cerrar-almaraz-elevaba-riesgo-apagon-un-informe-donde-oculta-su-papel-para-controlar-tension_7074865_0.html",
+    "summary": "20minutos accede al informe que aportó sobre la prórroga de la central nuclear, en el que indica que mantenerla disminuía el número de horas con riesgo de no poder responder a la demanda eléctrica. También que, aun con Almaraz funcionando, España necesita instrumentos para reducirlo aún más y para c",
+    "published": "Mon, 21 Dec 2026 05:00:00 +0100",
     "source": "20 Minutos Nacional",
     "score": 0
   },
   {
-    "title": "La Fiscalía pide investigar los movimientos de espías y agentes de Marruecos presentes en Ceuta durante la entrada masiva",
-    "link": "https://www.20minutos.es/nacional/fiscalia-pide-investigar-los-movimientos-espias-agentes-marruecos-presentes-ceuta-durante-entrada-masiva_7074905_0.html",
-    "summary": "Solicita también que se practiquen 13 diligencias para \"reconstruir la actuación de la Guardia Civil durante los días 30 y 31 de julio\".",
-    "published": "Thu, 17 Dec 2026 16:58:20 +0100",
+    "title": "La elección de la Mesa del Congreso pone a prueba el juego de estrategias de los partidos en el primer examen de la nueva legislatura",
+    "link": "https://www.20minutos.es/nacional/eleccion-mesa-congreso-pone-prueba-juego-estrategias-los-partidos-primer-examen-nueva-legislatura_7075317_0.html",
+    "summary": "PP y Vox se harán con cinco de los nueve puestos del órgano, mientras el PSOE aspira a contar con los cuatro restantes, aunque Frente Amplio también quiere una vacante.",
+    "published": "Mon, 21 Dec 2026 05:00:39 +0100",
     "source": "20 Minutos Nacional",
     "score": 0
   },
   {
-    "title": "Todo lo que se sabe sobre las semillas tóxicas encontradas en marcas de paté: empresas afectadas, qué hacer en casa...",
-    "link": "https://www.20minutos.es/nacional/todo-que-se-sabe-sobre-las-semillas-toxicas-encontradas-marcas-pate-empresas-afectadas-que-hacer-si-tenemos-una-casa_7074678_0.html",
-    "summary": "Se trata de patés de las marcas Mitjans, Casa Forner, Ametller Origen y Establiments Andreu.",
-    "published": "Fri, 18 Dec 2026 05:00:00 +0100",
+    "title": "El temporal golpea España con vientos, lluvia y nieve: deja un muerto, un desaparecido, 13 heridos y varias comunidades en aviso rojo",
+    "link": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+    "summary": "La borrasca Diane ha azotado este fin de semana la Península con vientos de más de 150 km/h, abundante lluvia, nieve y descenso de las temperaturas.",
+    "published": "Sat, 19 Dec 2026 16:30:49 +0100",
     "source": "20 Minutos Nacional",
     "score": 0
   },
   {
-    "title": "La Aemet alerta de un temporal por la borrasca Diane: olas de diez metros, fuertes vientos y nieve desde los 1.000 metros",
-    "link": "https://www.20minutos.es/nacional/aemet-alerta-un-temporal-por-borrasca-diane-olas-diez-metros-fuertes-vientos-nieve-desde-los-1-000-metros_7075019_0.html",
-    "summary": "El episodio alcanzará su máxima intensidad durante el fin de semana, con rachas de viento superiores a los 90 km/h y precipitaciones persistentes en el norte peninsular.",
-    "published": "Fri, 18 Dec 2026 05:00:00 +0100",
+    "title": "Adif empieza a publicar la información concreta de la Aemet de tramos de vía con mayor riesgo por motivos meteorológicos",
+    "link": "https://www.20minutos.es/nacional/adif-empieza-publicar-informacion-concreta-aemet-tramos-via-con-mayor-riesgo-por-motivos-meteorologicos_7075921_0.html",
+    "summary": "El tramo León-Gijón Cercanías ha sido el único en rojo este domingo, de acuerdo con la información que ha empezado a publicar Adif de los riesgos en la red ferroviaria por meteorología adversa tal y como acordó con los sindicatos para desconvocar una de las jornadas de huelga del mes pasado.",
+    "published": "Sun, 20 Dec 2026 19:52:40 +0100",
+    "source": "20 Minutos Nacional",
+    "score": 0
+  },
+  {
+    "title": "Los \"narcoestibadores\", pieza clave en la entrada de droga en España: \"El Estado no actúa por temor a una huelga de puertos\"",
+    "link": "https://www.20minutos.es/nacional/los-narcoestibadores-pieza-clave-entrada-droga-espana-estado-no-actua-por-temor-una-huelga-puertos_7074597_0.html",
+    "summary": "\"Controlan hacia dónde envían los contenedores con las grúas, la posición en la que quedan, así como el movimiento de camiones o vehículos tipo MAFI para ocultar la extracción de la droga\", explica la Policía.",
+    "published": "Sun, 20 Dec 2026 07:53:51 +0100",
     "source": "20 Minutos Nacional",
     "score": 0
   }

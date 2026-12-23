@@ -8,7 +8,29 @@
       "summary": "El porcentaje de población en España que finaliza el Bachillerato descendió en el curso 2024-2025, mientras que el de Educación Secundaria Obligatoria aumentó y el de Formación Profesional de Grado Bá"
     },
     "category": "教育",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
+  },
+  {
+    "title": "西班牙通胀增加",
+    "original_title": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
+    "source": {
+      "name": "Expansión Economía",
+      "url": "https://www.expansion.com/economia/2026/12/23/inflacion-industrial-modera-19-6-noviembre-abaratamiento-refino-petroleo.html",
+      "summary": "Los precios industriales aumentaron un 19,6% en noviembre en relación al mismo mes de 2025, tasa cinco décimas inferior a la de octubre, debido al abaratamiento de los precios del refino de petróleo y"
+    },
+    "category": "油价",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "西班牙签证新动态",
+    "original_title": "El PIB crece un 0,7% en verano, una décima más, por el consumo y las exportaciones",
+    "source": {
+      "name": "Expansión Economía",
+      "url": "https://www.expansion.com/economia/2026/12/23/pib-crece-0-7-tercer-trimestre-apoyado-consumo-exportaciones.html",
+      "summary": "El Instituto Nacional de Estadística (INE) ha revisado una décima al alza el crecimiento del PIB de España entre julio y septiembre, hasta el 0,7% respecto al segundo trimestre de 2026."
+    },
+    "category": "签证",
+    "date": "2026-12-23"
   },
   {
     "title": "西班牙奖学金增加",
@@ -16,10 +38,10 @@
     "source": {
       "name": "Europa Press Educación",
       "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-importe-total-becas-concedidas-administraciones-publicas-aumenta-64-roza-4000-millones-euros-20261222122035.html",
-      "summary": "'Las cifras de la educación 2024-2025' revela también que el gasto público en educación alcanza los 71.396 millones, 3.330 millones más"
+      "summary": "El importe total de las becas y ayudas concedidas por las administraciones educativas asciende a 3.991,6 millones de euros en el curso 2024-2025, lo que supone un incremento de 239,3 millones respecto"
     },
-    "category": "教育",
-    "date": "2026-12-22"
+    "category": "政策",
+    "date": "2026-12-23"
   },
   {
     "title": "西班牙奖学金改革",
@@ -30,29 +52,51 @@
       "summary": "El Ministerio de Educación, Formación Profesional y Deportes en funciones avanza en la tramitación de las becas y ayudas al estudio para el curso 2027-2028."
     },
     "category": "留学",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
-    "title": "西班牙税收新动态",
-    "original_title": "Qué impuestos se pagan si ganas la Lotería de Navidad: cómo debes tributar a Hacienda y a partir de qué premios",
+    "title": "西班牙政策新规",
+    "original_title": "El real decreto-ley sobre el IVA de RTVE entra hoy en vigor, pero deberá ser convalidado por el nuevo Congreso",
     "source": {
-      "name": "elDiario",
-      "url": "https://www.eldiario.es/loteria-de-navidad/impuestos-pagan-si-ganas-loteria-navidad-partir-cifra-debes-tributar-hacienda_1_13740871.html",
-      "summary": "El Sorteo de la Lotería de Navidad conlleva una serie de obligaciones tributarias pero únicamente para las series de los tres números que perciben los premios más grandesComprobar Lotería de Navidad: "
+      "name": "Europa Press Sociedad",
+      "url": "https://www.europapress.es/sociedad/noticia-real-decreto-ley-iva-rtve-entra-hoy-vigor-debera-ser-convalidado-nuevo-congreso-20261223082845.html",
+      "summary": "El Real Decreto-ley 48/2026, de 21 de diciembre, \"para garantizar la prestación del servicio público\" encomendado a RTVE y resolver el litigio que mantiene con el Ministerio de Hacienda por el IVA ent"
     },
-    "category": "税务",
-    "date": "2026-12-22"
+    "category": "政策",
+    "date": "2026-12-23"
   },
   {
-    "title": "西班牙税收下降",
-    "original_title": "La Diputación Permanente vota hoy la subida de pensiones, el impuesto a la banca, los nuevos permisos y el paquete fiscal para autónomos",
+    "title": "西班牙通胀新动态",
+    "original_title": "El 70% de los europeos ve a la UE como un lugar estable, pero la inflación y Ucrania lideran sus temores",
+    "source": {
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/2026/12/23/70-por-ciento-europeos-ue-como-lugar-estable-pero-inflacion-ucrania-lideran-temores",
+      "summary": "Al ser preguntados por cuáles eran los problemas más importantes a los que se enfrenta actualmente la UE, los ciudadanos europeos señalaron el aumento de los precios y la inflación (22 %), seguidos mu"
+    },
+    "category": "战争风险",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "西班牙经济新动态",
+    "original_title": "La economía de EEUU crece un 1% en el tercer trimestre",
     "source": {
       "name": "Expansión Economía",
-      "url": "https://www.expansion.com/economia/2026/12/22/diputacion-permanente-vota-hoy-subida-pensiones-impuesto-banca-nuevos-permisos-paquete-fiscal-autonomos.html",
-      "summary": "El organismo encargado de cumplir las funciones de la Cámara Baja entre legislaturas se reúne hoy por última vez antes de la constitución del Pleno mañana."
+      "url": "https://www.expansion.com/economia/2026/12/23/economia-eeuu-crece-1-tercer-trimestre.html",
+      "summary": "El producto interior bruto (PIB) de EE.UU. creció un 1 % entre julio y septiembre de 2026 con respecto al segundo trimestre del año, una décima menos que el cálculo previo."
     },
-    "category": "税务",
-    "date": "2026-12-22"
+    "category": "政策",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "西班牙失业下降",
+    "original_title": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
+    "source": {
+      "name": "Expansión Economía",
+      "url": "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
+      "summary": "En la huelga general del pasado 11 de noviembre participaron 619.318 trabajadores, un 3,2% de los afiliados a la Seguridad Social, según las cifras publicadas ayer por el Ministerio de Trabajo."
+    },
+    "category": "工作",
+    "date": "2026-12-23"
   },
   {
     "title": "西班牙教育新动态",
@@ -63,7 +107,7 @@
       "summary": "EL PAÍS acompaña a un profesor en las movilizaciones que forman parte del paro docente más largo de la historia en la región: “Exigimos que el dinero público vaya a la pública”"
     },
     "category": "教育",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "title": "西班牙教育新动态 (1)",
@@ -74,7 +118,7 @@
       "summary": "Cuando se cumplen sesenta días desde que se iniciara el conflicto, la Consejería de Educación no ha dado ningún paso para sentarse a negociar la tabla reivindicativa con los convocantes. Más de 30.000"
     },
     "category": "教育",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "title": "西班牙学生新规",
@@ -85,83 +129,39 @@
       "summary": "Compartir las fiestas navideñas con un estudiante internacional permite descubrir nuevas tradiciones culturales y formas de entender la familia.\n\n   En los programas de intercambio cultural de AFS Int"
     },
     "category": "留学",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
+  },
+  {
+    "title": "西班牙税收新动态",
+    "original_title": "El Congreso da luz verde a la subida de las pensiones, el impuesto a la banca y amplía los permisos por nacimiento y fallecimiento",
+    "source": {
+      "name": "20 Minutos Nacional",
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca-amplia-los-permisos-por-nacimiento-fallecimiento_7076779_0.html",
+      "summary": "La última Diputación Permanente de la legislatura ha aprobado el real decreto ley de subida de las pensiones contributivas para 2027, con el respaldo de todos los grupos salvo Vox"
+    },
+    "category": "税务",
+    "date": "2026-12-23"
   },
   {
     "title": "西班牙政策新动态",
-    "original_title": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
+    "original_title": "Horario de Mercadona, Carrefour, Lidl y Aldi en Nochebuena 2026: a qué hora cierran el 24 de diciembre",
     "source": {
-      "name": "El País",
-      "url": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
-      "summary": "41078, segundo premio | 65539, el tercero | 83256 y el 63042, los cuartos | 46081, 80438, 94529, 91256, 09445 y 54028, 68127 y 42599, los ocho quintos premios"
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/nacional/horario-mercadona-carrefour-lidl-aldi-nochebuena-2026-hora-cierran-24-diciembre_7077054_0.html",
+      "summary": "Todas las tiendas de la cadena valenciana cerrarán a las 18:00 h en Nochebuena y Nochevieja. Carrefour, Lidl, Aldi e Hipercor también adelantarán su cierre."
     },
     "category": "政策",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "title": "西班牙政策新动态 (1)",
-    "original_title": "11076: El Gordo de la Lotería de Navidad 2026",
+    "original_title": "La motivación del indulto al ex fiscal general valoró un caso archivado a Fernández Díaz por revelar secretos",
     "source": {
-      "name": "El País",
-      "url": "https://elpais.com/loteria-de-navidad/2026-12-22/el-gordo-de-la-loteria-de-navidad.html",
-      "summary": "El primer premio cae casi íntegro en Aranda de Duero (Burgos) y deja algunas series en Cádiz, Málaga y un décimo en Plasencia (Cáceres) con 400.000 euros de premio"
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/justicia/motivacion-indulto-ex-fiscal-general-valoro-caso-archivado-fernandez-diaz-revelar-secretos_1_2243164.html",
+      "summary": "El indulto parcial concedido a Álvaro García Ortiz, quien fuera fiscal general del Estado entre 2022 y 2025 y condenado por un delito de revelación de datos reservados en el caso de la expareja de Isa"
     },
     "category": "政策",
-    "date": "2026-12-22"
-  },
-  {
-    "title": "西班牙政策新动态 (2)",
-    "original_title": "65539: Tercer premio de la Lotería de Navidad 2026",
-    "source": {
-      "name": "El País",
-      "url": "https://elpais.com/loteria-de-navidad/2026-12-22/tercer-premio-de-la-loteria-de-navidad.html",
-      "summary": "Cada décimo premiado reparte 50.000 euros, un premio que lo convierte en otro de los más codiciados del sorteo | Ha sido vendido íntegramente en Benavente (Zamora)"
-    },
-    "category": "政策",
-    "date": "2026-12-22"
-  },
-  {
-    "title": "西班牙政策新动态 (3)",
-    "original_title": "El sorteo de la Lotería de Navidad 2026, en imágenes",
-    "source": {
-      "name": "El País",
-      "url": "https://elpais.com/loteria-de-navidad/2026-12-22/el-sorteo-de-la-loteria-de-navidad-en-imagenes.html",
-      "summary": "El Teatro Real acoge el Sorteo Extraordinario de Navidad, una cita que reparte 2.870 millones de euros y que premia con 400.000 euros cada décimo de El Gordo"
-    },
-    "category": "政策",
-    "date": "2026-12-22"
-  },
-  {
-    "title": "西班牙住房新动态",
-    "original_title": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
-    "source": {
-      "name": "El País",
-      "url": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
-      "summary": "El órgano de garantías ha admitido a trámite un recurso interpuesto por el presidente del Gobierno que supone la paralización automática de algunos artículos"
-    },
-    "category": "租房",
-    "date": "2026-12-22"
-  },
-  {
-    "title": "西班牙政策新动态 (4)",
-    "original_title": "83256 y 63042, los cuartos premios muy repartidos de la Lotería de Navidad 2026",
-    "source": {
-      "name": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/loterias/20261222/11710916/83256-primer-cuarto-premio-loteria-navidad-2026.html",
-      "summary": "&nbsp;Los premios, dotados con 20.000 euros al décimo, tocan en diferentes sitios de la geografía española como Madrid, Murcia, la Comunidad Valenciana o Cantabria&nbsp;"
-    },
-    "category": "政策",
-    "date": "2026-12-22"
-  },
-  {
-    "title": "西班牙政策改革",
-    "original_title": "Comprobar Lotería de Navidad 2026, en directo: el Gordo, Pedrea y todos los números premiados del sorteo",
-    "source": {
-      "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/loteria-navidad-directo-sorteo-gordo-comprobar-decimo-pedrea-ultimas-noticias_7071816_6.html",
-      "summary": "Últimas noticias del Sorteo Extraordinario de Lotería de Navidad 2026: sigue aquí todos los premios en directo, pedrea, anécdotas y cambios de este año."
-    },
-    "category": "政策",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   }
 ]

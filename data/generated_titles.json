@@ -8,7 +8,7 @@
       "summary": "El porcentaje de población en España que finaliza el Bachillerato descendió en el curso 2024-2025, mientras que el de Educación Secundaria Obligatoria aumentó y el de Formación Profesional de Grado Bá"
     },
     "category": "教育",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   {
     "title": "西班牙教育排名",
@@ -19,7 +19,7 @@
       "summary": "El Gobierno en funciones ha concedido los premios del XXXVII Certamen Jóvenes Investigadores, destinados a reconocer los mejores trabajos de investigación realizados por estudiantes de Educación Secun"
     },
     "category": "留学",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   {
     "title": "西班牙税收新规",
@@ -30,7 +30,18 @@
       "summary": "El Boletín Oficial del Estado (BOE) ha publicado hoy los reales decreto-ley que la Diputación Permanente del Congreso aprobó el pasado martes y que convalidan la revalorización de las pensiones, el im"
     },
     "category": "税务",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
+  },
+  {
+    "title": "西班牙物价新动态",
+    "original_title": "El gas incrementa su precio más de un 130% en 2026",
+    "source": {
+      "name": "Expansión",
+      "url": "https://www.expansion.com/empresas/energia/2026/12/26/gas-incrementa-precio-130-2026.html",
+      "summary": "El precio del gas natural en el mercado europeo cotiza por debajo de los 70 euros al cierre de 2026, más del doble que hace un año, pero que en las últimas semanas se está viendo favorecido por un inv"
+    },
+    "category": "政策",
+    "date": "2026-12-26"
   },
   {
     "title": "西班牙奖学金增加",
@@ -41,7 +52,7 @@
       "summary": "El importe total de las becas y ayudas concedidas por las administraciones educativas asciende a 3.991,6 millones de euros en el curso 2024-2025, lo que supone un incremento de 239,3 millones respecto"
     },
     "category": "政策",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   {
     "title": "西班牙移民新动态",
@@ -52,65 +63,10 @@
       "summary": "El monarca recuerda a las víctimas de Adamuz y Urda, a los ciudadanos de Ceuta y pide abordar la crisis de precios, de la vivienda y conservar los servicios públicos. Aboga por la integración y la pro"
     },
     "category": "移民",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   {
     "title": "西班牙政策新动态",
-    "original_title": "Mazón disparó la publicidad institucional para los medios que lo defendieron durante la crisis de la dana",
-    "source": {
-      "name": "elDiario",
-      "url": "https://www.eldiario.es/comunitat-valenciana/politica/mazon-disparo-publicidad-institucional-medios-defendieron-durante-crisis-dana_1_13757134.html",
-      "summary": "El expresidente de la Generalitat incrementó el gasto en propaganda en 2025 hasta los 18 millones de euros y optó por regar a los medios conservadores y castigar a las cabeceras críticasHemeroteca - M"
-    },
-    "category": "政策",
-    "date": "2026-12-25"
-  },
-  {
-    "title": "西班牙战争风险飙升",
-    "original_title": "La crisis del petróleo por la guerra dispara la venta de coches eléctricos y los acerca a los de combustión",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/medioambiente/crisis-petroleo-guerra-dispara-venta-coches-electricos-acerca-combustion_1_2243251.html",
-      "summary": "En 2018, cuando los coches eléctricos empezaban a circular por las carreteras, se vendían cada año unos 14 millones de turismos de combustión en Europa occidental. Ocho años después, la brecha entre e"
-    },
-    "category": "战争风险",
-    "date": "2026-12-25"
-  },
-  {
-    "title": "西班牙战争风险新规",
-    "original_title": "Madrid tiene una nueva ley para coordinar municipios, pero los expertos creen que ha faltado ambición",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/politica/madrid-nueva-ley-coordinar-municipios-expertos-creen-faltado-ambicion_1_2243226.html",
-      "summary": "Los conflictos entre los municipios colindantes de la periferia de Madrid son fruto de la mala planificación urbanística. Las fronteras administrativas actuales no coinciden con la realidad urbana y e"
-    },
-    "category": "战争风险",
-    "date": "2026-12-25"
-  },
-  {
-    "title": "西班牙住房新动态",
-    "original_title": "Las viviendas de lujo subirán en 2027 en general en toda Europa salvo en lugares como Londres",
-    "source": {
-      "name": "Euronews ES",
-      "url": "https://es.euronews.com/2026/12/25/viviendas-de-lujo-en-europa-subiran-en-2027-salvo-en-londres",
-      "summary": "Los precios de las viviendas más caras de Europa registrarán un crecimiento moderado el próximo año, pero la situación varía según la ciudad. Los impuestos, los costes de financiación y el movimiento "
-    },
-    "category": "税务",
-    "date": "2026-12-25"
-  },
-  {
-    "title": "西班牙物价新动态",
-    "original_title": "El precio de la gasolina marca mínimos desde 2021 antes de Navidad",
-    "source": {
-      "name": "Expansión",
-      "url": "https://www.expansion.com/empresas/energia/2026/12/24/precio-gasolina-marca-minimos-2021-navidad.html",
-      "summary": "Introduzca texto aquí"
-    },
-    "category": "油价",
-    "date": "2026-12-25"
-  },
-  {
-    "title": "西班牙政策新动态 (1)",
     "original_title": "La Seguridad Social paga una ayuda a la familia para los gastos del entierro: así es el auxilio por defunción y quién puede pedirlo",
     "source": {
       "name": "Expansión Economía",
@@ -118,7 +74,7 @@
       "summary": "El auxilio por defunción ayuda a pagar los gastos del funeral, aunque su cuantía es reducida en comparación con lo que suelen costar este tipo de servicios."
     },
     "category": "政策",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   {
     "title": "西班牙教育新动态",
@@ -129,7 +85,7 @@
       "summary": "EL PAÍS acompaña a un profesor en las movilizaciones que forman parte del paro docente más largo de la historia en la región: “Exigimos que el dinero público vaya a la pública”"
     },
     "category": "教育",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   {
     "title": "西班牙教育新动态 (1)",
@@ -140,7 +96,7 @@
       "summary": "Cuando se cumplen sesenta días desde que se iniciara el conflicto, la Consejería de Educación no ha dado ningún paso para sentarse a negociar la tabla reivindicativa con los convocantes. Más de 30.000"
     },
     "category": "教育",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   {
     "title": "西班牙大学新动态",
@@ -151,7 +107,7 @@
       "summary": "El año 2026 en materia universitaria ha estado marcado por el real decreto de creación de universidades tumbado por el Tribunal Supremo tras ser aprobado por el Gobierno de Pedro Sánchez; el inicio de"
     },
     "category": "留学",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   {
     "title": "西班牙学生新规",
@@ -162,6 +118,50 @@
       "summary": "Compartir las fiestas navideñas con un estudiante internacional permite descubrir nuevas tradiciones culturales y formas de entender la familia.\n\n   En los programas de intercambio cultural de AFS Int"
     },
     "category": "留学",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
+  },
+  {
+    "title": "西班牙政策新动态 (1)",
+    "original_title": "2026 deja al menos tres menores asesinados por violencia vicaria y una ley que avanzó pero cayó con las elecciones",
+    "source": {
+      "name": "Europa Press Sociedad",
+      "url": "https://www.europapress.es/epsocial/infancia/noticia-2026-deja-menos-tres-menores-asesinados-violencia-vicaria-ley-avanzo-cayo-elecciones-20261226123249.html",
+      "summary": "&nbsp;&nbsp;&nbsp;El año 2026 cierra en España con al menos tres menores asesinados por violencia vicaria y con una reforma legislativa que logró dar su primer paso en las Cortes antes de decaer por e"
+    },
+    "category": "政策",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "西班牙教育新规",
+    "original_title": "Ayuso exige a los profesores en huelga en Madrid poner las notas antes del 12 de enero",
+    "source": {
+      "name": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/local/madrid/20261226/11717104/ayuso-exige-profesores-huelga-poner-notas-12-enero.html",
+      "summary": "&nbsp;La Consejería de Educación ha enviado un nuevo requerimiento a los centros públicos"
+    },
+    "category": "教育",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "西班牙政策新动态 (2)",
+    "original_title": "Comprobar Lotería Nacional: resultados de hoy, sábado 26 de diciembre de 2026",
+    "source": {
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/nacional/comprobar-loteria-nacional-resultados-hoy-sabado-26-diciembre-2026_7077869_0.html",
+      "summary": "Los resultados de la Lotería Nacional del sábado 26 de diciembre de 2026 se conocerán a partir de las 13:30h. Puedes consultar todos los resultados en la web de 20minutos.es."
+    },
+    "category": "政策",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "西班牙政策新动态 (3)",
+    "original_title": "China prevé el \"caos\" en cadenas de suministro si Trump firma la ley de restricción de chips",
+    "source": {
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/internacional/china-preve-caos-cadenas-suministro-si-trump-firma-ley-restriccion-chips_7077846_0.html",
+      "summary": "Trump prevé firmar la legislación aprobada por el Congreso pese a sus reservas sobre el impacto comercial y las relaciones con Pekín."
+    },
+    "category": "政策",
+    "date": "2026-12-26"
   }
 ]

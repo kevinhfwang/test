@@ -8,7 +8,7 @@
       "summary": "El porcentaje de población en España que finaliza el Bachillerato descendió en el curso 2024-2025, mientras que el de Educación Secundaria Obligatoria aumentó y el de Formación Profesional de Grado Bá"
     },
     "category": "教育",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "title": "西班牙教育排名",
@@ -19,18 +19,7 @@
       "summary": "El Gobierno en funciones ha concedido los premios del XXXVII Certamen Jóvenes Investigadores, destinados a reconocer los mejores trabajos de investigación realizados por estudiantes de Educación Secun"
     },
     "category": "留学",
-    "date": "2026-12-29"
-  },
-  {
-    "title": "西班牙物价新动态",
-    "original_title": "¿Hasta cuándo se mantienen los descuentos en la gasolina y diésel?",
-    "source": {
-      "name": "Expansión Economía",
-      "url": "https://www.expansion.com/economia/2026/12/28/mantienen-descuentos-gasolina-diesel.html",
-      "summary": "Los descuentos a los carburantes (gasolina y diésel) incluidos en los decretos anticrisis decaían el 31 de diciembre. En uno de los últimos consejos de ministros del Gobierno de Pedro Sánchez se aprob"
-    },
-    "category": "战争风险",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "title": "西班牙奖学金增加",
@@ -41,18 +30,51 @@
       "summary": "El importe total de las becas y ayudas concedidas por las administraciones educativas asciende a 3.991,6 millones de euros en el curso 2024-2025, lo que supone un incremento de 239,3 millones respecto"
     },
     "category": "政策",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
-    "title": "西班牙战争风险新动态",
-    "original_title": "El ataque a Cuba, un arriesgado paso de Trump para forzar la rendición del régimen",
+    "title": "西班牙住房新动态",
+    "original_title": "El año en el que la crisis de la vivienda estalló en las calles: precios récord, hipotecas más caras y frenazo en las compras",
+    "source": {
+      "name": "20 Minutos Nacional",
+      "url": "https://www.20minutos.es/nacional/ano-que-crisis-vivienda-estallo-las-calles-precios-record-hipotecas-mas-caras-frenazo-las-compras_7074989_0.html",
+      "summary": "El precio de la vivienda acumuló una subida de un 9,9% en los nueve primeros meses de 2026, mientras los compradores se han vuelto más dependientes del crédito. Con ese telón de fondo, el desahucio de"
+    },
+    "category": "租房",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "西班牙外国人改革",
+    "original_title": "El manual de los bulos de PP y Vox y el contagio del pensamiento ultra",
     "source": {
       "name": "InfoLibre",
-      "url": "https://www.infolibre.es/internacional/ataque-cuba-arriesgado-paso-trump-forzar-rendicion-regimen_1_2243621.html",
-      "summary": "En octubre de 1962 el mundo contuvo el aliento durante 13 días. En plena Guerra Fría, Estados Unidos y la Unión Soviética estuvieron a punto de enzarzarse en un conflicto bélico mayúsculo tras el desp"
+      "url": "https://www.infolibre.es/politica/manual-bulos-pp-vox-contagio-pensamiento-ultra_1_2243313.html",
+      "summary": "La vivienda es cara por culpa de la inmigración, las ayudas sociales se las llevan los extranjeros, la violencia de género es una cuestión ideológica y el cambio climático es un fanatismo. Son algunos"
     },
-    "category": "战争风险",
-    "date": "2026-12-29"
+    "category": "移民",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "西班牙教育新动态",
+    "original_title": "De las puntuaciones de PISA a la realidad de las aulas: ¿qué está haciendo España para mejorar su educación?",
+    "source": {
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/economia-y-sociedad/educacion/puntuaciones-pisa-realidad-aulas-haciendo-espana-mejorar-educacion_1_2243572.html",
+      "summary": "En 2026, el ámbito de la educación en España ha venido marcado por los resultados obtenidos en el informe PISA, en el que el país ha quedado por debajo de la media de la OCDE en las tres competencias "
+    },
+    "category": "教育",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "西班牙政策新规",
+    "original_title": "Cómo buscar una energía nueva entre las ruinas de nuestro mundo: así ha sido el cine de 2026",
+    "source": {
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/cultura/cine/buscar-energia-nueva-ruinas-mundo-sido-cine-2026_1_2243556.html",
+      "summary": "En la reseña de Dune: Parte Dos que escribió para la red social Letterboxd, el director Paul Schrader se hacía una pregunta maliciosa. “¿Estará Dune 3 hecha por IA? Y si no lo está, ¿cómo lo sabremos?"
+    },
+    "category": "政策",
+    "date": "2026-12-30"
   },
   {
     "title": "西班牙学校新动态",
@@ -63,10 +85,10 @@
       "summary": "La caída de matrícula se agudiza en los centros de Girona, donde se han marchado hasta uno de cada cinco estudiantes"
     },
     "category": "留学",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
-    "title": "西班牙教育新动态",
+    "title": "西班牙教育新动态 (1)",
     "original_title": "Los 68 días de huelga madrileña, símbolo de una educación pública al límite: “Estoy tirando de ahorros desde hace semanas”",
     "source": {
       "name": "El País Educación",
@@ -74,7 +96,18 @@
       "summary": "EL PAÍS acompaña a un profesor en las movilizaciones que forman parte del paro docente más largo de la historia en la región: “Exigimos que el dinero público vaya a la pública”"
     },
     "category": "教育",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
+  },
+  {
+    "title": "西班牙教育新动态 (2)",
+    "original_title": "Falta de diálogo, malestar entre profesores o expectativas incumplidas marcan 2026 para la comunidad educativa",
+    "source": {
+      "name": "Europa Press Educación",
+      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-falta-dialogo-malestar-profesores-expectativas-incumplidas-marcan-2026-comunidad-educativa-20261230143341.html",
+      "summary": "&nbsp;&nbsp;&nbsp;La falta de diálogo y estabilidad, el malestar creciente entre los profesionales de la educación o las expectativas incumplidas han marcado el 2026 para la comunidad educativa."
+    },
+    "category": "教育",
+    "date": "2026-12-30"
   },
   {
     "title": "西班牙大学新动态",
@@ -85,7 +118,7 @@
       "summary": "El año 2026 en materia universitaria ha estado marcado por el real decreto de creación de universidades tumbado por el Tribunal Supremo tras ser aprobado por el Gobierno de Pedro Sánchez; el inicio de"
     },
     "category": "留学",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "title": "西班牙学生新规",
@@ -96,72 +129,39 @@
       "summary": "Compartir las fiestas navideñas con un estudiante internacional permite descubrir nuevas tradiciones culturales y formas de entender la familia.\n\n   En los programas de intercambio cultural de AFS Int"
     },
     "category": "留学",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "title": "西班牙政策新动态",
-    "original_title": "El año se despide con frío, viento y lluvias en el tercio norte, que se extenderán a todo el país al inicio de 2027",
+    "original_title": "El PSOE despide 2026 tras perder la Moncloa y con un horizonte incierto para superar el liderazgo \"irrepetible\" de Sánchez",
     "source": {
-      "name": "Europa Press Sociedad",
-      "url": "https://www.europapress.es/sociedad/noticia-ano-despide-frio-viento-lluvias-tercio-norte-extenderan-todo-pais-inicio-2027-20261229140612.html",
-      "summary": "&nbsp;&nbsp;&nbsp;El año 2026 se despedirá con frío, heladas, fuertes rachas de viento, temporal marítimo en las costas gallegas y cantábricas, y precipitaciones en el tercio norte, que se extenderán "
+      "name": "20 Minutos Nacional",
+      "url": "https://www.20minutos.es/nacional/psoe-despide-2026-tras-perder-moncloa-con-un-horizonte-incierto-que-busca-superar-liderazgo-irrepetible-pedro-sanchez_7073265_0.html",
+      "summary": "Los socialistas entran en un proceso de transición en el que habrán de construir una estrategia de oposición a Alberto Núñez Feijóo y adentrarse en un proceso de primarias para elegir al sucesor de Sá"
     },
     "category": "政策",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
-    "title": "西班牙大学新动态 (1)",
-    "original_title": "Fallece a los 96 años el cardenal español Julián Herranz, figura de la Curia Romana y canonista",
+    "title": "西班牙学生新动态",
+    "original_title": "¿Quién es el hacker de la DGT? Un estudiante de 21 años con nociones básicas de informática",
     "source": {
-      "name": "Europa Press Sociedad",
-      "url": "https://www.europapress.es/sociedad/noticia-fallece-96-anos-cardenal-espanol-julian-herranz-figura-curia-romana-canonista-20261229122642.html",
-      "summary": "El cardenal español Julián Herranz, presidente emérito del Pontificio Consejo para los Textos Legislativos y de la Comisión Disciplinar de la Curia Romana, ha fallecido este martes 29 de diciembre de "
+      "name": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/vida/20261230/11719542/estudiante-21-anos-conocimientos-basicos-informatica-hackeo-dgt.html",
+      "summary": "El joven, de nacionalidad china, fue arrestado por la Guardia Civil en el piso que compartía con su hermano en el barrio de la Verneda de Barcelona"
     },
     "category": "留学",
-    "date": "2026-12-29"
-  },
-  {
-    "title": "西班牙伊朗局势新动态",
-    "original_title": "Trump contra Cuba: la Segunda Guerra de Epstein",
-    "source": {
-      "name": "elDiario",
-      "url": "https://www.eldiario.es/internacional/trump-cuba-segunda-guerra-epstein_129_13762523.html",
-      "summary": "En 2012, Trump acusó a Obama de preparar ataques en Oriente Medio para levantar su popularidad. Ahora, Trump repite ese guion con el ataque a Cuba semanas después de que el Congreso de EEUU le impida "
-    },
-    "category": "伊朗局势",
-    "date": "2026-12-29"
-  },
-  {
-    "title": "西班牙战争风险新动态 (1)",
-    "original_title": "Cuba y la ley de la selva de Trump",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/opinion/plaza-publica/cuba-ley-selva-trump_129_2243586.html",
-      "summary": "Desde siempre, los Estados Unidos han mirado a Cuba anhelando convertirla en un Estado más de la Unión. Su intervención en la guerra de independencia hispanocubana en 1898 tenía como finalidad apropia"
-    },
-    "category": "战争风险",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "title": "西班牙政策新动态 (1)",
-    "original_title": "Cuba no es Venezuela",
+    "original_title": "El Gobierno cifra en 2.151 los menores migrantes reubicados en comunidades autónomas entre 2025 y 2026",
     "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/opinion/ideas-propias/cuba-no-venezuela_129_2243625.html",
-      "summary": "2026 comenzó con un ataque de Estados Unidos contra Venezuela y termina con un ataque de Estados Unidos contra Cuba. Dos operaciones militares que, más allá de sus respectivas justificaciones, respond"
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html",
+      "summary": "Es el balance que hace el Ejecutivo en funciones desde la aprobación del decreto que obliga a los gobiernos autonómicos a hacerse cargo cuando un territorio está saturado."
     },
     "category": "政策",
-    "date": "2026-12-29"
-  },
-  {
-    "title": "西班牙政策改革",
-    "original_title": "España sufrió dos de los diez desastres meteorológicos más costosos del mundo en 2026",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/medioambiente/espana-sufrio-diez-desastres-meteorologicos-costosos-mundo-2026_1_2243257.html",
-      "summary": "El cambio climático es una realidad que no se puede ignorar y España es uno de los países que más se han visto azotado en tiempos recientes por sus consecuencias. El país ha protagonizado en 2026 dos "
-    },
-    "category": "政策",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   }
 ]

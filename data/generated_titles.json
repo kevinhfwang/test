@@ -1,5 +1,16 @@
 [
   {
+    "title": "西班牙经济新规",
+    "original_title": "Luz, agua, gas, teléfono, correos, transporte, gasolinas... todo lo que nos subirá de precio en 2027",
+    "source": {
+      "name": "20 Minutos Nacional",
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/luz-agua-gas-telefono-correos-transporte-gasolinas-todo-que-nos-subira-precio-2027_7079078_0.html",
+      "summary": "La guerra en Irán y sus consecuencias en los precios de la energía han trastocado la economía en 2026 y sus efectos en el bolsillo van a seguir percibiéndose con el nuevo año"
+    },
+    "category": "伊朗局势",
+    "date": "2026-12-31"
+  },
+  {
     "title": "西班牙教育增加",
     "original_title": "Desciende el porcentaje de población que finaliza Bachillerato, aumenta en ESO y la FP de Grado Medio alcanza su máximo",
     "source": {
@@ -8,7 +19,7 @@
       "summary": "El porcentaje de población en España que finaliza el Bachillerato descendió en el curso 2024-2025, mientras que el de Educación Secundaria Obligatoria aumentó y el de Formación Profesional de Grado Bá"
     },
     "category": "教育",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
     "title": "西班牙教育排名",
@@ -19,7 +30,29 @@
       "summary": "El Gobierno en funciones ha concedido los premios del XXXVII Certamen Jóvenes Investigadores, destinados a reconocer los mejores trabajos de investigación realizados por estudiantes de Educación Secun"
     },
     "category": "留学",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
+  },
+  {
+    "title": "西班牙教育恢复",
+    "original_title": "El año en que vivir mejor se convirtió en otro trabajo: las tendencias que han marcado 2026",
+    "source": {
+      "name": "elDiario",
+      "url": "https://www.eldiario.es/era/ano-vivir-mejor-convirtio-trabajo-tendencias-han-marcado-2026_1_13766975.html",
+      "summary": "Los temas que han dominado la conversación estos meses dibujan el retrato de una sociedad que intenta recuperar tiempo, vínculos y espacios para vivir aunque no siempre lo consigueGuía para responder "
+    },
+    "category": "教育",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "西班牙伊朗局势新规",
+    "original_title": "Los 69 mejores mensajes para felicitar el Año Nuevo 2027 por WhatsApp",
+    "source": {
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/2026/12/31/los-69-mejores-mensajes-de-whatsapp-para-felicitar-el-ano-nuevo-2027",
+      "summary": "2026 llega a su fin tras un año marcado por la captura de Nicolás Maduro, las elecciones en España y el encarecimiento de la energía a raíz de la guerra de Irán. Ahora toca despedir el año y dar la bi"
+    },
+    "category": "伊朗局势",
+    "date": "2026-12-31"
   },
   {
     "title": "西班牙奖学金增加",
@@ -30,51 +63,73 @@
       "summary": "El importe total de las becas y ayudas concedidas por las administraciones educativas asciende a 3.991,6 millones de euros en el curso 2024-2025, lo que supone un incremento de 239,3 millones respecto"
     },
     "category": "政策",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
-    "title": "西班牙住房新动态",
-    "original_title": "El año en el que la crisis de la vivienda estalló en las calles: precios récord, hipotecas más caras y frenazo en las compras",
+    "title": "西班牙政策新动态",
+    "original_title": "2026: el año histórico para el cine español",
     "source": {
-      "name": "20 Minutos Nacional",
-      "url": "https://www.20minutos.es/nacional/ano-que-crisis-vivienda-estallo-las-calles-precios-record-hipotecas-mas-caras-frenazo-las-compras_7074989_0.html",
-      "summary": "El precio de la vivienda acumuló una subida de un 9,9% en los nueve primeros meses de 2026, mientras los compradores se han vuelto más dependientes del crédito. Con ese telón de fondo, el desahucio de"
-    },
-    "category": "租房",
-    "date": "2026-12-30"
-  },
-  {
-    "title": "西班牙外国人改革",
-    "original_title": "El manual de los bulos de PP y Vox y el contagio del pensamiento ultra",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/politica/manual-bulos-pp-vox-contagio-pensamiento-ultra_1_2243313.html",
-      "summary": "La vivienda es cara por culpa de la inmigración, las ayudas sociales se las llevan los extranjeros, la violencia de género es una cuestión ideológica y el cambio climático es un fanatismo. Son algunos"
-    },
-    "category": "移民",
-    "date": "2026-12-30"
-  },
-  {
-    "title": "西班牙教育新动态",
-    "original_title": "De las puntuaciones de PISA a la realidad de las aulas: ¿qué está haciendo España para mejorar su educación?",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/economia-y-sociedad/educacion/puntuaciones-pisa-realidad-aulas-haciendo-espana-mejorar-educacion_1_2243572.html",
-      "summary": "En 2026, el ámbito de la educación en España ha venido marcado por los resultados obtenidos en el informe PISA, en el que el país ha quedado por debajo de la media de la OCDE en las tres competencias "
-    },
-    "category": "教育",
-    "date": "2026-12-30"
-  },
-  {
-    "title": "西班牙政策新规",
-    "original_title": "Cómo buscar una energía nueva entre las ruinas de nuestro mundo: así ha sido el cine de 2026",
-    "source": {
-      "name": "InfoLibre",
-      "url": "https://www.infolibre.es/cultura/cine/buscar-energia-nueva-ruinas-mundo-sido-cine-2026_1_2243556.html",
-      "summary": "En la reseña de Dune: Parte Dos que escribió para la red social Letterboxd, el director Paul Schrader se hacía una pregunta maliciosa. “¿Estará Dune 3 hecha por IA? Y si no lo está, ¿cómo lo sabremos?"
+      "name": "El País",
+      "url": "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html",
+      "summary": "Tres películas en el concurso de Cannes, el triunfo en la meca de la animación, ‘La bola negra’ como la segunda película española más taquillera de la historia, una reconexión con el público nacional "
     },
     "category": "政策",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
+  },
+  {
+    "title": "西班牙伊朗局势新动态",
+    "original_title": "El Ibex cierra 2026 con subida anual del 12,8%",
+    "source": {
+      "name": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/economia/20261231/11720238/ibex-despide-2026-caida-0-24-ganancia-anual-12-79.html",
+      "summary": "La guerra de Irán, el encarecimiento del petróleo y las dudas sobre la rentabilidad de la inteligencia artificial han marcado el ejercicio bursátil"
+    },
+    "category": "伊朗局势",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "西班牙经济新动态",
+    "original_title": "Xi Jinping destaca en su discurso de fin de año la \"vitalidad y resiliencia\" de la economía china",
+    "source": {
+      "name": "20 Minutos",
+      "url": "https://www.20minutos.es/internacional/xi-jinping-destaca-su-discurso-fin-ano-vitalidad-resiliencia-economia-china_7079523_0.html",
+      "summary": "El dirigente chino sostuvo que el XV Plan Quinquenal (2026-2030) ha empezado con buen pie y dedicó especial atención a los avances en inteligencia artificial."
+    },
+    "category": "政策",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "西班牙居留下降",
+    "original_title": "‘Armala’: las viudas de Gaza y los límites del feminismo institucional",
+    "source": {
+      "name": "InfoLibre",
+      "url": "https://www.infolibre.es/mediapart/armala-viudas-gaza-limites-feminismo-institucional_1_2243664.html",
+      "summary": "El 22 de junio de 2026, en el marco del Consejo de Derechos Humanos de las Naciones Unidas, la delegación de la Unión Europea (UE) y la ONG Legal Action Worldwide organizaron una recepción en la resid"
+    },
+    "category": "居留",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "西班牙工作新动态",
+    "original_title": "De Clint Eastwood a Dolly Parton: las 16 grandes figuras de la cultura que nos dejaron en 2026",
+    "source": {
+      "name": "Euronews ES",
+      "url": "https://es.euronews.com/2026/12/31/homenaje-a-16-figuras-del-arte-y-el-entretenimiento-fallecidas-en-2026",
+      "summary": "'Euronews Culture' rinde homenaje a algunos de los artistas y referentes culturales más queridos del mundo, cuyo trabajo, actuaciones y carácter marcaron la vida de millones."
+    },
+    "category": "工作",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "西班牙政策新动态 (1)",
+    "original_title": "Property prices in Spain rose at fastest rate in 20 years in 2026",
+    "source": {
+      "name": "The Local ES",
+      "url": "https://www.thelocal.es/20261230/property-prices-in-spain-rise-at-fastest-rate-in-20-years-in-2026",
+      "summary": "Property prices in Spain end the year 14.5 percent higher on average and are set to keep rising in 2027, according to the country's largest independent property valuation firm."
+    },
+    "category": "政策",
+    "date": "2026-12-31"
   },
   {
     "title": "西班牙学校新动态",
@@ -85,10 +140,10 @@
       "summary": "La caída de matrícula se agudiza en los centros de Girona, donde se han marchado hasta uno de cada cinco estudiantes"
     },
     "category": "留学",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
-    "title": "西班牙教育新动态 (1)",
+    "title": "西班牙教育新动态",
     "original_title": "Los 68 días de huelga madrileña, símbolo de una educación pública al límite: “Estoy tirando de ahorros desde hace semanas”",
     "source": {
       "name": "El País Educación",
@@ -96,10 +151,10 @@
       "summary": "EL PAÍS acompaña a un profesor en las movilizaciones que forman parte del paro docente más largo de la historia en la región: “Exigimos que el dinero público vaya a la pública”"
     },
     "category": "教育",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
-    "title": "西班牙教育新动态 (2)",
+    "title": "西班牙教育新动态 (1)",
     "original_title": "Falta de diálogo, malestar entre profesores o expectativas incumplidas marcan 2026 para la comunidad educativa",
     "source": {
       "name": "Europa Press Educación",
@@ -107,61 +162,6 @@
       "summary": "&nbsp;&nbsp;&nbsp;La falta de diálogo y estabilidad, el malestar creciente entre los profesionales de la educación o las expectativas incumplidas han marcado el 2026 para la comunidad educativa."
     },
     "category": "教育",
-    "date": "2026-12-30"
-  },
-  {
-    "title": "西班牙大学新动态",
-    "original_title": "El decreto de universidades, Leonor en la Carlos III o el Estatuto estudiantil marcan el 2026 en materia universitaria",
-    "source": {
-      "name": "Europa Press Educación",
-      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-decreto-universidades-leonor-carlos-iii-estatuto-estudiantil-marcan-2026-materia-universitaria-20261224104454.html",
-      "summary": "El año 2026 en materia universitaria ha estado marcado por el real decreto de creación de universidades tumbado por el Tribunal Supremo tras ser aprobado por el Gobierno de Pedro Sánchez; el inicio de"
-    },
-    "category": "留学",
-    "date": "2026-12-30"
-  },
-  {
-    "title": "西班牙学生新规",
-    "original_title": "Familias descubren nuevas tradiciones al pasar las fiestas navideñas con alumnos internacionales: \"Muy multicultural\"",
-    "source": {
-      "name": "Europa Press Educación",
-      "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-familias-descubren-nuevas-tradiciones-pasar-fiestas-navidenas-alumnos-internacionales-muy-multicultural-20261219104446.html",
-      "summary": "Compartir las fiestas navideñas con un estudiante internacional permite descubrir nuevas tradiciones culturales y formas de entender la familia.\n\n   En los programas de intercambio cultural de AFS Int"
-    },
-    "category": "留学",
-    "date": "2026-12-30"
-  },
-  {
-    "title": "西班牙政策新动态",
-    "original_title": "El PSOE despide 2026 tras perder la Moncloa y con un horizonte incierto para superar el liderazgo \"irrepetible\" de Sánchez",
-    "source": {
-      "name": "20 Minutos Nacional",
-      "url": "https://www.20minutos.es/nacional/psoe-despide-2026-tras-perder-moncloa-con-un-horizonte-incierto-que-busca-superar-liderazgo-irrepetible-pedro-sanchez_7073265_0.html",
-      "summary": "Los socialistas entran en un proceso de transición en el que habrán de construir una estrategia de oposición a Alberto Núñez Feijóo y adentrarse en un proceso de primarias para elegir al sucesor de Sá"
-    },
-    "category": "政策",
-    "date": "2026-12-30"
-  },
-  {
-    "title": "西班牙学生新动态",
-    "original_title": "¿Quién es el hacker de la DGT? Un estudiante de 21 años con nociones básicas de informática",
-    "source": {
-      "name": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/vida/20261230/11719542/estudiante-21-anos-conocimientos-basicos-informatica-hackeo-dgt.html",
-      "summary": "El joven, de nacionalidad china, fue arrestado por la Guardia Civil en el piso que compartía con su hermano en el barrio de la Verneda de Barcelona"
-    },
-    "category": "留学",
-    "date": "2026-12-30"
-  },
-  {
-    "title": "西班牙政策新动态 (1)",
-    "original_title": "El Gobierno cifra en 2.151 los menores migrantes reubicados en comunidades autónomas entre 2025 y 2026",
-    "source": {
-      "name": "20 Minutos",
-      "url": "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html",
-      "summary": "Es el balance que hace el Ejecutivo en funciones desde la aprobación del decreto que obliga a los gobiernos autonómicos a hacerse cargo cuando un territorio está saturado."
-    },
-    "category": "政策",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   }
 ]
